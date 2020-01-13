@@ -1,4 +1,4 @@
-# Due by January 23, 2020
+### Due by January 23, 2020
 
 ## Sprint Goals:
 * Formalize structure of repos from the content side (@mjourneay)
