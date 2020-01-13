@@ -1,6 +1,6 @@
-Welcome to the Open DRR Wiki!
+Welcome to the Open DRR Wiki / Bienvenue sur l'Open DRR Wiki
 
-# Sprints
+#  Sprints
 
 * [Sprint 1 - Due by January 9, 2020](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-1) (Closed)
 * **[Sprint 2 - Due by January 23, 2020](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-2) (Current)**
