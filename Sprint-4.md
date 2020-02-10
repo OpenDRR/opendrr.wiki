@@ -2,8 +2,8 @@
 
 ## Sprint Goals:
  * GeoViewer i18n architecture & strategy (Ali)
- * ToDo for Will (Will)
- * Implement Inspire Natural Risk Zones (Will)
+ * Implement generic dsra/psra indicator psql scripts for text wrap/fill (Will)
+ * Implement (investigate!!) Inspire Natural Risk Zones / Building schemas (Will)
  * Implement automation from PostGres to Geopackage using QConsolidate
  * Add some error handling to PSRA, DSRA scripts
 
