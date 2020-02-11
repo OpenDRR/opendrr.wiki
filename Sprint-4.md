@@ -2,6 +2,7 @@
 
 ## Sprint Goals:
  * GeoViewer i18n architecture & strategy (Ali)
+ * Understand the extent to which we need to translate interface components (Ali)
  * Implement generic dsra/psra indicator psql scripts for text wrap/fill (Will)
  * Implement (investigate!!) Inspire Natural Risk Zones / Building schemas (Will)
  * Implement automation from PostGres to Geopackage using QConsolidate
@@ -10,3 +11,4 @@
 ## Demos:
  * Demo error handling (Drew)
  * ToDo for Will (Will)
+ * Example translations in GeoViewer (Ali)
