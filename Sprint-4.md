@@ -6,8 +6,8 @@
  * Implement generic dsra/psra indicator psql scripts for text wrap/fill (Will)
  * <strike> Implement (investigate!!) Inspire Natural Risk Zones / Building schemas (Will)</strike>
  * Investigate cf_db schema https://github.com/gem/cf_db (will)
- * Implement automation from PostGres to Geopackage using QConsolidate
- * Add some error handling to PSRA, DSRA scripts
+ * Implement automation from PostGres to Geopackage using QConsolidate (Drew)
+ * Add some error handling to PSRA, DSRA scripts (Drew)
 
 ## Demos:
  * Demo error handling (Drew)
