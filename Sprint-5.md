@@ -1,7 +1,14 @@
 ### Due by March 5, 2020
 
 ## Sprint Goals:
- * Goal... (assignee)
+ * build a first draft demo of the entire component including map, viz, and contextual text (James)
+ * Theming standards/indicator specifications (Murray)
+ * Sandbox dataset (Murray)
+ * Finalize database schema (Murray, Will, Drew)
+ * Database and thematic views finalized according to GeoJSON sample (Drew)
+ * 
 
 ## Demos:
- * Demo... (assignee)
+ * First draft demo on viz pieces (James)
+ * Sample datasets that are going into sandbox (Murray)
+ * 
