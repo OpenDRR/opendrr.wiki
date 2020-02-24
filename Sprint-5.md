@@ -6,9 +6,9 @@
  * Sandbox dataset (Murray)
  * Finalize database schema (Murray, Will, Drew)
  * Database and thematic views finalized according to GeoJSON sample (Drew)
- * 
+ * Complete translations (Ali)
 
 ## Demos:
  * First draft demo on viz pieces (James)
  * Sample datasets that are going into sandbox (Murray)
- * 
+ * Demo translations in GeoViewer (Ali)
