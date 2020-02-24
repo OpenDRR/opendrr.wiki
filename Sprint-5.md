@@ -7,6 +7,8 @@
  * Finalize database schema (Murray, Will, Drew)
  * Database and thematic views finalized according to GeoJSON sample (Drew)
  * Complete translations (Ali)
+ * Add documentation (tutorial in pdf form) for scenario runs (Tiegan)
+ * Finish product from AIR study (Tiegan)
 
 ## Demos:
  * First draft demo on viz pieces (James)
