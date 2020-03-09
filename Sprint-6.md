@@ -8,8 +8,12 @@
  * Complete last transformation table outputs > indicators - national probablistic risk model (Murray)
  * Complete translations (Ali)
  * Documentation for translation implementation (Ali)
+ * Initial design workshop (Nasr & Lara)
+ * Wireframes - next to final (Nasr & Lara)
 
 ## Demos:
  * Demo maps and charts (James)
  * Database views (Will)
  * Translations (Ali)
+ * Wireframes (Nasr & Lara)
+
