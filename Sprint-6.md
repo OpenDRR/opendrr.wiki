@@ -15,5 +15,5 @@
  * Demo maps and charts (James)
  * Database views (Will)
  * Translations (Ali)
- * Wireframes (Nasr & Lara)
+ * Wireframes (Murray)
 
