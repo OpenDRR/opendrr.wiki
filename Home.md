@@ -7,7 +7,7 @@ Welcome to the Open DRR Wiki / Bienvenue sur l'Open DRR Wiki
 * [Sprint 3 - Due by February 6, 2020](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-3) (Closed)
 * [Sprint 4 - Due by February 20, 2020](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-4) (Closed)
 * [Sprint 5 - Due by March 05, 2020](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-5) (Closed)
-* **[Sprint 6 - Due by March 19, 2020](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-6) (Current)**
-* [Sprint 7 - Due by April 02, 2020](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-7)
+* [Sprint 6 - Due by March 19, 2020](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-6) (Closed)
+* **[Sprint 7 - Due by April 02, 2020](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-7) (Current)**
 
 
