@@ -15,7 +15,7 @@
 ## Demos:
  * Ali to demo translations, language control
  * Demo consequences (Drew)
- * Demonstrate WET with React (Faisal)
+ * Demonstrate WET with React (Faisal) - regrets
  * Demo maps and charts (Milton)
 
 
