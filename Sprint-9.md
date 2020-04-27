@@ -7,7 +7,6 @@
  * Physical Exposure Data in ES (Drew)
  * Working on PSRA data with Murray (Will)
  * Finish 2020 GMP's (Tiegan)
- * Vulnerability and fragility functions (Tiegan)
  * Draft set of legend files (Murray)
  * Onboard more collaborators (Murray)
 
