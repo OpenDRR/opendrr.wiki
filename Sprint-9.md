@@ -4,9 +4,9 @@
  * Get Phase 2 contract out (Joost)
  * PSRA with sample datasets (Murray)
  * DSRA (Drew)
- * Physical Exposure Data in ES (Drew)
- * Working on PSRA data with Murray (Will)
- * Finish 2020 GMP's (Tiegan)
+ * Physical Exposure Data in ES (Drew) Move to 10
+ * Working on PSRA data with Murray (Will) Move to 10
+ * Finish 2020 GMP's (Tiegan) Move to 10
  * Draft set of legend files (Murray)
  * Onboard more collaborators (Murray)
 
