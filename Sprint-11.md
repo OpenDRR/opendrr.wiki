@@ -1,14 +1,20 @@
 ### Due by June 4, 2020
 
 ## Sprint Goals:
- * PSRA with sample datasets (Murray)
- * Physical Exposure Data in ES (Drew)
- * Working on PSRA data with Murray (Will)
- * Finish 2020 GMP's (Tiegan)
- * Draft set of legend files, test jenks scripts (Murray)
+ * Finish 2020 GMPE's (Tiegan)
+ * UBC updates (Tiegan)
+ * Finalize scripts for GMPE's (Tiegan)
+ * Last revision to transformation model (Murray & Will)
+ * Define info-viz specs for physical exposure layer (Murray)
+ * Initial Kibana info-viz  (Murray, Joost, Drew)
+ * Interoperability requirements for Gurdeep (Murray)
+ * Assess requirements for multi-hazard risk ontology (Murray)
+ * Finalize views (Will)
+ * Migrate SQL scripts into Lambda (Drew)
+ * Test run new DSRA scenario (Drew)
 
 ## Demos:
- * Data viz (Tiegan)??
- * Visualizing outputs on the PSRA model (Murray & Will)
- * Physical Exposure data in ES (Drew)
+ * City of Vancouver retrofit updates (Tiegan)
+ * Kibana dashboard and API (Murray, Drew, Joost)
+ * Demo of Lambda (Drew)
  * Demo GitHub Pages (Joost)
