@@ -7,7 +7,7 @@
  * Finalize views & support edits/revisions (Will)
  * Continue migrating SQL scripts into Lambda (Drew)
  * Test run additional DSRA scenario (Drew)
- * Scope of Rapid Damage Modelling component (All)
+ * ~Scope of Rapid Damage Modelling component (All)~
  * Complete the building-level risk and CI impact models that are required for our DRR-Pathways project, (Murray)
  * Revise national exposure model parameters, and (Murray)
  * Provide ongoing support for the PostGIS database work that Will is working on and the ES/Kibana visualization
