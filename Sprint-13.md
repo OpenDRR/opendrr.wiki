@@ -2,14 +2,25 @@
 
 ## Sprint Goals:
  * Finish 2020 GMPE's (Tiegan)
- * Initial Kibana info-viz (Murray, Joost, Drew) - start with Physical Exposure Model
- * Finalize views & support edits/revisions (Will) - everything but PSRA is done
+ * Incorporate latest revisions to UBC frag/vuln (Tiegan)
+ * Get on AWS (Tiegan)
+ * Initial Kibana info-viz (Murray, Joost, Drew) - local stack deploy or Physical Exposure Model on AWS
+ * Info-viz specifications (Murray)
+ * Finalize views & support edits/revisions (Will)
+ * Meeting to discuss strategy for public/private repos (All)
  * Continue migrating SQL scripts into Lambda (Drew)
  * Test run additional DSRA scenario (Drew)
- * Complete the building-level risk and CI impact models that are required for our DRR-Pathways project, (Murray) - 85% complete
- * Revise national exposure model parameters, and (Murray)
- * Provide ongoing support for the PostGIS database work that Will is working on and the ES/Kibana visualization
- work, as needed (Murray)
+ * Complete the building-level risk and CI impact models that are required for our DRR-Pathways project (Murray, Tiegan) - dangerously close
+ * Revise national exposure model parameters (Murray, Will) 
+ * Finish local stack environment (Joost, Drew)
+ * Get initial datasets into FGP (Joost)
+ * Fix self-intersection bug in PostGIS, re: error in ElasticSearch (Joost, Drew)
 
 ## Demos:
  * Kibana dashboard and API (Murray, Drew, Joost)
+ * Fullstack data deployment (Joost, Drew)
+ * Public view of FGP data collection in GitHub Pages, with branding (Murray)
+ * GMPE validation script (Tiegan)
+ * Engineering review for UBC updates (Tiegan)
+ * Demo our data collections in FGP (Joost) 
+ * HAZUS outputs for DRRP (Will)
