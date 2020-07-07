@@ -41,3 +41,7 @@ Minutes:
     - look into including the styling (Should Have)
 
 
+References:
+
+https://www.preventionweb.net/english/professional/networks/private/draft/
+JRC data download site: https://ghsl.jrc.ec.europa.eu/download.php
