@@ -1,6 +1,6 @@
 Hi all, as discussed last week let us set aside some time to brainstorm what we require of a public presence for our datasets on GitHub.
 
-Proposed agenda:
+# Proposed agenda
 
 1.	Establish the goal
 2.	Enumerate the high level requirements as user stories
@@ -9,7 +9,7 @@ Proposed agenda:
 
 https://pwgsc-nh.webex.com/meet/jvanuldenrcan.gc.ca
 
-Minutes:
+# Minutes
 
 1. Goal: Streamline access to published assets managed in GitHub
  - Users not experienced with GitHub
@@ -42,7 +42,7 @@ Minutes:
     - look into including the styling (Should Have)
 
 
-References:
+#References:
 
-https://www.preventionweb.net/english/professional/networks/private/draft/
-JRC data download site: https://ghsl.jrc.ec.europa.eu/download.php
+- https://www.preventionweb.net/english/professional/networks/private/draft/
+- JRC data download site: https://ghsl.jrc.ec.europa.eu/download.php
