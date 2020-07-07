@@ -22,6 +22,7 @@ Minutes:
  - Move assets in private repo(s) into a public repo.
  - Is the the canonical source?
  - Could be nested pages, linking to other repo(s)
+ - Could live under opener-platform repo
 
 2. high level requirements as user stories
 
