@@ -37,16 +37,17 @@ Hi all, as discussed last week let us set aside some time to brainstorm what we 
     - links to the assets
  - as a developer I would like to have access to the data with examples of usage (i.e. integration into a GIS or web application)
 
-3. **Review status of IP release**: To be discussed.
+3. **Review status of IP release**
+- To be discussed
 
-4. **Formats**:
+4. **Formats**
   - CSV
   - GeoJSON with indicators generated from PostGIS
   - GeoPackage with indicators generated from PostGIS
     - look into including the styling (Should Have)
 
 
-# References:
+# References
 
 - https://www.preventionweb.net/english/professional/networks/private/draft/
 - JRC data download site: https://ghsl.jrc.ec.europa.eu/download.php
