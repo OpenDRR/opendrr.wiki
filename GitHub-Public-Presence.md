@@ -22,7 +22,7 @@ Hi all, as discussed last week let us set aside some time to brainstorm what we 
  - Community engagement component (TBD): guideline series on how to use the products (could exist here...), training materials such as videos, support for a community of practice
     - UNISDR has developed a Community Engagement module that we could use (https://www.preventionweb.net/english/professional/networks/)
  - Principle: transparency, provinance
- - Principle: FAIR
+ - Principle: [FAIR](https://libereurope.eu/wp-content/uploads/2017/12/LIBER-FAIR-Data.pdf)
  - Move assets in private repo(s) into a public repo.
  - Is the the canonical source?
  - Could be nested pages, linking to other repo(s)
