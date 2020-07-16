@@ -11,6 +11,7 @@
  * ~Continue migrating SQL scripts into Lambda (Drew)~ 
  * Test run additional DSRA scenario (Drew) > Sprint 14 [ongoing]
  * Complete the building-level risk and CI impact models that are required for our DRR-Pathways project (Murray, Tiegan) > Sprint 14
+ * Complete linear hazus modelling for DRR-Pathways project (Will)
  * Revise national exposure model parameters (Murray, Will) > Sprint 14
  * Finish local stack environment (Joost, Drew) > Sprint 14 [almost!]
  * Get initial datasets into FGP (Joost) > Sprint 14 
