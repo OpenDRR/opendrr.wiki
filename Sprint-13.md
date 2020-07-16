@@ -1,4 +1,4 @@
-### Due by July 2, 2020
+### Due by July ~2~16, 2020
 
 ## Sprint Goals:
  * Finish 2020 GMPE's (Tiegan)
