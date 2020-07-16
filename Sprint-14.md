@@ -12,7 +12,6 @@
  * Revise national exposure model parameters (Murray, Will)
  * Finish local stack environment (Joost, Drew)
  * Get initial datasets into FGP (Joost)
- * Fix self-intersection bug in PostGIS, re: error in ElasticSearch (Joost, Drew) > Sprint 14 - add fix script to Python compose container.
 
 ## Demos:
  * Kibana dashboard and API (Murray, Drew, Joost)
