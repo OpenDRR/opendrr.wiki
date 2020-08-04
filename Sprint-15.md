@@ -10,6 +10,7 @@
  * Test run additional DSRA/PSRA(if available) scenario (Drew)
  * Get initial datasets (Social Vulnerability (SoVi), Multi-hazard Threat (MH), Physical Exposure) into FGP (Joost & Murray)
  * Reach out to partners (Nicky)
+ * Revise architecture documentation and submit to CIOSB (Joost)
 
 ## Demos:
  * Kibana dashboard and API (Murray, Drew, Joost) - Add task for dashboard config
