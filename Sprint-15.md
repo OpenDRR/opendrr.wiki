@@ -11,6 +11,8 @@
  * Get initial datasets (Social Vulnerability (SoVi), Multi-hazard Threat (MH), Physical Exposure) into FGP (Joost & Murray)
  * Reach out to partners (Nicky)
  * Revise architecture documentation and submit to CIOSB (Joost)
+ * Documentation of collections in GitHub (Murray)
+ * Workflow for aggregating site level and aggregate risk models (Murray)
 
 ## Demos:
  * Kibana dashboard and API (Murray, Drew, Joost) - Add task for dashboard config
