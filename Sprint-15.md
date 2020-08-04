@@ -13,6 +13,7 @@
  * Revise architecture documentation and submit to CIOSB (Joost)
  * Documentation of collections in GitHub (Murray)
  * Workflow for aggregating site level and aggregate risk models (Murray)
+ * Pathways update result for potable water results (Will)
 
 ## Demos:
  * Kibana dashboard and API (Murray, Drew, Joost) - Add task for dashboard config
