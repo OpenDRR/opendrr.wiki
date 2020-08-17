@@ -22,5 +22,4 @@
  * GMPE validation script (Tiegan)
  * Engineering review for UBC updates (Tiegan)
  * Demo our data collections in FGP (Joost) [metadata complete and in draft]
- * 
 
