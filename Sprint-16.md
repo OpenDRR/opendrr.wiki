@@ -18,7 +18,7 @@
  * Initial design concept for GitHub Pages site (Joost, Michael)
 
 ## Demos:
- * Kibana dashboard and API (Murray, Drew, Joost) - Add task for dashboard config
+ * Kibana dashboard and API (Murray, Drew, Joost) - ~Add task for dashboard config~
  * GMPE validation script (Tiegan)
  * Engineering review for UBC updates (Tiegan)
  * Demo our data collections in FGP (Joost) [metadata complete and in draft]
