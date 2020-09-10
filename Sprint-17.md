@@ -19,7 +19,8 @@
  * ~Setting up analytic framework for national seismic risk model (Murray) (37 regions in Canada)~
 
 ## Demos:
- * Demo our data collections in FGP (Joost) [metadata complete and in draft]
+ * Demo our data collections in FGP (Joost) [metadata complete and in draft] > Sprint 18
  * Draft UX/Information Architecture for GitHub Pages (Michael)
- * Job scripts (Murray, Drew)
+ * ~Job scripts (Murray, Drew)~
+ * ~QGIS demo (Joost)~
 
