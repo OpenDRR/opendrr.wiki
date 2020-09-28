@@ -5,7 +5,8 @@
  * Finalize views & support edits/revisions (Will)
  * Pathways update result for transportation features results (Will)
  * Enhance the Kibana dashboard/visualizations (Murray, Drew)
- * PSRA scenarios in the stack (Drew)  > Sprint 19
+ * Generate complete suite of PSRA model outputs for BC (Murray)
+ * PSRA model outputs in the stack (Drew)  > Sprint 19
  * Human Settlement layer into ES and OGC services (Drew) - in PostGIS now
  * Site level data for physical exposure (Will)
  * 3 finalized scenario runs for Charlevoix, Cascade, Denali (Tiegan) > Sprint 19
