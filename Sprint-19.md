@@ -5,6 +5,7 @@
  * Finalize views & support edits/revisions (Will)
  * Pathways update result for transportation features results (Will)
  * Enhance the Kibana dashboard/visualizations (Murray, Drew)
+ * Validate hazard component of CanadaSRM2 (Murray)
  * Generate complete suite of PSRA model outputs for BC (Murray)
  * PSRA model outputs in the stack (Drew)  > Sprint 19
  * Human Settlement layer into ES and OGC services (Drew) - in PostGIS now
