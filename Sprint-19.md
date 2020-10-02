@@ -24,6 +24,5 @@
  * Draft UX/Information Architecture for GitHub Pages and functional prototype (Michael)
  * Integration of social and physical exposure models (Murray)
  * Global human settlement layer data in Kibana (Drew)
- * 
 
 
