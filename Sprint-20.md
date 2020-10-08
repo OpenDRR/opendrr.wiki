@@ -16,6 +16,7 @@
  * Strategy for implementing shake maps in OpenQuake (Tiegan)
  * Adjust PSRA model parameters to optimize computational performance (Murray) 
  * Validate PSRA results and documentation (Murray)
+ * FR/EN pages in GitHub Pages (Michael)
 
 ## Demos:
  * Demo our data collections in FGP (Joost) [metadata complete and in draft]
