@@ -2,13 +2,13 @@
 
 ## Sprint Goals:
  * Store draft (pre-release) outputs in a public repo (GeoJSON, Geopackage) (Will, Drew, Joost, Michael) > 21 (Joost)
- * Finalize views & support edits/revisions (Will) > 21
- * Enhance the Kibana dashboard/visualizations (Murray, Drew) > 21
- * Generate complete suite of PSRA model outputs for BC (Murray) > 21 (3 of 5 are complete - could be week to 10 days to resolve issue)
- * PSRA model outputs in the stack (Drew) * need test data - Murray to provide sample data * > 21
+ * Finalize views & support edits/revisions (Will)
+ * Enhance the Kibana dashboard/visualizations (Murray, Drew)
+ * Generate complete suite of PSRA model outputs for BC (Murray) (3 of 5 are complete - could be week to 10 days to resolve issue)
+ * PSRA model outputs in the stack (Drew) * need test data - Murray to provide sample data *
  * Human Settlement layer into ES and OGC services (Drew) > 21 (almost done - need to review PR > Joost) 
- * Benchmark manuscript draft (Tiegan) > 21
- * RiskProfiler contractor onboard (Joost) > 21
+ * Benchmark manuscript draft (Tiegan)
+ * RiskProfiler contractor onboard (Joost)
  * Automate .md generation (Michael & Joost)
  * Classical hazard and classical damage for Canada (Murray)
  * Collaborate with GEM to resolve block on damage calculator (Murray)
