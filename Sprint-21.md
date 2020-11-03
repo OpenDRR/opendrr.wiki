@@ -19,3 +19,6 @@
 ## Demos:
  * Demo GitHub pages site (Michael)
  * GeoBC sample queries in ES (Tiegan, Joost, Drew)
+
+## Discussion:
+ * final data layers to FGP (Will & team)
