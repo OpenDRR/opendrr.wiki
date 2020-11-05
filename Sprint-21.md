@@ -17,8 +17,8 @@
  * ~Resolve boundary file issues (Will)~
 
 ## Demos:
- * Demo GitHub pages site (Michael)
- * GeoBC sample queries in ES (Tiegan, Joost, Drew)
+ * ~Demo GitHub pages site (Michael)~
+ * GeoBC sample queries in ES (Tiegan, Joost, Drew) > 22
 
 ## Discussion:
  * Final data layers to FGP (Will & team)
