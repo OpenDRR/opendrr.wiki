@@ -21,4 +21,5 @@
  * GeoBC sample queries in ES (Tiegan, Joost, Drew)
 
 ## Discussion:
- * final data layers to FGP (Will & team)
+ * Final data layers to FGP (Will & team)
+ * Data layers for ThoughtSpot 
