@@ -22,4 +22,7 @@
 
 ## Discussion:
  * Final data layers to FGP (Will & team)
- * Data layers for ThoughtSpot 
+ * Data layers for ThoughtSpot
+   * Cascadia Scenario, with Human Settlement Layer
+   * Just BC
+   * Just the indicators
