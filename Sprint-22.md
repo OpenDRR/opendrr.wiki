@@ -18,6 +18,7 @@
  * GitHub Pages Workshop/Feedback on UX flow (Joost, Michael)
  * Hire for DevOps resource (Joost, Drew)
  * Dynamic aggregation in ES (Joost)
+ * Data and documentation to ThoughtSpot (Murray, Joost)
 
 ## Demos:
  * GeoBC sample queries in ES (Tiegan, Joost, Drew)
