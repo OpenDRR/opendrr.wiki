@@ -22,5 +22,5 @@
 
 ## Demos:
  * GeoBC sample queries in ES (Tiegan, Joost, Drew) - Sprint 23
- * Michael (GitHub Pages)
- * URBC Session demo from the 17th (Murray, Tiegan)
+ * ~Michael (GitHub Pages)~
+ * ~URBC Session demo from the 17th (Murray, Tiegan)~
