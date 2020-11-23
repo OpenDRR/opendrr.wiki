@@ -5,8 +5,8 @@
  * Finalize views & support edits/revisions (Will)
  * ~Enhance the Kibana dashboard/visualizations (Murray, Drew)~ Let's break this up into Risk Profile Templates as per Tableau (URBC Session outputs) - * Murray to send Joost presentation and we can choose a couple to focus on immediately *
  * PSRA model outputs in the stack (Drew) * need test data - Murray to provide sample data *
- * Benchmark manuscript draft (Tiegan) * Joost to check progress *
- * Public repo and documentation (Tiegan) * Joost to check progress *
+ * Benchmark manuscript draft (Tiegan)
+ * Public repo and documentation (Tiegan)
  * Load national classical damage and event based risk into PSRA scripts (Murray, Will) 
  * Validate outputs of PSRA transformation scripts (Murray, Will)
  * Send VS30 values to Moti (Tiegan) * Joost to check progress *
