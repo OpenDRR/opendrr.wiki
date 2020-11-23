@@ -21,7 +21,6 @@
 ## Demos:
  * GeoBC sample queries in ES (Tiegan, Joost, Drew)
  * PSRA and/or Shake map in ES (Drew)
- * 
 
 ## Links:
  * Link to City-X presentation with sample dashboard views: https://www.dropbox.com/s/f61ycdrt5pip3iv/City-X_Tour_mj.pptx?dl=0
