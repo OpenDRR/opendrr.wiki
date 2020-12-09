@@ -5,6 +5,17 @@
 * Enumerate dissemination points for OpenDRR assets
   * Describe how the assets will be provided for each dissemination point (e.g. format(s), structure [by P/T, ER, CD], etc.)
 
+## Asset Types
+
+### 1.
+* 
+
+### 2.
+* 
+
+### 3. 
+* 
+
 ## Dissemination Points
 
 ### 1. OGC Open API - Features
