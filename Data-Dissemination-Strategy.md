@@ -1,9 +1,16 @@
 ## Agenda
 
 * Enumerate asset types flagged for dissemination
-  * Enumerate components of each asset type (e.g. metadata, documentation [e.g. indicators], data, scripts, etc.)
+  * Enumerate components of each asset type. For example: 
+    * metadata
+    * documentation [e.g. indicators]
+    * data
+    * scripts
 * Enumerate dissemination points for OpenDRR assets
-  * Describe how the assets will be provided for each dissemination point (e.g. format(s), structure [by P/T, ER, CD], etc.)
+  * Describe how the assets will be provided for each dissemination point. For example:
+    * format(s)
+    * structure [by P/T, ER, CD, etc.]
+    * bilingual
 
 ## Asset Types
 
