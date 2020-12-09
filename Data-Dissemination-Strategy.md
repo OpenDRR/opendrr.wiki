@@ -6,6 +6,7 @@
     * documentation [e.g. indicators]
     * data
     * scripts
+    * legend files
 * Enumerate dissemination points for OpenDRR assets
   * Describe how the assets will be provided for each dissemination point. For example:
     * format(s)
