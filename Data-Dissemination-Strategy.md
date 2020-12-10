@@ -13,6 +13,10 @@
     * structure [by P/T, ER, CD, etc.]
     * bilingual
 
+## Supporting Documentation
+* https://docs.google.com/spreadsheets/d/1702puLJDT5-TcQRHBiFfA5XxYJ60H07FNGnsjbAbMmE/edit#gid=758276331
+
+
 ## Asset Types
 
 ### 1.
