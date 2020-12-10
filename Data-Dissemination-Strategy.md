@@ -1,3 +1,5 @@
+Meeting to discuss strategy for OpenDRR dissemination. Will resolve https://github.com/OpenDRR/opendrr-platform/issues/90.
+
 ## Agenda
 
 * Enumerate asset types flagged for dissemination
