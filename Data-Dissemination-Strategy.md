@@ -35,13 +35,17 @@ This is the canonical source for raw data.
 * 
 
 ### 3. OpenDRR Repository via GitHub Pages
-* 
+CORS enabled access to logically structured data
+
+* GeoPackage (GPKG) - DEFAULT
+* GeoJSON???
 
 ### 4. RiskProfiler
-* Links to datasets on FGP?
+* Links to datasets/documentation on FGP
 
 ### 5. FGP/Open Data Portal
-* National scale datasets
+National scale datasets with supporting documentation
+
 * ESRI REST services
 * OGC WMS
 * FTP Download
