@@ -35,7 +35,7 @@ This is the canonical source for raw data.
 * 
 
 ### 3. OpenDRR Repository via GitHub Pages
-CORS enabled access to logically structured data
+CORS enabled access to logically structured datasets
 
 * GeoPackage (GPKG) - DEFAULT
 * GeoJSON???
