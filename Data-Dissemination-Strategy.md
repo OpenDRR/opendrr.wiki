@@ -18,7 +18,7 @@ Meeting to discuss strategy for OpenDRR dissemination. Will resolve https://gith
 ## Supporting Documentation
 * https://docs.google.com/spreadsheets/d/1702puLJDT5-TcQRHBiFfA5XxYJ60H07FNGnsjbAbMmE/edit#gid=758276331
 * https://github.com/OpenDRR/documentation/blob/master/indicators/RiskMetricIndicators_Dec2020.xlsx
-
+* https://www.figma.com/file/SbE720UFD1mpXf2Wxrso0W/Untitled?node-id=0%3A1
 
 ## Asset Types
 
