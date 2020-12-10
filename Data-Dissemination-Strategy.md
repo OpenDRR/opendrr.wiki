@@ -15,6 +15,7 @@
 
 ## Supporting Documentation
 * https://docs.google.com/spreadsheets/d/1702puLJDT5-TcQRHBiFfA5XxYJ60H07FNGnsjbAbMmE/edit#gid=758276331
+* https://github.com/OpenDRR/documentation/blob/master/indicators/RiskMetricIndicators_Dec2020.xlsx
 
 
 ## Asset Types
