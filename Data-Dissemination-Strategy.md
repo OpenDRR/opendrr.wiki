@@ -41,4 +41,7 @@ This is the canonical source for raw data.
 *
 
 ### 5. FGP/Open Data Portal
-* 
+* National scale datasets
+* ESRI REST services
+* OGC WMS
+* FTP Download
