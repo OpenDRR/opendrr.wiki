@@ -1,5 +1,7 @@
 Meeting to discuss strategy for OpenDRR dissemination. Will resolve https://github.com/OpenDRR/opendrr-platform/issues/90.
 
+**_December 10, 2020 - 15:30-16:30_**
+
 ## Attendees
 
 * [x] Nicky H.
@@ -59,13 +61,13 @@ Meeting to discuss strategy for OpenDRR dissemination. Will resolve https://gith
 This is the canonical source for raw data.
 
 1. Raw scenario modelling outputs (OpenQuake outputs) - risk analysts
-  * CSV
+   * CSV
 3. Seismic risk inputs (exposure datasets, VS30, fragility, vulnerability functions)
-  * CSV
+   * CSV
 4. Raw seismic risk outputs (OpenQuake outputs)
-  * CSV
+   * CSV
 9. Geometries
-  * GPKG
+   * GPKG
 
 ### 3. OpenDRR Repository via GitHub Pages
 CORS enabled access to logically structured datasets
@@ -106,4 +108,5 @@ National scale datasets with supporting documentation
 
 ### Final notes
 
-* Decision point: all indicators per file!
+* Decision point: layers will contain all indicators
+* Realization: earthquake scenario indicator layer spans economic regions
