@@ -50,12 +50,12 @@ Meeting to discuss strategy for OpenDRR dissemination. Will resolve https://gith
 
 ### 1. OGC Open API - Features
 
-5. Social vulnerability layers 
-6. Physical exposure layers 
-7. Multi-hazard threats layer
-8. Risk Dynamics layer
-10. Earthquake scenario indicators
-11. Seismic risk indicators 
+* Social vulnerability layers 
+* Physical exposure layers 
+* Multi-hazard threats layer
+* Risk Dynamics layer
+* Earthquake scenario indicators
+* Seismic risk indicators 
 
 ### 2. GitHub Data Repositories
 This is the canonical source for raw data.
@@ -73,17 +73,17 @@ This is the canonical source for raw data.
 CORS enabled access to logically structured datasets
 
 Assets:
-5. Social vulnerability layers 
-6. Physical exposure layers 
-7. Multi-hazard threats layer
-8. Risk Dynamics layer
-10. Earthquake scenario indicators
-11. Seismic risk indicators
+* Social vulnerability layers 
+* Physical exposure layers 
+* Multi-hazard threats layer
+* Risk Dynamics layer
+* Earthquake scenario indicators
+* Seismic risk indicators
 
 Structure:
-* All indicators per file
-* Province and query by ER
-**** scenario catalogue crosses boundaries *** !!!!
+* All indicators per layer
+* Segmented by province and ideally ER segmentation by query 
+* NOTE: scenario catalogue crosses boundaries!
 
 Formats:
 * GeoPackage (GPKG) - DEFAULT
@@ -95,12 +95,12 @@ Formats:
 ### 5. FGP/Open Data Portal
 National scale datasets with supporting documentation
 
-5. Social vulnerability layers 
-6. Physical exposure layers 
-7. Multi-hazard threats layer
-8. Risk Dynamics layer
-10. *** Earthquake scenario indicators *** TBD
-11. Seismic risk indicators
+* Social vulnerability layers 
+* Physical exposure layers 
+* Multi-hazard threats layer
+* Risk Dynamics layer
+* *** Earthquake scenario indicators *** TBD
+* Seismic risk indicators
 
 Formats:
 * ESRI REST services
