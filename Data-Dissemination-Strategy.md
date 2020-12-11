@@ -87,7 +87,7 @@ Structure:
 
 Formats:
 * GeoPackage (GPKG) - DEFAULT
-* GeoJSON???
+* GeoJSON (TBD)
 
 ### 4. RiskProfiler
 * Links to datasets/documentation on FGP
