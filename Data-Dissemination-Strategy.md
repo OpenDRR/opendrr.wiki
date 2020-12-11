@@ -2,7 +2,13 @@ Meeting to discuss strategy for OpenDRR dissemination. Will resolve https://gith
 
 ## Attendees
 
-[ ] Nicky H.
+* [x] Nicky H.
+* [x] Murray J.
+* [x] Drew, R.
+* [x] Tiegan, H.
+* [x] Will, C.
+* [x] Michael, C.
+* [x] Joost, vU.
 
 ## Agenda
 
