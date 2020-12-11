@@ -102,6 +102,7 @@ National scale datasets with supporting documentation
 10. *** Earthquake scenario indicators *** TBD
 11. Seismic risk indicators
 
+Formats:
 * ESRI REST services
 * OGC WMS
 * FTP Download
