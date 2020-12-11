@@ -20,26 +20,41 @@ Meeting to discuss strategy for OpenDRR dissemination. Will resolve https://gith
 * https://github.com/OpenDRR/documentation/blob/master/indicators/RiskMetricIndicators_Dec2020.xlsx
 * https://www.figma.com/file/SbE720UFD1mpXf2Wxrso0W/Untitled?node-id=0%3A1
 
-## Asset Types
+## Asset Types [supporting documentation]
 
-### 1.
-*
-
-### 2.
-* 
-
-### 3. 
-* 
+1. Raw scenario modelling outputs (OpenQuake outputs) - risk analysts [2 OpenFiles]
+3. Seismic risk inputs (exposure datasets, VS30, fragility, vulnerability functions)
+4. Raw seismic risk outputs (OpenQuake outputs) [OpenFile]
+5. Social vulnerability layers [OpenFile]
+6. Physical exposure layers [OpenFile]
+7. Multi-hazard threats layer [OpenFile]
+8. Risk Dynamics layer [OpenFile]
+9. Geometries
+10. Earthquake scenario indicators [OpenFile?]
+11. Seismic risk indicators [OpenFile]
+12. Multimedia files (documentation)
 
 ## Dissemination Points
 
 ### 1. OGC Open API - Features
-* 
+5. Social vulnerability layers 
+6. Physical exposure layers 
+7. Multi-hazard threats layer
+8. Risk Dynamics layer
+10. Earthquake scenario indicators
+11. Seismic risk indicators 
 
 ### 2. GitHub Data Repositories
 This is the canonical source for raw data.
 
-* 
+1. Raw scenario modelling outputs (OpenQuake outputs) - risk analysts
+  * CSV
+3. Seismic risk inputs (exposure datasets, VS30, fragility, vulnerability functions)
+  * CSV
+4. Raw seismic risk outputs (OpenQuake outputs)
+  * CSV
+9. Geometries
+  * GPKG
 
 ### 3. OpenDRR Repository via GitHub Pages
 CORS enabled access to logically structured datasets
