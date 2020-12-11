@@ -37,6 +37,7 @@ Meeting to discuss strategy for OpenDRR dissemination. Will resolve https://gith
 ## Dissemination Points
 
 ### 1. OGC Open API - Features
+
 5. Social vulnerability layers 
 6. Physical exposure layers 
 7. Multi-hazard threats layer
@@ -59,6 +60,20 @@ This is the canonical source for raw data.
 ### 3. OpenDRR Repository via GitHub Pages
 CORS enabled access to logically structured datasets
 
+Assets:
+5. Social vulnerability layers 
+6. Physical exposure layers 
+7. Multi-hazard threats layer
+8. Risk Dynamics layer
+10. Earthquake scenario indicators
+11. Seismic risk indicators
+
+Structure:
+* All indicators per file
+* Province and query by ER
+**** scenario catalogue crosses boundaries *** !!!!
+
+Formats:
 * GeoPackage (GPKG) - DEFAULT
 * GeoJSON???
 
@@ -68,6 +83,17 @@ CORS enabled access to logically structured datasets
 ### 5. FGP/Open Data Portal
 National scale datasets with supporting documentation
 
+5. Social vulnerability layers 
+6. Physical exposure layers 
+7. Multi-hazard threats layer
+8. Risk Dynamics layer
+10. *** Earthquake scenario indicators *** TBD
+11. Seismic risk indicators
+
 * ESRI REST services
 * OGC WMS
 * FTP Download
+
+### Final notes
+
+* Decision point: all indicators per file!
