@@ -22,10 +22,10 @@
 
 
 ## Demos:
-* Demo FGP Stack (Joost)
+* Demo FGP Stack (Joost) > Move to Sprint 26 - Still in progress
 * Demo FGP Records (Level 1 maybe 2) (Joost)
 * Public repo and documentation (Tiegan)
 * Shakemap Grid (Will, Drew)
 * Dashboard (Drew)
-* GitHub pages (Michael
+* GitHub pages (Michael)
 
