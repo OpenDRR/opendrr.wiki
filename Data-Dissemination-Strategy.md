@@ -46,6 +46,10 @@ Meeting to discuss strategy for OpenDRR dissemination. Will resolve https://gith
 11. Seismic risk indicators [OpenFile]
 12. Multimedia files (documentation)
 
+## Dissemination Geometry Aggregation
+
+Data will be aggregated at the Settlement Area (SA) [aka Dissemination Area] geometry. - confirmed in meeting on 21-Jan-2021.
+
 ## Dissemination Points
 
 ### 1. OGC Open API - Features
