@@ -2,6 +2,7 @@ Welcome to the Open DRR Wiki / Bienvenue sur l'Open DRR Wiki
 
 #  Sprints
 
+* [Sprint 27 - Due February 11, 2021](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-27) (Planned)
 * **[Sprint 26 - Due January 28, 2021](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-26) (Current)**
 * [Sprint 25 - Due January 14, 2021](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-25) (Closed)
 * [Sprint 24 - Due December 17, 2020](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-24) (Closed)
