@@ -3,7 +3,6 @@
 ## Sprint Goals:
 * Store draft (pre-release) outputs in a public repo (~GeoJSON~, Geopackage) (Will, Drew, Joost, Michael) broken up by ER - IN PROGRESS BUT CLOSE > Demo in week of 18th.
 * Finalize views & support edits/revisions (Will)
-* Kibana dashboard [building damage](https://github.com/OpenDRR/opendrr-api/issues/57) (Drew) > Sprint 27
 * PSRA model outputs in the stack (Will, Drew) - 50-75% done
 * Benchmark manuscript draft (Tiegan)
 * Public repo and documentation (Tiegan)
