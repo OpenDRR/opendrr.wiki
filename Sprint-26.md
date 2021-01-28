@@ -1,7 +1,7 @@
 ### Due by January 28, 2021
 
 ## Sprint Goals:
-* Store draft (pre-release) outputs in a public repo (~GeoJSON~, Geopackage) (Will, Drew, Joost, Michael) broken up by ER - IN PROGRESS BUT CLOSE > Demo in week of 18th.
+* Store draft (pre-release) outputs in a public repo (~GeoJSON~, Geopackage) (Will, Drew, Joost, Michael) broken up by ER - IN PROGRESS BUT CLOSE
 * Finalize views & support edits/revisions (Will)
 * PSRA model outputs in the stack (Will, Drew) - 50-75% done
 * Benchmark manuscript draft (Tiegan)
