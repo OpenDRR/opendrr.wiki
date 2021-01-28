@@ -7,7 +7,7 @@
 * Benchmark manuscript draft (Tiegan) > Sprint 27
 * Public repo and documentation (Tiegan) > Sprint 27
 * Dynamic aggregation in ES (Joost) - Waiting on local install (now going to be on AWS)  > Sprint 27
-* Reformulate the query for Bbox and Nearest queries (Joost with Drew) > Sprint 27 (Joost to schedule time)
+* Reformulate the query for Bbox and Nearest queries (Joost with Drew) > Sprint 27 (Joost to schedule time) See issue: https://github.com/OpenDRR/opendrr-api/issues/51
 * ~Re-run classical hazard calculations (Murray) - in progress, 95% done~
 * Review FGP data layers (Will, Murray, Drew, Joost [metadata]) - Feedback to Joost please  > Sprint 27
 * Incorporate fragility and vulnerability from GitHub (Tiegan) - still waiting on GEM  > Sprint 27
