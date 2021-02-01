@@ -16,9 +16,9 @@
 
 
 ## Demos:
-* Demo FGP Stack (Joost) > Pending review > Sprint 27
-* Demo BBox and Nearest queries (Joost, Drew) > Sprint 27
-* Demo AWS stack if ready (Joost, Arash) > Sprint 27
+* Demo FGP Stack (Joost) > Pending review
+* Demo BBox and Nearest queries (Joost, Drew)
+* Demo AWS stack if ready (Joost, Arash)
 
 
 
