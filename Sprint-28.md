@@ -1,5 +1,3 @@
-* test some of the queries in ES from Murray's sheet (Joost, Drew, Will)
-
 ### Due by February 25, 2021
 
 ## Sprint Goals:
@@ -19,6 +17,7 @@
 * PSRA workflow issues (Will, Drew) *get Arash to test*
 * DSRA scenario issues (Will, Drew) *get Arash to test*
 * Hazard Threat Assessment documentation (Philip, Murray)
+* Test some of the queries in ES from Murray's sheet on Google Drive (Joost, Drew, Will)
 
 ## Demos:
 * FGP Level 1 (Joost) > Pending review
