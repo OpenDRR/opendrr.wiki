@@ -21,6 +21,8 @@
 * Test some of the Hazard Threat Indicator queries in ES from Murray's sheet on Google Drive (Joost, Drew, Will) >>> Move to Sprint 29
 * Economic region maps (Michael)
 * Integrate GitHub API into updates panel on main page (Michael)
+* Create GitHub Pages organization site, see [OpenDRR/opendrr.github.io](https://github.com/OpenDRR/opendrr.github.io) (Anthony)
+* Turning [docs/opendrr-platform.adoc](https://github.com/OpenDRR/documentation/blob/master/docs/opendrr-platform.adoc) into GCWeb-themed HTML (GitHub Pages), see [OpenDRR/documentation#2](https://github.com/OpenDRR/documentation/issues/2) (Anthony)
 
 ## Demos:
 * FGP Level 1 (Joost) > Pending review
