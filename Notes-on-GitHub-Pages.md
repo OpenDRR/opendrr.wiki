@@ -36,7 +36,7 @@ Demo: https://wet-boew.github.io/gcweb-jekyll/
 
 This is being used because of the added [Leaflet](https://leafletjs.com/) integration to display mobile-friendly interactive maps.
 
-## AsciiDoc
+## Convert dissertation papers in AsciiDoc format to GitHub Pages
 
 https://github.com/OpenDRR/documentation/blob/master/docs/opendrr-platform.adoc
 
@@ -60,7 +60,9 @@ Jekyll:
 
 ## Future explorations
 
-* [Working with Netlify CMS and GitHub Pages – SB-PH](https://sb-ph.com/posts/2019/01/working-with-netlify-cms-and-github-pages/)
+* Netlify CMS
+    * [Netlify CMS requirements · Issue #7 · canada-ca/canada-ca-jekyll-boilerplate](https://github.com/canada-ca/canada-ca-jekyll-boilerplate/issues/7)
+    * [Working with Netlify CMS and GitHub Pages – SB-PH](https://sb-ph.com/posts/2019/01/working-with-netlify-cms-and-github-pages/)
 * [Quire (Getty Publications) | Getty Publications | The Getty](https://www.getty.edu/publications/digital/platforms-tools.html) (looks very pretty, but more for arts-related electronic publications?)
     * https://github.com/thegetty/quire
     * Tutorial and documentation: https://quire.netlify.app/
