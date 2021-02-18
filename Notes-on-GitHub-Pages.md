@@ -63,6 +63,9 @@ Jekyll:
 * Netlify CMS
     * [Netlify CMS requirements · Issue #7 · canada-ca/canada-ca-jekyll-boilerplate](https://github.com/canada-ca/canada-ca-jekyll-boilerplate/issues/7)
     * [Working with Netlify CMS and GitHub Pages – SB-PH](https://sb-ph.com/posts/2019/01/working-with-netlify-cms-and-github-pages/)
+    * https://www.reddit.com/r/webdev/comments/8r9rdl/user_auth_with_netlify_without_identity/
+    * https://github.com/vencax/netlify-cms-github-oauth-provider
+    * https://cnly.github.io/2018/04/14/just-3-steps-adding-netlify-cms-to-existing-github-pages-site-within-10-minutes.html
 * [Quire (Getty Publications) | Getty Publications | The Getty](https://www.getty.edu/publications/digital/platforms-tools.html) (looks very pretty, but more for arts-related electronic publications?)
     * https://github.com/thegetty/quire
     * Tutorial and documentation: https://quire.netlify.app/
