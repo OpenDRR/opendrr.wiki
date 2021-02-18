@@ -1,4 +1,4 @@
-# Notes on GitHub Pages related to the OpenDRR Project
+Notes on GitHub Pages related to the OpenDRR Project
 
 _(very early draft, work-in-progress)_
 
