@@ -21,7 +21,7 @@ but fortunately, as long as we are careful, all these sites can co-exist togethe
 
 * [Figma](https://www.figma.com/file/SbE720UFD1mpXf2Wxrso0W/Untitled?node-id=0%3A1) (See [[Data Dissemination Strategy]])
 
-## Themes / template
+## Themes / templates
 
 ### 1. canada-ca/canada-ca-jekyll-boilerplate
 
@@ -29,6 +29,8 @@ Pulls in [wet-boew/gcweb-jekyll](https://github.com/wet-boew/gcweb-jekyll) as a 
 
 Based on GCWeb [FIXME]
 * [Working examples - Canada.ca](https://ssl-templates.services.gc.ca/app/cls/wet/gcweb/v4_0_18/demos/index-en.html?wbdisable=true)
+
+Confused?  See [What is the difference with the wet-boew/gcweb-jekyll variant? · Issue #1 · canada-ca/canada-ca-jekyll-boilerplate](https://github.com/canada-ca/canada-ca-jekyll-boilerplate/issues/1)
 
 Demo: https://wet-boew.github.io/gcweb-jekyll/
 
