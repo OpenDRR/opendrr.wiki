@@ -1,6 +1,6 @@
 Notes on GitHub Pages related to the OpenDRR Project
 
-_(very early draft, work-in-progress)_
+_(early draft, work-in-progress)_
 
 ## Structure under https://opendrr.github.io/
 
@@ -38,9 +38,17 @@ Demo: https://wet-boew.github.io/gcweb-jekyll/
 
 This is being used because of the added [Leaflet](https://leafletjs.com/) integration to display mobile-friendly interactive maps.
 
-## Convert dissertation papers in AsciiDoc format to GitHub Pages
+This was (sort of) forked from [wet-boew/gcweb-jekyll@e0551ba](https://github.com/wet-boew/gcweb-jekyll/commit/e0551bae3d9e5ef79ca89a35b83b99c7c14069cb) which is extended to create https://opendrr.github.io/data, for example.
+
+## Convert research papers from AsciiDoc format to HTML GitHub Pages
 
 https://github.com/OpenDRR/documentation/blob/master/docs/opendrr-platform.adoc
+
+The jekyll-asciidoc to the rescue!  It works pretty well!  Unfortunately, it is not one of GitHub's whitelisted plugin, see https://pages.github.com/versions/
+
+Potential solutions:
+* https://github.com/marketplace/actions/jekyll-actions (Docker)
+* https://github.com/limjh16/jekyll-action-ts (JavaScript)
 
 Some potential solutions:
 * [asciidoctor-ghpages-action/asciidoctor-ghpages.yml at main · manoelcampos/asciidoctor-ghpages-action](https://github.com/manoelcampos/asciidoctor-ghpages-action/blob/main/.github/workflows/asciidoctor-ghpages.yml)
