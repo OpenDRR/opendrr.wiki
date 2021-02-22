@@ -11,11 +11,11 @@
   * [ ] Prep indicator tables (next to final) for FGP documentation resources (Murray, Joost) **Blocking** Solid draft in place
   * [ ] Prep legend files for FGP data (Phil) **Blocking**
 * Incorporate fragility and vulnerability from GitHub (Tiegan) - files now available - need to figure out how to keep these current
-* Review preview mode on GitHub pages (Michael and team) *Blocked - waiting on updated layers*
+* Review preview mode on GitHub pages (Michael and team) **Blocked** - waiting on updated layers in FGP
 * Replace COPY commands in SQL scripts for AWS deployment (Will, Drew, Joost) **Blocking for AWS** [See issue](https://github.com/OpenDRR/model-factory/issues/46) *nearly done*
-  * PSRA workflow issues (Will, Drew) *get Arash to test*
-  * DSRA scenario issues (Will, Drew) *get Arash to test*
-* Hazard Threat Assessment documentation (Philip, Murray)
+* PSRA workflow issues (Will, Drew) *get Arash to test*
+* DSRA scenario issues (Will, Drew) *get Arash to test*
+* Hazard Threat Assessment documentation (Philip, Murray) [See issue](https://github.com/OpenDRR/canada-srm2/issues/31)
 * Economic region maps (Michael)
 * Integrate GitHub API into updates panel on main page (Michael)
 * Create GitHub Pages organization site, see [OpenDRR/opendrr.github.io](https://github.com/OpenDRR/opendrr.github.io) (Anthony)
