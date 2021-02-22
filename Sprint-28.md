@@ -9,7 +9,7 @@
 * Fix and publish FGP records (Joost)
   * [ ] Review FGP data layers (Murray, Phil, Tiegan, Joost [metadata])
   * [ ] Prep indicator tables (next to final) for FGP documentation resources (Murray, Joost) **Blocking** Solid draft in place
-  * [ ] Prep legend files for FGP data (Phil) **Blocking**
+  * [ ] Prep legend files for FGP data (Phil) **Blocking** [See issue](https://github.com/OpenDRR/data/issues/24)
 * Incorporate fragility and vulnerability from GitHub (Tiegan) - files now available - need to figure out how to keep these current
 * Review preview mode on GitHub pages (Michael and team) **Blocked** - waiting on updated layers in FGP
 * Replace COPY commands in SQL scripts for AWS deployment (Will, Drew, Joost) **Blocking for AWS** [See issue](https://github.com/OpenDRR/model-factory/issues/46) *nearly done*
