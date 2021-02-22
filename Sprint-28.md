@@ -29,6 +29,7 @@
 * BBox and Nearest queries (Joost, Drew)
 * AWS stack if ready (Joost, Arash)
 * GitHub pages (Michael)
+* Organization Page and Documentation Sample (Anthony)
 
 
 
