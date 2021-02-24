@@ -8,7 +8,7 @@ _(early draft, work-in-progress)_
 
 * `/` (organization site: https://github.com/OpenDRR/opendrr.github.io)
 * `/data` (project site: https://github.com/OpenDRR/data)
-* /documentation (project site: https://github.com/OpenDRR/data)
+* `/documentation` (project site: https://github.com/OpenDRR/documentation)
 
 There is a possibility of namespace clashing:
 
