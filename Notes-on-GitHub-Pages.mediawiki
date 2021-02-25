@@ -27,7 +27,8 @@ but fortunately, as long as we are careful, all these sites can co-exist togethe
 
 Pulls in [https://github.com/wet-boew/gcweb-jekyll wet-boew/gcweb-jekyll] as a remote theme.
 
-Based on GCWeb [FIXME] * [https://ssl-templates.services.gc.ca/app/cls/wet/gcweb/v4_0_18/demos/index-en.html?wbdisable=true Working examples - Canada.ca]
+Based on GCWeb [FIXME]
+* [https://ssl-templates.services.gc.ca/app/cls/wet/gcweb/v4_0_18/demos/index-en.html?wbdisable=true Working examples - Canada.ca]
 
 Confused? See [https://github.com/canada-ca/canada-ca-jekyll-boilerplate/issues/1 What is the difference with the wet-boew/gcweb-jekyll variant? · Issue #1 · canada-ca/canada-ca-jekyll-boilerplate]
 
@@ -45,9 +46,13 @@ https://github.com/OpenDRR/documentation/blob/master/docs/opendrr-platform.adoc
 
 The jekyll-asciidoc to the rescue! It works pretty well! Unfortunately, it is not one of GitHub’s whitelisted plugin, see https://pages.github.com/versions/
 
-Potential solutions: * https://github.com/marketplace/actions/jekyll-actions (Docker) * https://github.com/limjh16/jekyll-action-ts (JavaScript)
+Potential solutions:
+* https://github.com/marketplace/actions/jekyll-actions (Docker)
+* https://github.com/limjh16/jekyll-action-ts (JavaScript)
 
-Some potential solutions: * [https://github.com/manoelcampos/asciidoctor-ghpages-action/blob/main/.github/workflows/asciidoctor-ghpages.yml asciidoctor-ghpages-action/asciidoctor-ghpages.yml at main · manoelcampos/asciidoctor-ghpages-action] * https://go-team.pages.debian.net/, https://salsa.debian.org/go-team/go-team.pages.debian.net (Makefile calling asciidoctor)
+Some potential solutions:
+* [https://github.com/manoelcampos/asciidoctor-ghpages-action/blob/main/.github/workflows/asciidoctor-ghpages.yml asciidoctor-ghpages-action/asciidoctor-ghpages.yml at main · manoelcampos/asciidoctor-ghpages-action]
+* https://go-team.pages.debian.net/, https://salsa.debian.org/go-team/go-team.pages.debian.net (Makefile calling asciidoctor)
 
 == Other sample GC websites ==
 
