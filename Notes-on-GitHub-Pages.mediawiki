@@ -1,0 +1,83 @@
+Notes on GitHub Pages related to the OpenDRR Project
+
+''(early draft, work-in-progress)''
+
+== Structure under https://opendrr.github.io/ ==
+
+<blockquote>There are three types of GitHub Pages sites: project, user, and organization. (''from [https://docs.github.com/en/github/working-with-github-pages/about-github-pages#types-of-github-pages-sites GitHub Docs]'')
+</blockquote>
+* <code>/</code> (organization site: https://github.com/OpenDRR/opendrr.github.io)
+* <code>/data</code> (project site: https://github.com/OpenDRR/data)
+* <code>/documentation</code> (project site: https://github.com/OpenDRR/documentation)
+
+There is a possibility of namespace clashing:
+
+* https://www.freecodecamp.org/news/publishing-an-organization-homepage-on-github-pages-347dbd700f4e/
+* https://stackoverflow.com/questions/25396383/does-a-folder-in-my-user-site-conflict-with-a-project-site
+
+but fortunately, as long as we are careful, all these sites can co-exist together nicely, giving the end users a unified experience.
+
+== Design ==
+
+* [https://www.figma.com/file/SbE720UFD1mpXf2Wxrso0W/Untitled?node-id=0%3A1 Figma] (See [[Data Dissemination Strategy]])
+
+== Themes / templates ==
+
+=== 1. canada-ca/canada-ca-jekyll-boilerplate ===
+
+Pulls in [https://github.com/wet-boew/gcweb-jekyll wet-boew/gcweb-jekyll] as a remote theme.
+
+Based on GCWeb [FIXME] * [https://ssl-templates.services.gc.ca/app/cls/wet/gcweb/v4_0_18/demos/index-en.html?wbdisable=true Working examples - Canada.ca]
+
+Confused? See [https://github.com/canada-ca/canada-ca-jekyll-boilerplate/issues/1 What is the difference with the wet-boew/gcweb-jekyll variant? · Issue #1 · canada-ca/canada-ca-jekyll-boilerplate]
+
+Demo: https://wet-boew.github.io/gcweb-jekyll/
+
+=== 2. jekyll-info-viz ===
+
+This is being used because of the added [https://leafletjs.com/ Leaflet] integration to display mobile-friendly interactive maps.
+
+This was (sort of) forked from [https://github.com/wet-boew/gcweb-jekyll/commit/e0551bae3d9e5ef79ca89a35b83b99c7c14069cb wet-boew/gcweb-jekyll@e0551ba] which is extended to create https://opendrr.github.io/data, for example.
+
+== Convert research papers from AsciiDoc format to HTML GitHub Pages ==
+
+https://github.com/OpenDRR/documentation/blob/master/docs/opendrr-platform.adoc
+
+The jekyll-asciidoc to the rescue! It works pretty well! Unfortunately, it is not one of GitHub’s whitelisted plugin, see https://pages.github.com/versions/
+
+Potential solutions: * https://github.com/marketplace/actions/jekyll-actions (Docker) * https://github.com/limjh16/jekyll-action-ts (JavaScript)
+
+Some potential solutions: * [https://github.com/manoelcampos/asciidoctor-ghpages-action/blob/main/.github/workflows/asciidoctor-ghpages.yml asciidoctor-ghpages-action/asciidoctor-ghpages.yml at main · manoelcampos/asciidoctor-ghpages-action] * https://go-team.pages.debian.net/, https://salsa.debian.org/go-team/go-team.pages.debian.net (Makefile calling asciidoctor)
+
+== Other sample GC websites ==
+
+* https://digital.canada.ca/, source: https://github.com/cds-snc/digital-canada-ca ([https://github.com/OpenDRR/riskprofiler/issues/3#issuecomment-589474585 comment by Joost])
+* https://eccc-msc.github.io/open-data/readme_en/, source: https://github.com/ECCC-MSC/open-data ([https://github.com/OpenDRR/documentation/issues/2#issuecomment-576765613 comment by Joost])
+
+== Quick references ==
+
+Jekyll:
+
+* [https://jekyllrb.com/docs/ Quickstart | Jekyll • Simple, blog-aware, static sites]
+* [https://jekyllrb.com/docs/structure/ Directory Structure | Jekyll • Simple, blog-aware, static sites]
+* [https://jekyllrb.com/docs/layouts/ Layouts | Jekyll • Simple, blog-aware, static sites]
+* [https://docs.github.com/en/github/working-with-github-pages/testing-your-github-pages-site-locally-with-jekyll Testing your GitHub Pages site locally with Jekyll - GitHub Docs]
+
+== Future explorations ==
+
+* Netlify CMS
+** [https://github.com/canada-ca/canada-ca-jekyll-boilerplate/issues/7 Netlify CMS requirements · Issue #7 · canada-ca/canada-ca-jekyll-boilerplate]
+** [https://sb-ph.com/posts/2019/01/working-with-netlify-cms-and-github-pages/ Working with Netlify CMS and GitHub Pages – SB-PH]
+** https://www.reddit.com/r/webdev/comments/8r9rdl/user_auth_with_netlify_without_identity/
+** https://github.com/vencax/netlify-cms-github-oauth-provider
+** https://cnly.github.io/2018/04/14/just-3-steps-adding-netlify-cms-to-existing-github-pages-site-within-10-minutes.html
+* [https://www.getty.edu/publications/digital/platforms-tools.html Quire (Getty Publications) | Getty Publications | The Getty] (looks very pretty, but more for arts-related electronic publications?)
+** https://github.com/thegetty/quire
+** Tutorial and documentation: https://quire.netlify.app/
+* Hugo:
+** [https://gohugo.io/hosting-and-deployment/hosting-on-github/ Host on GitHub | Hugo]
+** [https://github.com/marketplace/actions/hugo-setup#%EF%B8%8F-workflow-for-asciidoctor Hugo setup · Actions · GitHub Marketplace]
+** [https://github.com/wowchemy/starter-research-group wowchemy/starter-research-group: 👥 Create a stunning Research Group Website with Wowchemy and Hugo]
+** [https://research-group.netlify.app/ Wowchemy Research Group]
+** [https://wowchemy.com/docs/getting-started/cms/ Write from your sofa with the built-in CMS | Wowchemy: Free Website Builder for Hugo]
+** [https://wowchemy.com/docs/getting-started/install/ Create a site with Github/Gitlab | Wowchemy: Free Website Builder for Hugo]
