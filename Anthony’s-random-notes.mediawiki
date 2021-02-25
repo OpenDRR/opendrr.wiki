@@ -1,0 +1,8 @@
+== GitHub Actions ==
+
+* [https://github.com/actions/checkout/discussions/277 Github Actions only triggers on default branch. · Discussion #277 · actions/checkout]
+** * [https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#onpushpull_requestbranchestags Workflow syntax for GitHub Actions - GitHub Docs]
+* [https://docs.github.com/en/actions/quickstart Quickstart for GitHub Actions - GitHub Docs]
+
+* [https://github.com/marketplace/actions/checkout Checkout · Actions · GitHub Marketplace]
+** [https://github.com/actions/checkout actions/checkout: Action for checking out a repo]
