@@ -22,10 +22,10 @@
 * Turning [docs/opendrr-platform.adoc](https://github.com/OpenDRR/documentation/blob/master/docs/opendrr-platform.adoc) into GCWeb-themed HTML (GitHub Pages), see [OpenDRR/documentation#2](https://github.com/OpenDRR/documentation/issues/2) (Anthony)
 
 ## Demos:
-* FGP Level 1 (Joost) > Pending review
-* BBox and Nearest queries (Joost, Drew)
-* AWS stack if ready (Joost, Arash)
-* GitHub pages (Michael)
+* FGP Level 1 (Joost) > Pending review > Sprint 29
+* BBox and Nearest queries (Joost, Drew) > Sprint 29
+* AWS stack if ready (Joost, Arash) > Sprint 29
+* GitHub pages (Michael, Joost)
 * Organization Page and Documentation Sample (Anthony)
 
 
