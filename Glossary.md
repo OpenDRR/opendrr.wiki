@@ -32,6 +32,11 @@ Esri (ESRI) = Environmental Systems Research Institute
 
 GDAL = Geospatial Data Abstraction Library
 
+GEM = Global Earthquake Model
+* GEM is a not-for-profit foundation that drives a global collaborative effort to assess earthquake risk around the globe
+* [Global Earthquake Model Foundation | Italy](https://www.globalquakemodel.org/)
+* See also: OpenQuake
+
 GEOSCAN Database / Base de données GEOSCAN
 * <https://geoscan.nrcan.gc.ca/> [GEOSCAN](https://geoscan.nrcan.gc.ca/)
 * GEOSCAN is the bibliographic database for scientific publications of Natural Resources Canada (NRCan).
@@ -80,6 +85,11 @@ ogr2ogr:
 * [ogr2ogr — GDAL documentation](https://gdal.org/programs/ogr2ogr.html)
 * (Debian binary package: gdal-bin)
 * See https://github.com/OpenDRR/opendrr-data-store
+
+OpenQuake
+* The **OpenQuake Engine** is an open source application that allows users to compute **seismic hazard** and **seismic risk** of earthquakes on a global scale. It runs on Linux, macOS and Windows, on laptops, workstations, standalone servers and multi-node clusters.
+* from <https://github.com/gem/oq-engine> - [gem/oq-engine: OpenQuake's Engine for Seismic Hazard and Risk Analysis](https://github.com/gem/oq-engine#openquake-engine)
+* <https://www.globalquakemodel.org/oq-get-started> - [Get Started | Global Earthquake Model Foundation | Italy](https://www.globalquakemodel.org/oq-get-started)
 
 ## P
 
