@@ -1,6 +1,6 @@
 <nowiki>[Very early draft of random notes and links]</nowiki>
 
-Let’s find out how we can ~abuse~ fully utilize GitHub Actions (and [https://docs.github.com/en/actions/reference/specifications-for-github-hosted-runners GitHub-hosted runners] (Linux, macOS and Windows virtual machines) for automated tasks, etc.
+Let’s find out how we can <s>abuse</s> fully utilize GitHub Actions (and [https://docs.github.com/en/actions/reference/specifications-for-github-hosted-runners GitHub-hosted runners] (Linux, macOS and Windows virtual machines) for automated tasks, etc.
 
 == Video Talks ==
 
