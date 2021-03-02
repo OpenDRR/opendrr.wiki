@@ -2,7 +2,16 @@ Notes on GitHub Pages related to the OpenDRR Project
 
 ''(early draft, work-in-progress)''
 
-== Structure under https://opendrr.github.io/ ==
+== Informational Architecture (Drafts) ==
+
+See README.md and PDF files in https://github.com/OpenDRR/opendrr-platform/tree/master/documentation/GitHub-Pages
+
+* [https://github.com/OpenDRR/opendrr-platform/blob/master/documentation/GitHub-Pages/Information%20Architecture-Draft-v1.0.pdf opendrr-platform/Information Architecture-Draft-v1.0.pdf at master · OpenDRR/opendrr-platform]
+* [https://github.com/OpenDRR/opendrr-platform/blob/master/documentation/GitHub-Pages/Informational%20Architecture-Draft-v1.1.pdf opendrr-platform/Informational Architecture-Draft-v1.1.pdf at master · OpenDRR/opendrr-platform]
+
+These were designed by Michael and Joost in around mid-September 2020.
+
+== (February 2021 Demo) Structure under https://opendrr.github.io/ ==
 
 <blockquote>There are three types of GitHub Pages sites: project, user, and organization. (''from [https://docs.github.com/en/github/working-with-github-pages/about-github-pages#types-of-github-pages-sites GitHub Docs]'')
 </blockquote>
