@@ -2,6 +2,32 @@
 
 * [https://www.hakaimagazine.com/features/great-quake-and-great-drowning/ The Great Quake and the Great Drowning | Hakai Magazine]
 
+== Projects to study ==
+
+* [https://www.drrpathways.ca/ Home | DRR Pathways]
+* [https://github.com/IBIGroupCanWest/CanFlood IBIGroupCanWest/CanFlood: Flood Assessment]
+
 == GitHub Actions ==
 
 See new [[GitHub Actions]] wiki page.
+
+== OpenQuake ==
+
+* [https://www.globalquakemodel.org/oq-get-started Get Started | Global Earthquake Model Foundation | Italy]
+* [https://github.com/gem Global Earthquake Model]
+* [https://www.globalquakemodel.org/ Global Earthquake Model Foundation | Italy]
+* [https://github.com/gem/oq-engine/blob/master/doc/installing/ubuntu.md oq-engine/ubuntu.md Installing the OpenQuake Engine on Ubuntu Linux (at master · gem/oq-engine)]
+
+== model-factory ==
+
+* [https://github.com/OpenDRR/model-factory/blob/master/scripts/Create_table_shakemap_update_ste.sql model-factory/Create_table_shakemap_update_ste.sql at master · OpenDRR/model-factory]
+
+== Awesome tools ==
+
+* [https://chrome.google.com/webstore/detail/quickey-%E2%80%93-the-quick-tab-s/ldlghkoiihaelfnggonhjnfiabmaficg/related QuicKey – The quick tab switcher - Chrome Web Store]
+
+== One-liners ==
+
+<pre>
+for i in */.git; do ( cd `dirname $i` && pwd && git config user.name 'Anthony Fok' && git config user.email 'anthony.fok@canada.ca' ); done
+</pre>
