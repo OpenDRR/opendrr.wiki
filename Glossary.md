@@ -5,6 +5,11 @@ _[very early draft, unofficial, work in progress]_
 ArcGIS
 * Software by Esri
 
+## C
+
+CGC = La Commission géologique du Canada
+* = GSC (Geological Survey of Canada)
+
 ## D
 
 DAUID
@@ -118,6 +123,8 @@ pygeoapi: a Python server implementation of the OGC API suite of standards.
 QGIS:
 * from Wikipedia: QGIS (until 2013 known as Quantum GIS) is a free and open-source cross-platform desktop geographic information system (GIS) application that supports viewing, editing, and analysis of geospatial data.
 * <https://www.qgis.org/> - [Welcome to the QGIS project!](https://www.qgis.org/), a Free and Open Source Geographic Information System
+
+## RDM
 
 ## S
 
