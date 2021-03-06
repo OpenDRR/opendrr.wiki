@@ -2,10 +2,15 @@
 
 * [https://www.hakaimagazine.com/features/great-quake-and-great-drowning/ The Great Quake and the Great Drowning | Hakai Magazine]
 
-== Projects to study ==
+== Cool Projects to study ==
 
 * [https://www.drrpathways.ca/ Home | DRR Pathways]
 * [https://github.com/IBIGroupCanWest/CanFlood IBIGroupCanWest/CanFlood: Flood Assessment]
+* [https://understandrisk.org/ur_community_sessions/ Understanding Risk | Community Sessions topics]
+
+=== TODO? ===
+
+* [https://github.com/OpenDRR/documentation/issues/5 benchmark manuscript · Issue #5 · OpenDRR/documentation]
 
 == GitHub Actions ==
 
@@ -31,3 +36,17 @@ See new [[GitHub Actions]] wiki page.
 <pre>
 for i in */.git; do ( cd `dirname $i` && pwd && git config user.name 'Anthony Fok' && git config user.email 'anthony.fok@canada.ca' ); done
 </pre>
+
+
+== Chrome tabs overload ==
+
+=== Docker ===
+
+* [https://github.com/containrrr/watchtower/issues/669 Docker pull limits coming Nov 2, 2020 · Issue #669 · containrrr/watchtower]
+** [https://www.docker.com/increase-rate-limits Increase Rate Limits | Docker]
+** [https://docs.docker.com/docker-hub/download-rate-limit/ Download rate limit | Docker Documentation]
+
+=== Videos ===
+
+* [https://www.youtube.com/watch?v=eB0nUzAI7M8 5 Ways to DevOps-ify your App - Github Actions Tutorial - YouTube]
+
