@@ -91,7 +91,15 @@ ogr2ogr:
 * (Debian binary package: gdal-bin)
 * See https://github.com/OpenDRR/opendrr-data-store
 
-OpenQuake
+OpenAPI:
+* The **OpenAPI Specification**, originally known as the **Swagger Specification**, is a specification for machine-readable interface files for describing, producing, consuming, and visualizing RESTful web services.
+** See https://en.wikipedia.org/wiki/OpenAPI_Specification
+** See https://web.archive.org/web/20160506235108/http://www.businesscloudnews.com/2015/11/06/linux-foundation-wants-to-extend-swagger-in-connected-buildings/
+** See Swagger
+* Why is it relevant to us?  It is used by Pygeoapi.  From https://docs.pygeoapi.io/en/latest/openapi.html:
+** The OpenAPI specification is an open specification for RESTful endpoints. OGC API specifications leverage OpenAPI to describe the API in great detail with developer focus.
+
+OpenQuake:
 * The **OpenQuake Engine** is an open source application that allows users to compute **seismic hazard** and **seismic risk** of earthquakes on a global scale. It runs on Linux, macOS and Windows, on laptops, workstations, standalone servers and multi-node clusters.
 * from <https://github.com/gem/oq-engine> - [gem/oq-engine: OpenQuake's Engine for Seismic Hazard and Risk Analysis](https://github.com/gem/oq-engine#openquake-engine)
 * <https://www.globalquakemodel.org/oq-get-started> - [Get Started | Global Earthquake Model Foundation | Italy](https://www.globalquakemodel.org/oq-get-started)
@@ -153,6 +161,9 @@ Sendai Framework for Disaster Risk Reduction 2015-2030
 * [2015-2030 仙台減災綱領](https://www.ncdr.nat.gov.tw/Files/News/20151008150054.pdf) (zh-Hant, PDF)
 
 SQL/MM Spatial
+
+Swagger:
+* See OpenAPI
 
 ## T
 
