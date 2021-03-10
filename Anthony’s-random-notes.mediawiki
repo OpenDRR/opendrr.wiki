@@ -16,6 +16,74 @@
 
 See new [[GitHub Actions]] wiki page.
 
+== AsciiDoc ==
+
+* [https://asciidoctor.org/docs/asciidoc-writers-guide/ AsciiDoc Writer’s Guide | Asciidoctor]
+
+== Migrate from MS Word (DOCX) to Asciidoctor ==
+
+* [https://docs.asciidoctor.org/asciidoctor/latest/migrate/ms-word/ Migrate from MS Word to Asciidoctor :: Asciidoctor Docs]
+
+As of March 9, 2021, use latest version of pandoc (2.11.4) with docker, especially because the version in Debian (hence Ubuntu) is a little bit too old, stuck at 2.9.2.1-1, see https://bugs.debian.org/979124
+
+ $ docker run --rm --volume "`pwd`:/data" --user `id -u`:`id -g` pandoc/core input.docx -f docx \
+   -t asciidoc --wrap=none --markdown-headings=atx --extract-media=extracted-media  -o output2.adoc
+
+* Some history: [https://github.com/asciidoctor/asciidoctor.org/issues/542 "Convert MS Word to AsciiDoc" content discussion · Issue #542 · asciidoctor/asciidoctor.org]
+
+=== References / Bibliography / Citations ===
+
+* The MS Word documents use [https://en.wikipedia.org/wiki/EndNote EndNote] (X8?) for reference management
+** Hints: <code>ADDIN EN.CITE</code>, <code>w:fldData</code> found in word/document.xml inside the unzipped DOCX file.
+* but this is not quite supported by pandoc yet:
+** [https://github.com/jgm/pandoc/issues/4140 Read docx references, and convert into pandoc citations · Issue #4140 · jgm/pandoc] at https://github.com/jgm/pandoc/issues/4140 (feature request since Dec 2017; talk of a paid bounty in February 2021)
+
+* [https://docs.asciidoctor.org/asciidoc/latest/sections/bibliography/ Bibliography :: Asciidoctor Docs]
+
+Some Asciidoctor gems:
+
+* [https://discuss.asciidoctor.org/Asciidoctor-brings-back-the-fun-into-academic-writing-td4521.html Asciidoctor :: Discussion - Asciidoctor brings back the fun into academic writing!]
+
+* [https://github.com/asciidoctor/asciidoctor-bibtex asciidoctor/asciidoctor-bibtex: Add bibtex citation support for asciidoc documents]
+* [https://github.com/riboseinc/asciidoctor-bibliography riboseinc/asciidoctor-bibliography: Citations in AsciiDoc]
+
+(Aside: Open-source Zotero as an alternative to EndNote.)
+
+==== Workarounds "References appearing as one long line" problem ====
+
+Sample showing the issue:
+
+ ReferencesAdams, J., T. Allen, S. Halchuk, and M. Kolaj. 2019. 'Canada's 6th Generation Seismic Hazard Model, as Prepared for the 2020 National Building Code of Canada. 12th Can. Conf', _Earthquake Engineering_.Adams, John, Stephen Halchuk, Trevor Allen, and Gary Rogers. 2015a. "Canada’s 5th Generation Seismic Hazard Model, as Prepared for the 2015 National Building Code of Canada." In _11th Canadian Conference on Earthquake Engineering (11CCEE)_, 11. Victoria, BC.———. 2015b. "Fifth Generation (2015) Seismic Hazard Model for Southwest British Columbia." In _11th Canadian Conference on Earthquake Engineering (11CCEE)_, 11. Victoria, BC.Agriculture and Agri-Foods Canada. 2015. "ISO 19131 – Land Use Data Product Specifications." In, 14.
+
+Solution:
+
+ perl -pe 's/(References|\.)([A-Z][a-z]+, [A-Z.]+|———\.)/$1\n* $2/g' input.adoc
+
+=== Image formats ===
+
+* PNG: OK!
+* TIFF: Not supported on Google Chrome.  (IE and Safari only?)  Need to be converted to PNG or JPEG.
+* JP2: JPEG2000: supported by Safari only.  https://caniuse.com/jpeg2000
+* WebP: Pretty good support, though not by IE 11, and for Mac, only in macOS 11 Big Sur and later.  https://caniuse.com/webp
+* JPEG XL: Looks promising.  Maybe in 2022?
+** https://en.wikipedia.org/wiki/JPEG_XL
+** https://caniuse.com/jpegxl
+** [https://cloudinary.com/blog/how_jpeg_xl_compares_to_other_image_codecs How JPEG XL Compares to Other Image Codecs]
+
+See:
+* https://en.wikipedia.org/wiki/Comparison_of_web_browsers#Image_format_support
+* https://medium.com/swlh/the-future-of-image-formats-on-the-web-55749553c5ca
+
+Conclusion: Stick with JPEG (*.jpg) and PNG (*.png) in 2021, but keep an eye out for JPEG XL.
+
+=== Dynamic images ===
+
+TODO
+
+=== Using `pandoc` with GitHub Actions ===
+
+* [https://github.com/pandoc/pandoc-action-example pandoc/pandoc-action-example: using the pandoc document converter on GitHub Actions] https://github.com/pandoc/pandoc-action-example
+
 == OpenQuake ==
 
 * [https://www.globalquakemodel.org/oq-get-started Get Started | Global Earthquake Model Foundation | Italy]
