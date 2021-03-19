@@ -105,6 +105,14 @@ TODO
 for i in */.git; do ( cd `dirname $i` && pwd && git config user.name 'Anthony Fok' && git config user.email 'anthony.fok@canada.ca' ); done
 </pre>
 
+== Git LFS Troubleshooting (to be sorted) ==
+
+* [https://zerokspot.com/weblog/2021/01/23/to-use-git-lfs-or-not/ To use Git LFS or not - zerokspot.com]
+
+* [https://github.community/t/repository-api-for-lfs-usage/13757 Repository API for LFS usage - GitHub Ecosystem - GitHub Support Community]
+* [https://github.community/t/how-to-find-repositories-using-lfs-within-an-organization/453 How to find repositories using LFS within an organization? - GitHub Help / How to use Git and GitHub - GitHub Support Community]
+
+* [https://medium.com/@marcosantonocito/fixing-the-gh001-large-files-detected-you-may-want-to-try-git-large-file-storage-43336b983272 Fixing the “GH001: Large files detected. You may want to try Git Large File Storage.” | by Marco Santonocito | Medium]
 
 == Chrome tabs overload ==
 
@@ -117,4 +125,3 @@ for i in */.git; do ( cd `dirname $i` && pwd && git config user.name 'Anthony Fo
 === Videos ===
 
 * [https://www.youtube.com/watch?v=eB0nUzAI7M8 5 Ways to DevOps-ify your App - Github Actions Tutorial - YouTube]
-
