@@ -7,7 +7,7 @@
 * Public repo and documentation (Tiegan)
 * Dynamic aggregation in ES (Joost) - Waiting on local install (now going to be on AWS) [See issue](https://github.com/OpenDRR/opendrr-api/issues/61)
 * Nearest queries in ES (Joost) [See issue](https://github.com/OpenDRR/opendrr-api/issues/78)
-* Reformulate the query for Bbox and Nearest queries (Joost with Drew) [See issue](https://github.com/OpenDRR/opendrr-api/issues/51) *test with pygeoapi*
+* Reformulate the query for Bbox queries (Joost with Drew) [See issue](https://github.com/OpenDRR/opendrr-api/issues/51) *test with pygeoapi*
 * Fix and publish FGP records (Joost)
   * [ ] Review FGP data layers (Murray, Phil, Tiegan, Joost [metadata])
   * [ ] Prep indicator tables (next to final) for FGP documentation resources (Murray, Phil, Joost) **Blocking** Solid draft in place
