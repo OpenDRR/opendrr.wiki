@@ -31,8 +31,11 @@
 * PostGres to ES optimizations (Drew, Arash)
 
 ## Demos:
-* FGP Level 1 (Joost) > Pending review
+* Dynamic Aggregations (Joost)
+  * https://opendrr.github.io/elasticsearch-leaflet/ (Heat map)
+  * Postman samples
 * BBox and Nearest queries (Joost, Drew)
+  * Postman samples
 * Map Preview (Michael)
 
 
