@@ -15,9 +15,11 @@
 * Review preview mode on GitHub pages (Michael and team) **Blocked** - waiting on updated layers in FGP * Meet March 12 Anthony, Michael, Joost *
 * Hazard Threat Assessment documentation (Phil, Murray) [See issue](https://github.com/OpenDRR/canada-srm2/issues/31) - First Draft out for peer review. Phil will take lead on edits.
   * Work with Anthony on publishing (Word > ASCII > GitHub)
-* Load data changes to accommodate indicator revisions for add_data.sh (Drew, Anthony) *30-40% complete?
+    * Explore dynamic maps, sidebar TOC, etc. (Anthony)
+* Load data changes to accommodate indicator revisions for add_data.sh (Drew, Anthony) *30-40% complete?  [See issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
 * Final run of the national model - classical damage (Murray) - Small issue with compatibility
-* GitHub actions exploration for automating tasks, e.g.: stats boundaries file processing (Anthony)
+* GitHub actions exploration for automating tasks, e.g.:
+  * stats boundaries file processing (Anthony) [See issue boundaries#10](https://github.com/OpenDRR/boundaries/issues/10)
 * OpenDRR site proposal (Joost)
 * Master DSRA table (Will)
 * First draft of earthquake risk paper (Murray) - Meeting convened with collaborators
