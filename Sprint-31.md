@@ -32,6 +32,7 @@
 * Staging environment - public (Arash, Joost)
 * Loss curves in Kibana (Drew)
 * Master DSRA tables (Will)
+* Metrics and benchmark on add_data.sh enhancements (Anthony)
 
 
 
