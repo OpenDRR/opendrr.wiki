@@ -91,6 +91,9 @@ TODO
 * [https://www.globalquakemodel.org/ Global Earthquake Model Foundation | Italy]
 * [https://github.com/gem/oq-engine/blob/master/doc/installing/ubuntu.md oq-engine/ubuntu.md Installing the OpenQuake Engine on Ubuntu Linux (at master · gem/oq-engine)]
 
+* Video tutorials: [https://www.training.openquake.org/ OpenQuake online training]
+* Installing the OpenQuake Engine on macOS: [https://github.com/gem/oq-engine/blob/master/doc/installing/macos.md oq-engine/macos.md at master · gem/oq-engine]
+
 == model-factory ==
 
 * [https://github.com/OpenDRR/model-factory/blob/master/scripts/Create_table_shakemap_update_ste.sql model-factory/Create_table_shakemap_update_ste.sql at master · OpenDRR/model-factory]
