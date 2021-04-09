@@ -17,8 +17,9 @@
     * Explore dynamic maps, sidebar TOC, etc. (Anthony)
 * Load data changes to accommodate indicator revisions for add_data.sh (Drew, Anthony) *30-40% complete?  [See issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53) > Sprint 32
 * Final run of the national model (PSRA) - classical damage (Murray, Tiegan) Need to roll-back version of OpenQuake > Sprint 32
-* ~GitHub actions exploration for automating tasks, e.g.:~
+* GitHub actions for automating tasks:
   * ~stats boundaries file processing (Anthony) [See issue boundaries#10](https://github.com/OpenDRR/boundaries/issues/10)~
+  * Add GitHub action for GeoPackage exports (Will, Anthony) See [issue](https://github.com/OpenDRR/opendrr-data-store/issues/42) and [PR](https://github.com/OpenDRR/opendrr-data-store/pull/43) > Sprint 32 for wrap up
 * OpenDRR site proposal (Joost) > Sprint 32
 * Master DSRA table (Will) > Sprint 32 - waiting on review by Tiegan
 * First draft of earthquake risk paper (Murray) - 75% complete > Sprint 32-33
@@ -33,8 +34,5 @@
 * ~Staging environment - public (Arash, Joost)~
 * Loss curves in Kibana (Drew) > Sprint 32
 * ~Master DSRA tables (Will)~
-* Metrics and benchmark on add_data.sh enhancements (Anthony)
-
-
-
-
+* GeoPackage exports using GitHub Actions https://github.com/anthonyfok/opendrr-data-store/actions (Anthony)
+* Metrics and benchmark on add_data.sh related enhancements (Anthony) > Sprint 32
