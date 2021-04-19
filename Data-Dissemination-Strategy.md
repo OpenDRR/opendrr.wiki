@@ -64,7 +64,16 @@ Additions:
 * Multi-hazard threats layer
 * ~Risk Dynamics layer~
 * Select earthquake scenario indicators
-* Seismic risk indicators 
+* Seismic risk (PSRA) indicators:
+  * All indicators @ SAUID
+  * All indicators @ Asset (Building)
+  * PML indicator @ FSA
+  * PML @ CSDUID
+  * PML @ CD
+  * PML @ West/East
+  * PML @ National
+  * PML @ Economic Region - TBD
+  * PML @ P/T
 * Stats Can Geometries (P/T, Muni, CD, CSD, etc.)
 
 ### 2. GitHub Data Repositories
@@ -88,16 +97,26 @@ Assets:
 * Multi-hazard threats layer
 * ~Risk Dynamics layer~
 * Earthquake scenario indicators
-* Seismic risk indicators
+* Seismic risk (PSRA) indicators:
+  * All indicators @ SAUID
+  * All indicators @ Asset (Building)
+  * PML indicator @ FSA
+  * PML @ CSDUID
+  * PML @ CD
+  * PML @ West/East
+  * PML @ National
+  * PML @ Economic Region - TBD
+  * PML @ P/T
 
 Structure:
 * All indicators per layer
-* Segmented by province and ideally ER segmentation by query 
-* NOTE: scenario catalogue crosses boundaries!
+* National scale
+* Segmented by province and ideally ~ER segmentation by query~
+* Scenarios (DSRA) as files
+* Links to Clip-Zip-Ship on FGP for certain datasets
 
 Formats:
 * GeoPackage (GPKG) - DEFAULT
-* GeoJSON (TBD)
 
 ### 4. RiskProfiler
 * Links to datasets/documentation on FGP
@@ -110,12 +129,34 @@ National scale datasets with supporting documentation
 * Multi-hazard threats layer
 * ~Risk Dynamics layer~
 * *** Earthquake scenario indicators *** TBD
-* Seismic risk indicators
+* Seismic risk (PSRA) indicators:
+  * All indicators @ SAUID
+  * All indicators @ Asset (Building)
+  * Supporting files - links from GitHub Repo:
+    * PML indicator @ FSA
+    * PML @ CSDUID
+    * PML @ CD
+    * PML @ West/East
+    * PML @ National
+    * PML @ Economic Region - TBD
+    * PML @ P/T
 
 Formats:
 * ESRI REST services
 * OGC WMS
 * FTP Download
+
+### National Model Visualization
+
+#### Platforms
+* Risk Profiler
+* FGP/Open Canada
+
+#### Ideas
+* loss ratio mapped nationally (Will has this in the dataset)
+* exposure (pop/building density) mapped nationally (this is in the dataset already)
+* can't so Social Vulnerability
+* hazard threat layers
 
 ### Final notes
 
