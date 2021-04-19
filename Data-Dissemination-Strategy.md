@@ -2,6 +2,8 @@ Meeting to discuss strategy for OpenDRR dissemination. Will resolve https://gith
 
 **_December 10, 2020 - 15:30-16:30_**
 
+**_UPDATED: April 19, 2021_**
+
 ## Attendees
 
 * [x] Nicky H.
@@ -11,6 +13,7 @@ Meeting to discuss strategy for OpenDRR dissemination. Will resolve https://gith
 * [x] Will, C.
 * [x] Michael, C.
 * [x] Joost, vU.
+* [x] Philip, L. (Apr-19-2021)
 
 ## Agenda
 
