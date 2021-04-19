@@ -40,7 +40,7 @@ Meeting to discuss strategy for OpenDRR dissemination. Will resolve https://gith
 5. Social vulnerability layers [OpenFile]
 6. Physical exposure layers [OpenFile]
 7. Multi-hazard threats layer [OpenFile]
-8. Risk Dynamics layer [OpenFile] * this is a reference file *
+8. Risk Dynamics layer [OpenFile] * this is a reference file - research collection - no need to disseminate through services *
 9. Geometries
 10. Earthquake scenario indicators [OpenFile?]
 11. Seismic risk indicators [OpenFile]
@@ -50,16 +50,22 @@ Meeting to discuss strategy for OpenDRR dissemination. Will resolve https://gith
 
 Data will be aggregated at the Settlement Area (SA) [aka Dissemination Area] geometry. - confirmed in meeting on 21-Jan-2021.
 
+Additions:
+
+* PSRA aggregations done by OpenQuake
+  * PML indicator (FSA, CSDUID, CD, West/East, National, Economic Region, P/T) > layers under the PSRA collection
+
 ## Dissemination Points
 
-### 1. OGC Open API - Features
+### 1. OGC Open API - Features / Elasticsearch API
 
-* Social vulnerability layers 
+* Social vulnerability layers
 * Physical exposure layers 
 * Multi-hazard threats layer
 * ~Risk Dynamics layer~
-* Earthquake scenario indicators
+* Select earthquake scenario indicators
 * Seismic risk indicators 
+* Stats Can Geometries (P/T, Muni, CD, CSD, etc.)
 
 ### 2. GitHub Data Repositories
 This is the canonical source for raw data.
