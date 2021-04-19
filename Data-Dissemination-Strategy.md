@@ -40,7 +40,7 @@ Meeting to discuss strategy for OpenDRR dissemination. Will resolve https://gith
 5. Social vulnerability layers [OpenFile]
 6. Physical exposure layers [OpenFile]
 7. Multi-hazard threats layer [OpenFile]
-8. Risk Dynamics layer [OpenFile]
+8. Risk Dynamics layer [OpenFile] * this is a reference file *
 9. Geometries
 10. Earthquake scenario indicators [OpenFile?]
 11. Seismic risk indicators [OpenFile]
@@ -57,7 +57,7 @@ Data will be aggregated at the Settlement Area (SA) [aka Dissemination Area] geo
 * Social vulnerability layers 
 * Physical exposure layers 
 * Multi-hazard threats layer
-* Risk Dynamics layer
+* ~Risk Dynamics layer~
 * Earthquake scenario indicators
 * Seismic risk indicators 
 
@@ -80,7 +80,7 @@ Assets:
 * Social vulnerability layers 
 * Physical exposure layers 
 * Multi-hazard threats layer
-* Risk Dynamics layer
+* ~Risk Dynamics layer~
 * Earthquake scenario indicators
 * Seismic risk indicators
 
@@ -102,7 +102,7 @@ National scale datasets with supporting documentation
 * Social vulnerability layers 
 * Physical exposure layers 
 * Multi-hazard threats layer
-* Risk Dynamics layer
+* ~Risk Dynamics layer~
 * *** Earthquake scenario indicators *** TBD
 * Seismic risk indicators
 
