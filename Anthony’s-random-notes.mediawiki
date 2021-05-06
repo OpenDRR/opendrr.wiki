@@ -94,6 +94,188 @@ TODO
 * Video tutorials: [https://www.training.openquake.org/ OpenQuake online training]
 * Installing the OpenQuake Engine on macOS: [https://github.com/gem/oq-engine/blob/master/doc/installing/macos.md oq-engine/macos.md at master · gem/oq-engine]
 
+=== Installation on Ubuntu 20.04.2 LTS ===
+
+==== curl -O https://raw.githubusercontent.com/gem/oq-engine/master/install.py ====
+
+<pre>
+ubuntu@openquake:~$ curl -O https://raw.githubusercontent.com/gem/oq-engine/master/install.py
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100 12734  100 12734    0     0  37563      0 --:--:-- --:--:-- --:--:-- 37563
+ubuntu@openquake:~$ ls -l
+total 16
+-rw-rw-r-- 1 ubuntu ubuntu 12734 May  6 10:55 install.py
+</pre>
+
+==== Install python3-pip and python3-venv ====
+
+<pre>
+ubuntu@openquake:~$ sudo eatmydata apt-get update
+...
+ubuntu@openquake:~$ sudo eatmydata apt-get install python3-pip python3-venv
+</pre>
+
+==== python3 install.py user ====
+
+<pre>
+ubuntu@openquake:~$ python3 install.py user
+Created /home/ubuntu/openquake
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.VerifiedHTTPSConnection object at 0x7f1ee83f8280>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution')': /simple/pip/
+Collecting pip
+  Downloading pip-21.1.1-py3-none-any.whl (1.5 MB)
+     |████████████████████████████████| 1.5 MB 1.6 MB/s 
+Collecting wheel
+  Downloading wheel-0.36.2-py2.py3-none-any.whl (35 kB)
+Installing collected packages: pip, wheel
+  Attempting uninstall: pip
+    Found existing installation: pip 20.0.2
+    Uninstalling pip-20.0.2:
+      Successfully uninstalled pip-20.0.2
+Successfully installed pip-21.1.1 wheel-0.36.2
+Collecting setuptools==56.0.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/setuptools-56.0.0-py3-none-any.whl (784 kB)
+     |████████████████████████████████| 784 kB 83 kB/s 
+Collecting pytz==2019.1
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/pytz-2019.1-py2.py3-none-any.whl (510 kB)
+     |████████████████████████████████| 510 kB 113 kB/s 
+Collecting h5py==2.10.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py38/h5py-2.10.0-cp38-cp38-manylinux1_x86_64.whl (2.9 MB)
+     |████████████████████████████████| 2.9 MB 313 kB/s 
+Collecting numpy==1.18.2
+  Downloading https://wheelhouse.openquake.org/v3/linux/py38/numpy-1.18.2-cp38-cp38-manylinux1_x86_64.whl (16.3 MB)
+     |████████████████████████████████| 16.3 MB 3.9 kB/s 
+Collecting scipy==1.4.1
+  Downloading https://wheelhouse.openquake.org/v3/linux/py38/scipy-1.4.1-cp38-cp38-manylinux1_x86_64.whl (26.0 MB)
+     |████████████████████████████████| 26.0 MB 40 kB/s 
+Collecting pandas==1.1.5
+  Downloading https://wheelhouse.openquake.org/v3/linux/py38/pandas-1.1.5-cp38-cp38-manylinux1_x86_64.whl (9.3 MB)
+     |████████████████████████████████| 9.3 MB 383 kB/s 
+Collecting pyzmq==19.0.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py38/pyzmq-19.0.0-cp38-cp38-manylinux1_x86_64.whl (1.1 MB)
+     |████████████████████████████████| 1.1 MB 313 kB/s 
+Collecting psutil==5.6.7
+  Downloading https://wheelhouse.openquake.org/v3/linux/py38/psutil-5.6.7-cp38-cp38-manylinux1_x86_64.whl (255 kB)
+     |████████████████████████████████| 255 kB 295 kB/s 
+Collecting Shapely==1.7.1
+  Downloading https://wheelhouse.openquake.org/v3/linux/py38/Shapely-1.7.1-cp38-cp38-manylinux1_x86_64.whl (1.0 MB)
+     |████████████████████████████████| 1.0 MB 317 kB/s 
+Collecting docutils==0.14
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/docutils-0.14-py3-none-any.whl (543 kB)
+     |████████████████████████████████| 543 kB 218 kB/s 
+Collecting decorator==4.4.2
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/decorator-4.4.2-py2.py3-none-any.whl (9.2 kB)
+Collecting pbr==5.2.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/pbr-5.2.0-py2.py3-none-any.whl (107 kB)
+     |████████████████████████████████| 107 kB 300 kB/s 
+Collecting six==1.12.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/six-1.12.0-py2.py3-none-any.whl (10 kB)
+Collecting Django==2.2.7
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/Django-2.2.7-py3-none-any.whl (7.5 MB)
+     |████████████████████████████████| 7.5 MB 110 kB/s 
+Collecting sqlparse==0.3.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/sqlparse-0.3.0-py2.py3-none-any.whl (39 kB)
+Collecting certifi==2019.3.9
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/certifi-2019.3.9-py2.py3-none-any.whl (158 kB)
+     |████████████████████████████████| 158 kB 544 kB/s 
+Collecting chardet==3.0.4
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/chardet-3.0.4-py2.py3-none-any.whl (133 kB)
+     |████████████████████████████████| 133 kB 584 kB/s 
+Collecting idna==2.8
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/idna-2.8-py2.py3-none-any.whl (58 kB)
+     |████████████████████████████████| 58 kB 149 kB/s 
+Collecting urllib3==1.25.3
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/urllib3-1.25.3-py2.py3-none-any.whl (150 kB)
+     |████████████████████████████████| 150 kB 557 kB/s 
+Collecting requests==2.22.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/requests-2.22.0-py2.py3-none-any.whl (57 kB)
+     |████████████████████████████████| 57 kB 137 kB/s 
+Collecting pyshp==1.2.3
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/pyshp-1.2.3-py3-none-any.whl (19 kB)
+Collecting toml==0.10.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/toml-0.10.0-py2.py3-none-any.whl (25 kB)
+Collecting vine==1.3.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/vine-1.3.0-py2.py3-none-any.whl (14 kB)
+Collecting amqp==2.4.2
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/amqp-2.4.2-py2.py3-none-any.whl (49 kB)
+     |████████████████████████████████| 49 kB 106 kB/s 
+Collecting kombu==4.5.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/kombu-4.5.0-py2.py3-none-any.whl (185 kB)
+     |████████████████████████████████| 185 kB 297 kB/s 
+Collecting billiard==3.6.0.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/billiard-3.6.0.0-py3-none-any.whl (88 kB)
+     |████████████████████████████████| 88 kB 176 kB/s 
+Collecting celery==4.3.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/celery-4.3.0-py2.py3-none-any.whl (413 kB)
+     |████████████████████████████████| 413 kB 35 kB/s 
+Collecting python-dateutil==2.8.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/python_dateutil-2.8.0-py2.py3-none-any.whl (226 kB)
+     |████████████████████████████████| 226 kB 306 kB/s 
+Collecting pyparsing==2.4.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/pyparsing-2.4.0-py2.py3-none-any.whl (62 kB)
+     |████████████████████████████████| 62 kB 37 kB/s 
+Collecting cycler==0.10.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py/cycler-0.10.0-py2.py3-none-any.whl (6.5 kB)
+Collecting kiwisolver==1.1.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py38/kiwisolver-1.1.0-cp38-cp38-manylinux1_x86_64.whl (91 kB)
+     |████████████████████████████████| 91 kB 197 kB/s 
+Collecting matplotlib==3.1.2
+  Downloading https://wheelhouse.openquake.org/v3/linux/py38/matplotlib-3.1.2-cp38-cp38-manylinux1_x86_64.whl (13.1 MB)
+     |████████████████████████████████| 13.1 MB 4.2 kB/s 
+Collecting pyproj==2.5.0
+  Downloading https://wheelhouse.openquake.org/v3/linux/py38/pyproj-2.5.0-cp38-cp38-manylinux1_x86_64.whl (10.4 MB)
+     |████████████████████████████████| 10.4 MB 32 kB/s 
+Collecting GDAL==3.2.2
+  Downloading https://wheelhouse.openquake.org/v3/linux/py38/GDAL-3.2.2-cp38-cp38-manylinux1_x86_64.whl (103.2 MB)
+     |████████████████████████████████| 103.2 MB 7.9 kB/s 
+Installing collected packages: vine, six, setuptools, amqp, urllib3, sqlparse, pytz, python-dateutil, pyparsing, numpy, kombu, kiwisolver, idna, cycler, chardet, certifi, billiard, toml, Shapely, scipy, requests, pyzmq, pyshp, pyproj, psutil, pbr, pandas, matplotlib, h5py, GDAL, docutils, Django, decorator, celery
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 44.0.0
+    Uninstalling setuptools-44.0.0:
+      Successfully uninstalled setuptools-44.0.0
+Successfully installed Django-2.2.7 GDAL-3.2.2 Shapely-1.7.1 amqp-2.4.2 billiard-3.6.0.0 celery-4.3.0 certifi-2019.3.9 chardet-3.0.4 cycler-0.10.0 decorator-4.4.2 docutils-0.14 h5py-2.10.0 idna-2.8 kiwisolver-1.1.0 kombu-4.5.0 matplotlib-3.1.2 numpy-1.18.2 pandas-1.1.5 pbr-5.2.0 psutil-5.6.7 pyparsing-2.4.0 pyproj-2.5.0 pyshp-1.2.3 python-dateutil-2.8.0 pytz-2019.1 pyzmq-19.0.0 requests-2.22.0 scipy-1.4.1 setuptools-56.0.0 six-1.12.0 sqlparse-0.3.0 toml-0.10.0 urllib3-1.25.3 vine-1.3.0
+Collecting openquake.engine
+  Downloading openquake.engine-3.11.3-py3-none-any.whl (31.6 MB)
+     |████████████████████████████████| 31.6 MB 94 kB/s 
+Requirement already satisfied: requests<2.24,>=2.20 in ./openquake/lib/python3.8/site-packages (from openquake.engine) (2.22.0)
+Requirement already satisfied: matplotlib<3.2,>=1.5 in ./openquake/lib/python3.8/site-packages (from openquake.engine) (3.1.2)
+Requirement already satisfied: django<2.3,>=1.11 in ./openquake/lib/python3.8/site-packages (from openquake.engine) (2.2.7)
+Requirement already satisfied: setuptools in ./openquake/lib/python3.8/site-packages (from openquake.engine) (56.0.0)
+Requirement already satisfied: pyproj>=1.9 in ./openquake/lib/python3.8/site-packages (from openquake.engine) (2.5.0)
+Requirement already satisfied: pandas<1.2,>=0.25 in ./openquake/lib/python3.8/site-packages (from openquake.engine) (1.1.5)
+Requirement already satisfied: pyzmq<20.0 in ./openquake/lib/python3.8/site-packages (from openquake.engine) (19.0.0)
+Requirement already satisfied: psutil<5.7,>=2.0 in ./openquake/lib/python3.8/site-packages (from openquake.engine) (5.6.7)
+Requirement already satisfied: pyshp==1.2.3 in ./openquake/lib/python3.8/site-packages (from openquake.engine) (1.2.3)
+Requirement already satisfied: docutils<0.15,>=0.11 in ./openquake/lib/python3.8/site-packages (from openquake.engine) (0.14)
+Requirement already satisfied: toml in ./openquake/lib/python3.8/site-packages (from openquake.engine) (0.10.0)
+Requirement already satisfied: scipy<1.5,>=1.3 in ./openquake/lib/python3.8/site-packages (from openquake.engine) (1.4.1)
+Requirement already satisfied: numpy<1.19,>=1.16 in ./openquake/lib/python3.8/site-packages (from openquake.engine) (1.18.2)
+Requirement already satisfied: shapely<1.8,>=1.3 in ./openquake/lib/python3.8/site-packages (from openquake.engine) (1.7.1)
+Requirement already satisfied: decorator>=4.3 in ./openquake/lib/python3.8/site-packages (from openquake.engine) (4.4.2)
+Requirement already satisfied: h5py<2.11,>=2.10 in ./openquake/lib/python3.8/site-packages (from openquake.engine) (2.10.0)
+Requirement already satisfied: sqlparse in ./openquake/lib/python3.8/site-packages (from django<2.3,>=1.11->openquake.engine) (0.3.0)
+Requirement already satisfied: pytz in ./openquake/lib/python3.8/site-packages (from django<2.3,>=1.11->openquake.engine) (2019.1)
+Requirement already satisfied: six in ./openquake/lib/python3.8/site-packages (from h5py<2.11,>=2.10->openquake.engine) (1.12.0)
+Requirement already satisfied: kiwisolver>=1.0.1 in ./openquake/lib/python3.8/site-packages (from matplotlib<3.2,>=1.5->openquake.engine) (1.1.0)
+Requirement already satisfied: pyparsing!=2.0.4,!=2.1.2,!=2.1.6,>=2.0.1 in ./openquake/lib/python3.8/site-packages (from matplotlib<3.2,>=1.5->openquake.engine) (2.4.0)
+Requirement already satisfied: python-dateutil>=2.1 in ./openquake/lib/python3.8/site-packages (from matplotlib<3.2,>=1.5->openquake.engine) (2.8.0)
+Requirement already satisfied: cycler>=0.10 in ./openquake/lib/python3.8/site-packages (from matplotlib<3.2,>=1.5->openquake.engine) (0.10.0)
+Requirement already satisfied: certifi>=2017.4.17 in ./openquake/lib/python3.8/site-packages (from requests<2.24,>=2.20->openquake.engine) (2019.3.9)
+Requirement already satisfied: chardet<3.1.0,>=3.0.2 in ./openquake/lib/python3.8/site-packages (from requests<2.24,>=2.20->openquake.engine) (3.0.4)
+Requirement already satisfied: urllib3!=1.25.0,!=1.25.1,<1.26,>=1.21.1 in ./openquake/lib/python3.8/site-packages (from requests<2.24,>=2.20->openquake.engine) (1.25.3)
+Requirement already satisfied: idna<2.9,>=2.5 in ./openquake/lib/python3.8/site-packages (from requests<2.24,>=2.20->openquake.engine) (2.8)
+Installing collected packages: openquake.engine
+Successfully installed openquake.engine-3.11.3
+The standalone applications are not installed yet
+Please add an alias oq=/home/ubuntu/openquake/bin/oq in your .bashrc or similar
+The engine was installed successfully.
+You can run a test calculation with the command
+/home/ubuntu/openquake/bin/oq engine --run /home/ubuntu/openquake/demos/hazard/AreaSourceClassicalPSHA/job.ini
+ubuntu@openquake:~$ 
+</pre>
+
+
+
 == model-factory ==
 
 * [https://github.com/OpenDRR/model-factory/blob/master/scripts/Create_table_shakemap_update_ste.sql model-factory/Create_table_shakemap_update_ste.sql at master · OpenDRR/model-factory]
