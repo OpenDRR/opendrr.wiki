@@ -24,5 +24,6 @@
 * Matrix stats against indicators (Joost, Phil)
 * Metrics and benchmark on add_data.sh related enhancements (Anthony)
 * Demo OpenQuake in GitHub Actions (Anthony)
+* Demo scenario secondary hazards (Phil)
 
 
