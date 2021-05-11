@@ -35,3 +35,10 @@ Let’s find out how we can <s>abuse</s> fully utilize GitHub Actions and [https
 
 * [https://docs.github.com/en/actions/reference/specifications-for-github-hosted-runners Specifications for GitHub-hosted runners - GitHub Docs]
 * [https://docs.github.com/en/github/setting-up-and-managing-billing-and-payments-on-github/about-billing-for-github-actions About billing for GitHub Actions - GitHub Docs]
+
+== Useful actions ==
+
+=== actions/cache ===
+
+* [https://docs.github.com/en/actions/guides/caching-dependencies-to-speed-up-workflows Caching dependencies to speed up workflows - GitHub Docs]
+* [https://github.com/actions/cache actions/cache: Cache dependencies and build outputs in GitHub Actions]
