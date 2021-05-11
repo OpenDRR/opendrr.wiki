@@ -299,6 +299,11 @@ for i in */.git; do ( cd `dirname $i` && pwd && git config user.name 'Anthony Fo
 
 * [https://medium.com/@marcosantonocito/fixing-the-gh001-large-files-detected-you-may-want-to-try-git-large-file-storage-43336b983272 Fixing the “GH001: Large files detected. You may want to try Git Large File Storage.” | by Marco Santonocito | Medium]
 
+== BFG Repo-Cleaner ==
+
+* [https://rtyley.github.io/bfg-repo-cleaner/ BFG Repo-Cleaner by rtyley]
+* [https://www.theguardian.com/info/developer-blog/2013/apr/29/rewrite-git-history-with-the-bfg#:~:text=The%20BFG%20is%2010%2D50,takes%20less%20than%20five%20minutes. Rewriting Git project history with The BFG | Info | theguardian.com]
+
 == Chrome tabs overload ==
 
 === Docker ===
