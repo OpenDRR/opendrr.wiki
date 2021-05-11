@@ -307,6 +307,7 @@ for i in */.git; do ( cd `dirname $i` && pwd && git config user.name 'Anthony Fo
 == Great Articles ==
 
 * [https://www.structuremag.org/?p=9657 STRUCTURE magazine | Are You Communicating Seismic Concepts Correctly?] (shared by Tiegan)
+* [https://www.seismescanada.rncan.gc.ca/hazard-alea/2020_17WCEE/17WCEE_Kolaj_etal_6thGenerationModel_1c-0028.pdf THE 6th GENERATION SEISMIC HAZARD MODEL OF CANADA, by Michal Kolaj, John Adams, Stephen Halchuk]
 
 == Chrome tabs overload ==
 
