@@ -302,7 +302,11 @@ for i in */.git; do ( cd `dirname $i` && pwd && git config user.name 'Anthony Fo
 == BFG Repo-Cleaner ==
 
 * [https://rtyley.github.io/bfg-repo-cleaner/ BFG Repo-Cleaner by rtyley]
-* [https://www.theguardian.com/info/developer-blog/2013/apr/29/rewrite-git-history-with-the-bfg#:~:text=The%20BFG%20is%2010%2D50,takes%20less%20than%20five%20minutes. Rewriting Git project history with The BFG | Info | theguardian.com]
+* [https://www.theguardian.com/info/developer-blog/2013/apr/29/rewrite-git-history-with-the-bfg Rewriting Git project history with The BFG | Info | theguardian.com]
+
+== Great Articles ==
+
+* [https://www.structuremag.org/?p=9657 STRUCTURE magazine | Are You Communicating Seismic Concepts Correctly?] (shared by Tiegan)
 
 == Chrome tabs overload ==
 
