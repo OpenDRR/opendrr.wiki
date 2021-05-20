@@ -320,3 +320,129 @@ for i in */.git; do ( cd `dirname $i` && pwd && git config user.name 'Anthony Fo
 === Videos ===
 
 * [https://www.youtube.com/watch?v=eB0nUzAI7M8 5 Ways to DevOps-ify your App - Github Actions Tutorial - YouTube]
+
+
+== Compression tools comparisons ==
+
+Related to https://github.com/OpenDRR/data/issues/40
+
+
+
+=== 7z ===
+
+<pre>
+7za a -r -t7z -m0=lzma2 -mx=9 -mfb=273 -md=29 -ms=8g -mmt=off -mmtf=off -mqs=on -bt -bb3 \
+    nhsl_hazard_threat_all_indicators_b.7z nhsl_hazard_threat_all_indicators_b.gpkg
+</pre>
+
+=== xz ===
+
+=== zpaq ===
+
+[http://mattmahoney.net/dc/zpaq.html Incremental Journaling Backup Utility and Archiver] http://mattmahoney.net/dc/zpaq.html
+
+Pros: Cross-platform; impressive compression ratio (the very best?).
+
+Cons: Very long compression time, and decompression takes just as long.
+
+<pre>
+foka@debian-e431:/mnt/easystore/OpenDRR/git/data/assets/data/national_human_settlement_layers$ time zpaq a nhsl_hazard_threat_all_indicators_b.zpaq  nhsl_hazard_threat_all_indicators_b.gpkg -m5
+zpaq v7.15 journaling archiver, compiled Jan  5 2021
+Creating nhsl_hazard_threat_all_indicators_b.zpaq at offset 0 + 0
+Adding 1243.942912 MB in 1 files -method 56 -threads 4 at 2021-05-11 18:14:11.
+ 5.41% 0:00:17 [1..612] 67098701 -method 56,84,0
+10.79% 0:00:17 [613..1409] 67092373 -method 56,78,0
+16.19% 0:00:17 [1410..2263] 66966409 -method 56,84,0
+21.59% 0:00:18 [2264..3071] 67035145 -method 56,88,0
+26.97% 0:00:20 [3072..4020] 67058822 -method 56,90,0
+32.35% 0:00:19 [4021..4802] 67098440 -method 56,82,0
+37.74% 0:00:19 [4803..5588] 67068112 -method 56,85,0
+43.14% 0:00:18 [5589..6379] 66986584 -method 56,86,0
+48.53% 0:10:16 [6380..7095] 67006453 -method 56,87,0
+53.91% 0:08:28 [7096..7866] 67099092 -method 56,85,0
+59.30% 0:06:49 [7867..8602] 66979716 -method 56,84,0
+64.68% 0:05:26 [8603..9542] 67092869 -method 56,81,0
+70.07% 0:07:42 [9543..10370] 67029836 -method 56,83,0
+75.46% 0:05:56 [10371..11142] 66686795 -method 56,86,0
+80.82% 0:04:21 [11143..11937] 67030623 -method 56,85,0
+86.22% 0:02:56 [11938..12561] 66977559 -method 56,86,0
+91.60% 0:02:24 [12562..13263] 67098369 -method 56,106,0
+97.00% 0:00:49 [13264..14138] 67036835 -method 56,185,0
+100.00% 0:00:00 + nhsl_hazard_threat_all_indicators_b.gpkg 1243942912
+100.00% 0:00:00 [14139..14607] 37558759 -method 56,177,0
+1 +added, 0 -removed.
+
+0.000000 + (1243.942912 -> 1243.942912 -> 50.452521) = 50.452521 MB
+2623.651 seconds (all OK)
+
+real	43m43.659s
+user	139m9.675s
+sys	0m52.396s
+</pre>
+
+<pre>
+foka@debian-e431:/mnt/easystore/OpenDRR/git/data/assets/data/national_human_settlement_layers$ time zpaq add nhsl_hazard_threat_all_indicators_b_-m4.zpaq  nhsl_hazard_threat_all_indicators_b.gpkg -m4
+zpaq v7.15 journaling archiver, compiled Jan  5 2021
+Creating nhsl_hazard_threat_all_indicators_b_-m4.zpaq at offset 0 + 0
+Adding 1243.942912 MB in 1 files -method 46 -threads 4 at 2021-05-11 19:53:50.
+ 5.41% 0:00:16 [1..612] 67098701 -method 46,84,0
+10.79% 0:00:15 [613..1409] 67092373 -method 46,78,0
+16.19% 0:00:15 [1410..2263] 66966409 -method 46,84,0
+21.59% 0:00:16 [2264..3071] 67035145 -method 46,88,0
+26.97% 0:00:17 [3072..4020] 67058822 -method 46,90,0
+32.35% 0:00:16 [4021..4802] 67098440 -method 46,82,0
+37.74% 0:00:15 [4803..5588] 67068112 -method 46,85,0
+43.14% 0:00:14 [5589..6379] 66986584 -method 46,86,0
+48.53% 0:02:50 [6380..7095] 67006453 -method 46,87,0
+53.91% 0:02:19 [7096..7866] 67099092 -method 46,85,0
+59.30% 0:01:53 [7867..8602] 66979716 -method 46,84,0
+64.68% 0:01:30 [8603..9542] 67092869 -method 46,81,0
+70.07% 0:02:10 [9543..10370] 67029836 -method 46,83,0
+75.46% 0:01:39 [10371..11142] 66686795 -method 46,86,0
+80.82% 0:01:13 [11143..11937] 67030623 -method 46,85,0
+86.22% 0:00:49 [11938..12561] 66977559 -method 46,86,0
+91.60% 0:00:41 [12562..13263] 67098369 -method 46,106,0
+97.00% 0:00:14 [13264..14138] 67036835 -method 46,185,0
+100.00% 0:00:00 + nhsl_hazard_threat_all_indicators_b.gpkg 1243942912
+100.00% 0:00:00 [14139..14607] 37558759 -method 46,177,0
+1 +added, 0 -removed.
+
+0.000000 + (1243.942912 -> 1243.942912 -> 62.679518) = 62.679518 MB
+761.780 seconds (all OK)
+
+real	12m41.790s
+user	38m38.066s
+sys	0m18.715s
+</pre>
+
+<pre>
+$ time zpaq x nhsl_hazard_threat_all_indicators_b_-m4.zpaq -test
+zpaq v7.15 journaling archiver, compiled Jan  5 2021
+nhsl_hazard_threat_all_indicators_b_-m4.zpaq: 1 versions, 1 files, 14607 fragments, 62.679518 MB
+Extracting 1243.942912 MB in 1 files -threads 4
+[1..612] -> 67098701
+> nhsl_hazard_threat_all_indicators_b.gpkg
+ 5.39% 0:44:21 [1410..2263] -> 66966409
+10.78% 0:21:01 [2264..3071] -> 67035145
+16.17% 0:13:35 [613..1409] -> 67092373
+21.56% 0:19:04 [3072..4020] -> 67058822
+26.95% 0:14:29 [4021..4802] -> 67098440
+32.34% 0:11:14 [5589..6379] -> 66986584
+37.73% 0:08:57 [4803..5588] -> 67068112
+43.12% 0:10:31 [7867..8602] -> 66977792
+48.50% 0:08:31 [7096..7866] -> 67099092
+53.90% 0:06:52 [6380..7095] -> 67006453
+59.28% 0:05:38 [8603..9542] -> 67092480
+64.68% 0:05:58 [9543..10370] -> 67026944
+70.07% 0:04:40 [10371..11142] -> 66686795
+75.43% 0:03:35 [11143..11937] -> 67030623
+80.81% 0:02:38 [11938..12561] -> 66977559
+86.20% 0:01:56 [14139..14607] -> 37558759
+89.22% 0:01:32 [12562..13263] -> 67098369
+94.61% 0:00:43 [13264..14138] -> 67036835
+764.662 seconds (all OK)
+
+real	12m44.669s
+user	39m10.000s
+sys	0m17.122s
+</pre>
