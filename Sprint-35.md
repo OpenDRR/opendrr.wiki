@@ -31,4 +31,12 @@
 * Demo scenario secondary hazards (Phil)
 * HexBin geometries for pre-aggregated data (Will)
 
+## HexBin Global Fabric Strategy
+
+* GEM Global Fabric - Murray to provide us with inputs/specs
+  * timeline to be determined
+  * our risk model will be in this
+* MJ HexBin geometries - Prototyping UX 
+  * options for H7
+
 
