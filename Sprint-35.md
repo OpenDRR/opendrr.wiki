@@ -20,7 +20,6 @@
     * [ ] PSRA
 * Final run of the national model (PSRA) (Tiegan)
 * Load data changes to accommodate indicator revisions for add_data.sh (Drew, Anthony, Will) *50% complete?  [See issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
-* Metadata for PSRA & DSRA (Joost, Tiegan) > Put in backlog....
 * Pipeline optimization (Anthony)
 * HexBin geometries in ES (Drew)
 * OpenQuake in GitHub Actions (Anthony) - Joost to set up demo with GEM/Paul
