@@ -433,6 +433,19 @@ You can run a test calculation with the command
 /opt/openquake/bin/oq engine --run /opt/openquake/demos/hazard/AreaSourceClassicalPSHA/job.ini
 </pre>
 
+=== Docker image ===
+
+<pre>
+docker run -it --rm -p 8800:8800 \
+  -v /home/foka/OpenDRR/thobbs:/home/openquake/thobbs \
+  -v /home/foka/OpenDRR/git/scenario-catalogue:/home/openquake/scenario-catalogue \
+  -v /home/foka/OpenDRR/git/openquake-inputs:/home/openquake/openquake-inputs \
+  -v /home/foka/OpenDRR/git/CanadaSHM6:/home/openquake/CanadaSHM6 \
+  openquake/engine:3.11
+</pre>
+
+Note: <code>openquake/engine:3.11</code> and <code>openquake/engine:nightly</code> are rather different with respect to OpenQuake files organization.  https://github.com/gem/oq-engine/tree/master/docker ?
+
 
 == model-factory ==
 
