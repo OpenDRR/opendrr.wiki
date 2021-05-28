@@ -24,7 +24,7 @@ This is a summary of the tasks I worked on [Sprint 28](https://github.com/OpenDR
         +	fetch = +refs/heads/*:refs/remotes/origin/*
         ```
 
-* 2021-05-28: `AttributeError: 'function' object has no attribute 'callfunc'` error related to the removal of `@sap.Script` `callfunc()` in OpenQuake between [3.10](https://docs.openquake.org/oq-engine/3.10/_modules/openquake/baselib/sap.html) to [3.11](https://docs.openquake.org/oq-engine/3.11/_modules/openquake/baselib/sap.html)
+* 2021-05-28: `AttributeError: 'function' object has no attribute 'callfunc'` error related to the removal of `@sap.Script` `callfunc()` in OpenQuake between [3.10](https://docs.openquake.org/oq-engine/3.10/_modules/openquake/baselib/sap.html) and [3.11](https://docs.openquake.org/oq-engine/3.11/_modules/openquake/baselib/sap.html)
 
 
 ## Miscellaneous
