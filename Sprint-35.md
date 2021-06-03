@@ -27,8 +27,8 @@
 * Merge CQL feature branch into pygeoapi (Joost) - Tom K. said wait for the bilingual patch. > Sprint 36
 
 ## Demos:
-* Demo scenario secondary hazards (Phil)
-* HexBin geometries for pre-aggregated data (Will)
+* ~Demo scenario secondary hazards (Phil)~
+* ~HexBin geometries for pre-aggregated data (Will [PostGIS], Drew [Kibana])~
 
 ## HexBin Global Fabric Strategy
 
