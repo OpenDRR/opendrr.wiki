@@ -20,11 +20,11 @@
     * [ ] PSRA
 * Final run of the national model (PSRA) (Tiegan)
 * Load data changes to accommodate indicator revisions for add_data.sh (Drew, Anthony, Will) *50% complete?  [See issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
-* Pipeline optimization (Anthony)
-* HexBin geometries in ES (Drew)
-* OpenQuake in GitHub Actions (Anthony) - Joost to set up demo with GEM/Paul
-* TOC and Introduction to Exposure technical paper (Phil)
-* Merge CQL feature branch into pygeoapi (Joost)
+* Pipeline optimization (Anthony) https://github.com/OpenDRR/opendrr-api/pull/105
+* ~HexBin geometries in ES (Drew)~
+* ~OpenQuake in GitHub Actions (Anthony) - Joost to set up demo with GEM/Paul~
+* ~TOC and Introduction to Exposure technical paper (Phil)~
+* Merge CQL feature branch into pygeoapi (Joost) - Tom K. said wait for the bilingual patch. > Sprint 36
 
 ## Demos:
 * Demo scenario secondary hazards (Phil)
