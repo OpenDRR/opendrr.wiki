@@ -617,3 +617,12 @@ real	12m44.669s
 user	39m10.000s
 sys	0m17.122s
 </pre>
+
+== Eventual talk/presentation on GitHub tips ==
+
+```
+git config --global user.name 'FirstName LastName'
+git config --global user.email 'firstname.lastname@canada.ca'
+```
+
+Git LFS
