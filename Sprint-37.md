@@ -1,0 +1,40 @@
+### Due by July 1st, 2021
+
+## Sprint Goals:
+* Finalize views & support edits/revisions (Will)
+  * move datasets from model-inputs to openquake-inputs (private for now) repo (Will, Anthony, Drew)
+* Publish FGP records (Joost)
+  * [x] Send revised data files and MXD's to FGP (Will, Phil)
+    * [x] Physical Exposure
+    * [x] Social Vulnerability
+    * [ ] Multi-Hazard
+    * [ ] PSRA
+  * [ ] Review revised FGP data layers (Murray, Phil, Tiegan, Joost, Will)
+    * [ ] Physical Exposure
+    * [ ] Social Vulnerability
+    * [ ] Multi-Hazard
+    * [ ] PSRA
+  * [x] Prep indicator tables (next to final) for FGP documentation resources (Murray, Phil, Joost)
+  * [ ] Fitness for purpose statement (Phil) DRAFT for Murray & Tiegan 
+  * [ ] Disclaimer (Phil)
+  * [x] Prep legend files (MXD's) for FGP data (Phil) [See issue](https://github.com/OpenDRR/data/issues/24)
+    * [x] Physical Exposure
+    * [x] Social Vulnerability
+    * [ ] Multi-Hazard
+    * [ ] PSRA
+* Final run of the national model (PSRA) (Tiegan)
+* Load data changes to accommodate indicator revisions for add_data.sh (Drew, Anthony, Will) *50% complete?  [See issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
+* Merge CQL feature branch into pygeoapi (Joost) - Tom K. said wait for the bilingual patch
+* Integrated PSRA in ES (Drew) 
+* Kibana sample visualizations (Drew)
+* Draft Exposure OpenFile (Phil)
+* TOC and responsibilities for RiskProfiler about section (Phil)
+* GitHub Actions for CI (Anthony)
+* Enable downloads with DRAFT text and link to OpenDRR site (Joost)
+
+## Demos:
+* Demo updated developer samples for ESRI (Joost)
+* Pipeline optimization overview (Anthony)
+
+
+
