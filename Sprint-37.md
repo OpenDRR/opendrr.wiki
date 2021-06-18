@@ -3,6 +3,8 @@
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
   * move datasets from model-inputs to openquake-inputs (private for now) repo (Will, Anthony, Drew)
+  * integrate final earthquake scenario (DSRA) catalogue
+  * pre-aggregate exposure on hex grid
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure
@@ -27,14 +29,20 @@
 * Merge CQL feature branch into pygeoapi (Joost) - Tom K. said wait for the bilingual patch
 * Integrated PSRA in ES (Drew) 
 * Kibana sample visualizations (Drew)
-* Draft Exposure OpenFile (Phil)
-* TOC and responsibilities for RiskProfiler about section (Phil)
+* Draft Exposure OpenFile, methods and results sections (Phil)
+* TOC and responsibilities for RiskProfiler section (Phil) 
 * GitHub Actions for CI (Anthony)
 * Enable downloads with DRAFT text and link to OpenDRR site (Joost)
+* Project coordination mapping (Phil)
+* Pipeline optimization (Anthony)
+  * migrate from Backblaze to S3 (Anthony)
 
 ## Demos:
-* Demo updated developer samples for ESRI (Joost)
+* Demo updated developer samples for ESRI (Joost) > Sprint 38
 * Pipeline optimization overview (Anthony)
+* Kibana Dashboards (Drew)
+* Pre-aggregated Hex Bin's (Will)
+
 
 
 
