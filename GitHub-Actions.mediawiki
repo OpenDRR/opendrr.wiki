@@ -42,3 +42,16 @@ Let’s find out how we can <s>abuse</s> fully utilize GitHub Actions and [https
 
 * [https://docs.github.com/en/actions/guides/caching-dependencies-to-speed-up-workflows Caching dependencies to speed up workflows - GitHub Docs]
 * [https://github.com/actions/cache actions/cache: Cache dependencies and build outputs in GitHub Actions]
+
+=== actions/upload-artifact and actions/download-artifact ===
+
+* https://github.com/actions/upload-artifact
+* https://github.com/actions/download-artifact
+
+Special thanks to Antonio Ettorre from GEM for the great suggestion!
+
+=== easimon/maximize-build-space ===
+
+[https://github.com/easimon/maximize-build-space easimon/maximize-build-space: Github action to maximize the available disk space on Github runners]
+
+This action optionally uses the <tt>sudo rm -rf /usr/share/dotnet</tt> trick that I used to free up more disk space, but easimon/maximize-build-space go far beyond that, with great documentation about how everything works, e.g. a 4GB swap file on a temporary disk that has 10GB free, etc.  Quite fascinating.
