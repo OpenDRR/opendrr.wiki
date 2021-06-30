@@ -626,3 +626,61 @@ git config --global user.email 'firstname.lastname@canada.ca'
 ```
 
 Git LFS
+
+== Random experiments ==
+
+=== OpenQuake with Python 3.9 ===
+
+Seems to work 
+
+<source lang="bash">
+PYTHONPATH=${PYTHONPATH}:~/gem/oq-engine PATH=~/gem/oq-engine/bin:$PATH run-demos.sh demos/ 2>&1 | tee ~/OpenDRR/tmp/oq/oq-run-demos-2.log
+</source>
+
+
+=== Benchmark of Python inside vs outside Docker ===
+
+```
+Performance version: 1.0.2
+Report on Linux-5.10.0-7-amd64-x86_64-with-glibc2.31
+Number of logical CPUs: 4
+Start date: 2021-06-27 01:45:29.552710
+End date: 2021-06-27 01:46:07.370620
+
+### 2to3 ###
+Mean +- std dev: 661 ms +- 39 ms
+
+### django_template ###
+Mean +- std dev: 116 ms +- 10 ms
+
+### unpickle_pure_python ###
+Mean +- std dev: 547 us +- 27 us
+```
+
+```
+Performance version: 1.0.2
+Report on Linux-5.10.0-7-amd64-x86_64-with-glibc2.28
+Number of logical CPUs: 4
+Start date: 2021-06-27 08:18:00.770937
+End date: 2021-06-27 08:18:49.560909
+
+### 2to3 ###
+Mean +- std dev: 932 ms +- 32 ms
+
+### django_template ###
+Mean +- std dev: 172 ms +- 5 ms
+
+### unpickle_pure_python ###
+Mean +- std dev: 1.10 ms +- 0.05 ms
+```
+
+```
+### 2to3 ###
+Mean +- std dev: 868 ms +- 38 ms
+
+### django_template ###
+Mean +- std dev: 148 ms +- 6 ms
+
+### unpickle_pure_python ###
+Mean +- std dev: 964 us +- 30 us
+```
