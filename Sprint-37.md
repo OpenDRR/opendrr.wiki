@@ -2,9 +2,9 @@
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
-  * move datasets from model-inputs to openquake-inputs (private for now) repo (Will, Anthony, Drew)
-  * integrate final earthquake scenario (DSRA) catalogue
-  * pre-aggregate exposure on hex grid
+  * ~move datasets from model-inputs to openquake-inputs (private for now) repo (Will, Anthony, Drew)~
+  * integrate final earthquake scenario (DSRA) catalogue (1 Scenario) > Sprint 38
+  * ~pre-aggregate exposure on hex grid (Will)~
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure
@@ -27,13 +27,13 @@
 * Final run of the national model (PSRA) (Tiegan)
 * Load data changes to accommodate indicator revisions for add_data.sh (Drew, Anthony, Will) *50% complete?  [See issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53) > Sprint 38
 * Merge CQL feature branch into pygeoapi (Joost) - Tom K. said wait for the bilingual patch
-* Integrated PSRA in ES (Drew) 
-* Kibana sample visualizations (Drew)
+* Integrated PSRA in ES (Drew) > Sprint 38
+* Kibana sample visualizations (Drew) > Sprint 38
 * Draft Exposure OpenFile, methods and results sections (Phil)
 * TOC and responsibilities for RiskProfiler section (Phil) 
 * GitHub Actions for CI (Anthony) > Sprint 38
-* Enable downloads with DRAFT text and link to OpenDRR site (Joost)
-* Project coordination mapping (Phil)
+* ~Enable downloads with DRAFT text and link to OpenDRR site (Joost)~
+* Project coordination mapping (Phil, Joost) > Sprint 38
 * Pipeline optimization (Anthony)
   * migrate from Backblaze to S3 (Anthony) > Sprint 38
 
