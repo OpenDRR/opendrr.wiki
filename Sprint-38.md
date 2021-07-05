@@ -1,4 +1,4 @@
-### Due by July 1st, 2021
+### Due by July 15th, 2021
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
