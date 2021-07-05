@@ -3,6 +3,7 @@
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
   * integrate final earthquake scenario (DSRA) catalogue (1 Scenario)
+  * hex bin queries for all NHSL's (Will)
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure
@@ -33,6 +34,7 @@
 * Project coordination mapping (Phil, Joost)
 * Pipeline optimization (Anthony)
   * migrate from Backblaze to S3 (Anthony)
+* Revised SCM to Stephen and Arash - gather feedback (Joost)
 
 ## Demos:
 * Demo updated developer samples for ESRI - waiting on hex bin geometries in ES (Joost)
