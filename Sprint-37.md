@@ -38,7 +38,7 @@
   * migrate from Backblaze to S3 (Anthony) > Sprint 38
 
 ## Demos:
-* Demo updated developer samples for ESRI (Joost) > Sprint 38
+* Demo updated developer samples for ESRI - waiting on hex bin geometries in ES (Joost) > Sprint 38
 * Pipeline optimization overview (Anthony) > Sprint 38
 * Upload opendrr-boundaries.bump as GitHub artifact, and how to download it (Anthony)
 * Kibana Dashboards (Drew)
