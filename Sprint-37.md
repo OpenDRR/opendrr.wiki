@@ -25,21 +25,22 @@
     * [ ] Multi-Hazard
     * [ ] PSRA
 * Final run of the national model (PSRA) (Tiegan)
-* Load data changes to accommodate indicator revisions for add_data.sh (Drew, Anthony, Will) *50% complete?  [See issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
+* Load data changes to accommodate indicator revisions for add_data.sh (Drew, Anthony, Will) *50% complete?  [See issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53) > Sprint 38
 * Merge CQL feature branch into pygeoapi (Joost) - Tom K. said wait for the bilingual patch
 * Integrated PSRA in ES (Drew) 
 * Kibana sample visualizations (Drew)
 * Draft Exposure OpenFile, methods and results sections (Phil)
 * TOC and responsibilities for RiskProfiler section (Phil) 
-* GitHub Actions for CI (Anthony)
+* GitHub Actions for CI (Anthony) > Sprint 38
 * Enable downloads with DRAFT text and link to OpenDRR site (Joost)
 * Project coordination mapping (Phil)
 * Pipeline optimization (Anthony)
-  * migrate from Backblaze to S3 (Anthony)
+  * migrate from Backblaze to S3 (Anthony) > Sprint 38
 
 ## Demos:
 * Demo updated developer samples for ESRI (Joost) > Sprint 38
-* Pipeline optimization overview (Anthony)
+* Pipeline optimization overview (Anthony) > Sprint 38
+* Upload opendrr-boundaries.bump as GitHub artifact, and how to download it
 * Kibana Dashboards (Drew)
 * Pre-aggregated Hex Bin's (Will)
 
