@@ -40,9 +40,9 @@
 ## Demos:
 * Demo updated developer samples for ESRI - waiting on hex bin geometries in ES (Joost) > Sprint 38
 * Pipeline optimization overview (Anthony) > Sprint 38
-* Upload opendrr-boundaries.bump as GitHub artifact, and how to download it (Anthony)
-* Kibana Dashboards (Drew)
-* Pre-aggregated Hex Bin's (Will)
+* ~Upload opendrr-boundaries.bump as GitHub artifact, and how to download it (Anthony)~
+* ~Kibana Dashboards (Drew)~
+* ~Pre-aggregated Hex Bin's (Will)~
 
 
 
