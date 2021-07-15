@@ -41,7 +41,7 @@
 * Clean up Tiegan's documentation in Earthquake Scenarios repo (Damon)
 
 ## Demos:
-* Demo updated developer samples for ESRI - waiting on hex bin geometries in ES (Joost)
+* ~Demo updated developer samples for ESRI - waiting on hex bin geometries in ES (Joost)~
 * Pipeline optimization overview (Anthony) > Sprint 39 (:bow:)
 * Kibana demo (Drew)
 * ~Hex bin demo (Will)~
