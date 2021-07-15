@@ -16,7 +16,7 @@
     * [ ] Multi-Hazard
     * [ ] PSRA
   * [x] Prep indicator tables (next to final) for FGP documentation resources (Murray, Phil, Joost)
-  * [ ] Fitness for purpose statement (Phil) DRAFT for Murray & Tiegan 
+  * [ ] Fitness for purpose statement (Phil) DRAFT for Murray & Tiegan [See issue](https://github.com/OpenDRR/opendrr-platform/issues/74)
   * [ ] Disclaimer (Phil) [See issue](https://github.com/OpenDRR/opendrr-platform/issues/74)
   * [x] Prep legend files (MXD's) for FGP data (Phil) [See issue](https://github.com/OpenDRR/data/issues/24)
     * [x] Physical Exposure
