@@ -44,4 +44,6 @@
 * Demo updated developer samples for ESRI - waiting on hex bin geometries in ES (Joost)
 * Pipeline optimization overview (Anthony) > Sprint 39 (:bow:)
 * Kibana demo (Drew)
-* Hex bin demo (Will)
+* ~Hex bin demo (Will)~
+
+ACTION for Sprint 39: set up meeting with Tiegan, Murray, Phil for review of Hex grid aggregations
