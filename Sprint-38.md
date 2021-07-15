@@ -24,24 +24,22 @@
     * [ ] Multi-Hazard
     * [ ] PSRA
 * Final run of the national model (PSRA) (Tiegan)
-* Load data changes to accommodate indicator revisions for add_data.sh (Drew, Anthony, Will) *50% complete?  [See issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
 * Merge CQL feature branch into pygeoapi (Joost) - Tom K. said to wait for the bilingual patch [See issue pygeoapi#7](https://github.com/OpenDRR/pygeoapi/issues/7)
 * Integrated PSRA in ES (Drew)
 * Kibana sample visualizations (Drew)
 * Draft Exposure OpenFile, methods and results sections (Phil)
 * TOC and responsibilities for RiskProfiler section (Phil) 
-* GitHub Actions for CI (Anthony)
 * Project coordination mapping (Phil, Joost)
-* Pipeline optimization (Anthony)
-  * migrate from Backblaze to S3 (Anthony)
+* Load data changes to accommodate indicator revisions for add_data.sh (Drew, Will)
+* OpenDRR API pipeline tweaking (Anthony's backlog):
+    * Flexible CSV header loading and verification (Anthony, 50% complete?)  [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53) > Sprint 39 (:bow:)
+    * GitHub Actions for CI (Anthony) > Sprint 39 (:bow:)
+    * Pipeline optimization (Anthony) > Sprint 39 (:bow:)
+    * Migrate from Backblaze to S3 (Anthony, 50% complete?) > Sprint 39 (:bow:)
 * Revised SCM to Stephen and Arash - gather feedback (Joost)
 
 ## Demos:
 * Demo updated developer samples for ESRI - waiting on hex bin geometries in ES (Joost)
-* Pipeline optimization overview (Anthony)
+* Pipeline optimization overview (Anthony) > Sprint 39 (:bow:)
 * Kibana demo (Drew)
 * Hex bin demo (Will)
-
-
-
-
