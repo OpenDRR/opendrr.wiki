@@ -42,6 +42,7 @@
 * Kibana demo (Drew)
 * Sensitivity testing (Tiegan)
 
-* ACTION: set up a meeting with Tiegan, Murray, Phil for a review of Hex grid aggregations
-* ACTION: set up a meeting with team for a review of dashboards
-* ACTION: set up a meeting with Tiegan to review documentation enhancements on earthquake scenarios repo
+## Actions:
+* ~set up a meeting with Tiegan, Murray, Phil for a review of Hex grid aggregations (Will) TO BE ADDED TO dashboard review meeting~
+* ~set up a meeting with team for a review of dashboards (Drew)~
+* ~set up a meeting with Tiegan to review documentation enhancements on earthquake scenarios repo (Joost)~
