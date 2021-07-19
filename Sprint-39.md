@@ -2,9 +2,8 @@
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
-  * integrate final earthquake scenario (DSRA) catalogue (4-5 Scenario) > Sprint 39
-  * hex bin queries for all NHSL's and put in ES (Will, Drew) > Sprint 39
-  * edits to Physical Exposure layer (Will, Phil to review)  > Sprint 39 *DISCUSS WITH PHIL - SHOULD WE RELEASE*
+  * integrate final earthquake scenario (DSRA) catalogue (4-5 Scenario)
+  * hex bin queries for all NHSL's and put in ES (Will, Drew)
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure
@@ -25,21 +24,24 @@
     * [ ] Multi-Hazard
     * [ ] PSRA
 * Final run of the national model (PSRA) (Tiegan)
-* Merge CQL feature branch into pygeoapi (Joost) - Tom K. said to wait for the bilingual patch [See issue pygeoapi#7](https://github.com/OpenDRR/pygeoapi/issues/7)  > Sprint 39
-* Kibana sample visualizations (Drew) - seeking input from others, 5 done > Sprint 39
-* Draft Exposure OpenFile, methods and results sections (Phil)
-* TOC and responsibilities for RiskProfiler section (Phil) 
+* Merge CQL feature branch into pygeoapi (Joost) - Tom K. said to wait for the bilingual patch [See issue pygeoapi#7](https://github.com/OpenDRR/pygeoapi/issues/7)
+* Kibana sample visualizations (Drew) - seeking input from others, 5 done
+* Draft Exposure OpenFile, discussion and validation sections (Phil)
 * Project coordination mapping (Phil, Joost)
 * OpenDRR API pipeline tweaking (Anthony's backlog):
-    * Flexible CSV header loading and verification (Anthony, 50% complete?)  [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53) > Sprint 39 (:bow:)
-    * GitHub Actions for CI (Anthony) > Sprint 39 (:bow:)
-    * Pipeline optimization (Anthony) > Sprint 39 (:bow:)
-    * Migrate from Backblaze to S3 (Anthony, 50% complete?) > Sprint 39 (:bow:)
-* Revised SCM to Stephen and Arash - gather feedback (Joost) > Sprint 39
-* Clean up Tiegan's documentation in Earthquake Scenarios repo (Damon)
+    * Flexible CSV header loading and verification (Anthony, 50% complete?)  [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
+    * GitHub Actions for CI (Anthony)
+    * Pipeline optimization (Anthony)
+    * Migrate from Backblaze to S3 (Anthony, 50% complete?)
+* Revised SCM to Stephen and Arash - gather feedback (Joost)
+* Clean up Tiegan's documentation in Earthquake Scenarios repo (Damon) *JOOST to look at Button Issue*
+* Update add_data.sh - ES loading refactoring (Drew, Anthony, Damon)
 
 ## Demos:
-* Pipeline optimization overview (Anthony) > Sprint 39 (:bow:)
+* Pipeline optimization overview (Anthony)
 * Kibana demo (Drew)
+* Sensitivity testing (Tiegan)
 
-ACTION for Sprint 39: set up a meeting with Tiegan, Murray, Phil for a review of Hex grid aggregations
+* ACTION: set up a meeting with Tiegan, Murray, Phil for a review of Hex grid aggregations
+* ACTION: set up a meeting with team for a review of dashboards
+* ACTION: set up a meeting with Tiegan to review documentation enhancements on earthquake scenarios repo
