@@ -1,7 +1,13 @@
 [Sprint Planning](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-Planning)
 |
-[Sprint Review](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-Review)
+[Sprint Review](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-Review)  
+Wikis:
+[data](https://github.com/OpenDRR/data/wiki)
 |
-[model-factory wiki](https://github.com/OpenDRR/model-factory/wiki)
+[model-factory](https://github.com/OpenDRR/model-factory/wiki)
 |
-[opendrr-api wiki](https://github.com/OpenDRR/opendrr-api/wiki)
+[opendrr-api](https://github.com/OpenDRR/opendrr-api/wiki)
+|
+opendrr-platform
+|
+[riskprofiler-cms](https://github.com/OpenDRR/riskprofiler-cms/wiki)
