@@ -1,0 +1,44 @@
+### Due by August 26th, 2021
+
+## Sprint Goals:
+* Finalize views & support edits/revisions (Will)
+  * hex bin queries for all NHSL's and put in ES (Will, Drew)
+* Publish FGP records (Joost)
+  * [x] Send revised data files and MXD's to FGP (Will, Phil)
+    * [x] Physical Exposure
+    * [x] Social Vulnerability
+    * [ ] Multi-Hazard
+    * [ ] PSRA
+  * [ ] Review revised FGP data layers (Murray, Phil, Tiegan, Joost, Will)
+    * [ ] Physical Exposure
+    * [ ] Social Vulnerability
+    * [ ] Multi-Hazard
+    * [ ] PSRA
+  * [x] Prep indicator tables (next to final) for FGP documentation resources (Murray, Phil, Joost)
+  * [ ] Fitness for purpose statement (Phil) DRAFT for Murray & Tiegan [See issue](https://github.com/OpenDRR/opendrr-platform/issues/74)
+  * [ ] Disclaimer (Phil) [See issue](https://github.com/OpenDRR/opendrr-platform/issues/74)
+  * [x] Prep legend files (MXD's) for FGP data (Phil) [See issue](https://github.com/OpenDRR/data/issues/24)
+    * [x] Physical Exposure
+    * [x] Social Vulnerability
+    * [ ] Multi-Hazard
+    * [ ] PSRA
+* Final run of the national model (PSRA) (Tiegan)
+* Merge CQL feature branch into pygeoapi (Joost) - Tom K. said to wait for the bilingual patch [See issue pygeoapi#7](https://github.com/OpenDRR/pygeoapi/issues/7)
+* Kibana sample visualizations (Drew) - seeking input from others, 5 done
+* Draft Exposure OpenFile, discussion and validation sections (Phil)
+* Project coordination mapping (Phil, Joost) - with Phil, to meet (set up) with Malaika and Nicky
+* OpenDRR API pipeline tweaking (Anthony's backlog):
+    * Flexible CSV header loading and verification (Anthony, 50% complete?)  [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
+    * GitHub Actions for CI (Anthony)
+    * Pipeline optimization (Anthony)
+    * Migrate from Backblaze to S3 (Anthony, 50% complete?)
+* Revised SCM to Stephen and Arash - gather feedback (Joost)
+* Update add_data.sh - ES loading refactoring (Drew, Anthony, Damon)
+* GeoJSON maps for the earthquakes repo (Damon)
+* Jekyll sample app for GitHub pages (Damon, Joost)
+
+## Demos:
+* GitHub pages demo (Damon)
+* Demo map previews on data site (Joost)
+* Pipeline optimization overview (Anthony)
+* Kibana demo (Drew)
