@@ -1,5 +1,10 @@
 **Due: September 2021**
 
+Two ways to position the paper:
+
+1. A solution for OpenDRR Pathways - How the platform supports the project.
+2. A solution for Open Science - How the platform enables open science from a principled perspective. Demonstrated via an implementation for OpenDRR Pathways.
+
 # Title ideas
 
 * OpenDRR Platform, an infrastructure for open science (for risk modelling/hazards)
