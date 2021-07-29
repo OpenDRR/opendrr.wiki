@@ -3,6 +3,9 @@
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
   * hex bin queries for all NHSL's and put in ES (Will, Drew)
+  * update/revise physical exposure
+       * https://github.com/OpenDRR/openquake-inputs/issues/15
+       * https://github.com/OpenDRR/openquake-inputs/issues/15
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure
