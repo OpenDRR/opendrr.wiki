@@ -2,7 +2,7 @@
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
-  * integrate final earthquake scenario (DSRA) catalogue (4-5 Scenario)
+  ~* integrate final earthquake scenario (DSRA) catalogue (4-5 Scenario)~
   * hex bin queries for all NHSL's and put in ES (Will, Drew)
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
@@ -34,13 +34,13 @@
     * Pipeline optimization (Anthony)
     * Migrate from Backblaze to S3 (Anthony, 50% complete?)
 * Revised SCM to Stephen and Arash - gather feedback (Joost)
-* Clean up Tiegan's documentation in Earthquake Scenarios repo (Damon) *JOOST to look at Button Issue*
+* ~Clean up Tiegan's documentation in Earthquake Scenarios repo (Damon)~
 * Update add_data.sh - ES loading refactoring (Drew, Anthony, Damon)
 
 ## Demos:
 * Pipeline optimization overview (Anthony)
 * Kibana demo (Drew)
-* Sensitivity testing (Tiegan)
+* ~Sensitivity testing (Tiegan)~
 
 ## Actions:
 * ~set up a meeting with Tiegan, Murray, Phil for a review of Hex grid aggregations (Will) TO BE ADDED TO dashboard review meeting~
