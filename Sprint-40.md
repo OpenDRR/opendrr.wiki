@@ -53,4 +53,4 @@
 
 ### August 5
 
-Joost: 
+* Joost
