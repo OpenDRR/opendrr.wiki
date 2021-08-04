@@ -3,6 +3,7 @@
 Tools:
 
 * ASCII Doc (.adoc)
+* AsciiDoc asciidoctor.asciidoctor-vscode
 
 Two ways to position the paper:
 
