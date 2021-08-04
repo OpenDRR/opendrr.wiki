@@ -2,8 +2,8 @@
 
 Tools:
 
-* ASCII Doc (.adoc)
-* AsciiDoc asciidoctor.asciidoctor-vscode
+* Format to be AsciiDoc (.adoc)
+* AsciiDoc plugin for Visual Studio Code: asciidoctor.asciidoctor-vscode
 
 Two ways to position the paper:
 
