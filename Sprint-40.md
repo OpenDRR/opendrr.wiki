@@ -48,3 +48,9 @@
 * Demo map previews on data site (Joost)
 * Pipeline optimization overview (Anthony)
 * Kibana demo (Drew)
+
+## Scrums
+
+### August 5
+
+Joost: 
