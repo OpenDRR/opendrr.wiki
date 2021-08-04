@@ -49,7 +49,7 @@
 * Pipeline optimization overview (Anthony)
 * Kibana demo (Drew)
 
-## Scrums
+## Scrum Notes
 
 ### August 5
 
