@@ -63,4 +63,11 @@
   * Finished 6/7 tasks from the issue posted above.  Updated in current dev branch in model-factory as well.  Started a PR for revised source file in openquake-inputs waiting for Phil's approval.
   * Will continue on my other sprint goals (global fabric hexbin aggregation / investigate canada-srm2 repo).  Also helping with a internal review on Tiegan's new paper (developing a retrofit scheme for canada's national seismic risk profile)
 
-*
+* Anthony
+  * exploring GitHub CLI for migrating issues to new milestones
+
+* Damon
+  * working on embedding GeoJSON map into markdown - BLOCK
+  * working on legend
+
+
