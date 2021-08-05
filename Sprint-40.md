@@ -67,7 +67,7 @@
   * exploring GitHub CLI for migrating issues to new milestones
 
 * Damon
-  * working on embedding GeoJSON map into markdown - BLOCK
+  * working on embedding GeoJSON map into markdown - BLOCK - https://github.com/DamonU2/earthquake-scenarios/tree/geojson-maps/scripts
   * working on legend
 
 
