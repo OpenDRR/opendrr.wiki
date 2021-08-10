@@ -70,4 +70,11 @@
   * working on embedding GeoJSON map into markdown - BLOCK - https://github.com/DamonU2/earthquake-scenarios/tree/geojson-maps/scripts
   * working on legend
 
+# Tuesday, August 10
 
+* Will
+
+* Anthony
+  * Wrote a test bash script which uses `gh` (GitHub CLI) to move issues to a new milestone, see [OpenDRR/opendrr-platform#126](https://github.com/OpenDRR/opendrr-platform/issues/126)
+
+* Damon
