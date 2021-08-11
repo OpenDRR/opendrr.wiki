@@ -1,5 +1,3 @@
-<!-- --- title: My page title -->
-
 ### Due by August 26th, 2021
 
 ## Sprint Goals:
@@ -62,7 +60,7 @@
     * CQL support
 
 * Will
-  * Finished 6/7 tasks from the issue posted above.  Updated in current dev branch in model-factory as well.  Started a PR for revised source file in openquake-inputs waiting for Phil's approval.
+  * Finished 6/7 tasks from [OpenDRR/opendrr-data-store#53](https://github.com/OpenDRR/opendrr-data-store/issues/53).  Updated in current dev branch in model-factory as well.  Started a PR for revised source file in openquake-inputs waiting for Phil's approval.
   * Will continue on my other sprint goals (global fabric hexbin aggregation / investigate canada-srm2 repo).  Also helping with a internal review on Tiegan's new paper (developing a retrofit scheme for canada's national seismic risk profile)
 
 * Anthony
@@ -72,11 +70,11 @@
   * working on embedding GeoJSON map into markdown - BLOCK - https://github.com/DamonU2/earthquake-scenarios/tree/geojson-maps/scripts
   * working on legend
 
-# Tuesday, August 10
+### Tuesday, August 10
 
 * Will
 
+* Damon
+
 * Anthony
   * Wrote a test bash script which uses `gh` (GitHub CLI) to move issues to a new milestone, see [OpenDRR/opendrr-platform#126](https://github.com/OpenDRR/opendrr-platform/issues/126)
-
-* Damon
