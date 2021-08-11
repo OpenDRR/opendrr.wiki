@@ -1,3 +1,7 @@
+---
+header_enum: true
+---
+
 ### Due by August 26th, 2021
 
 ## Sprint Goals:
