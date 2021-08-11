@@ -1,6 +1,4 @@
----
-header_enum: true
----
+<!-- --- title: My page title -->
 
 ### Due by August 26th, 2021
 
