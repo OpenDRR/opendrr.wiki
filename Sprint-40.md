@@ -72,9 +72,19 @@
 
 ### Tuesday, August 10
 
+Note: Anthony has trouble reconstructing the notes, but will be trying to improve the notes again soon.
+
 * Will
+  * Thursday: Git update on Slack (?)
+  * Friday: Reviewing Tiegan's paper on retrofit scheme;..
+  * reviewing some of the updates for physical exposure... Phil has a crude(?) PR... may need my help to write some queries. (Phil to meet with Murray today for...
+  * Plan to start investigate canada-srm2 repo today or tomorrow...
 
 * Damon
+  * Maps ... all working, looking good... Jekyll page
+  * bring information from earthquake-scenarios onto GitHub Pages, and try to make that automatically update every time
+  * Tiegan has new a scenario in the folder... improve...
 
 * Anthony
-  * Wrote a test bash script which uses `gh` (GitHub CLI) to move issues to a new milestone, see [OpenDRR/opendrr-platform#126](https://github.com/OpenDRR/opendrr-platform/issues/126)
+  * Updated and sent résumé (finally)
+  * Started writing a test bash script which uses `gh` (GitHub CLI) to move issues to a new milestone, see [OpenDRR/opendrr-platform#126](https://github.com/OpenDRR/opendrr-platform/issues/126)
