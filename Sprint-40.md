@@ -1,6 +1,6 @@
 ### Due by August 26th, 2021
 
-Scrums: [Aug 5](#thursday-august-5-2021) | [Aug 10](#tuesday-august-10-2021), [Aug 12](#thursday-august-12-2021) | [Aug 17](#tuesday-august-17-2021), [Aug 19](#thursday-august-19-2021) | [Aug 24](#tuesday-august-24-2021), [Aug 26](#thursday-august-26-2021)
+Scrums: [Aug 5](#thursday-august-5-2021) | [Aug 10](#tuesday-august-10-2021) • [Aug 12](#thursday-august-12-2021) | [Aug 17](#tuesday-august-17-2021) • [Aug 19](#thursday-august-19-2021) | [Aug 24](#tuesday-august-24-2021) • [Aug 26](#thursday-august-26-2021)
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
