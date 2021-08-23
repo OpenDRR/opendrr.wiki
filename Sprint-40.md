@@ -1,5 +1,7 @@
 ### Due by August 26th, 2021
 
+Scrums: [Aug 5](#thursday-august-5-2021), [Aug 10](#tuesday-august-10-2021), [Aug 12](#thursday-august-12-2021), [Aug 17](#tuesday-august-17-2021), [Aug 19](#thursday-august-19-2021)
+
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
   * hex bin queries for all NHSL's and put in ES (Will, Drew)
@@ -51,7 +53,7 @@
 
 ## Scrum Notes:
 
-### August 5
+### Thursday, August 5, 2021
 
 * Joost
   * working on pygeoapi enhancements
@@ -70,21 +72,127 @@
   * working on embedding GeoJSON map into markdown - BLOCK - https://github.com/DamonU2/earthquake-scenarios/tree/geojson-maps/scripts
   * working on legend
 
-### Tuesday, August 10
-
-Note: Anthony has trouble reconstructing the notes, but will be trying to improve the notes again soon.
+### Tuesday, August 10, 2021
 
 * Will
   * Thursday: Git update on Slack (?)
-  * Friday: Reviewing Tiegan's paper on retrofit scheme;..
-  * reviewing some of the updates for physical exposure... Phil has a crude(?) PR... may need my help to write some queries. (Phil to meet with Murray today for...
-  * Plan to start investigate canada-srm2 repo today or tomorrow...
+  * Friday: Reviewing Tiegan's paper on retrofit scheme
+  * Reviewing some of the updates for physical exposure:
+    Phil has approved the PR, but still QC'ing some of the physical exposure pieces;
+    may need my help to write some queries and do more QC'ing of the data.
+    Phil is to meet with Murray today to go over the details.
+  * To continue reviewing canada-srm2 repo, hopfully today or tomorrow
 
 * Damon
-  * Maps ... all working, looking good... Jekyll page
-  * bring information from earthquake-scenarios onto GitHub Pages, and try to make that automatically update every time
-  * Tiegan has new a scenario in the folder... improve...
+  * Finished with the maps stuff for now: everything working and looking good; going on Jekyll page
+  * Been working on bringing information from earthquake-scenarios onto GitHub Pages, and try to make that automatically update every time
+  * Tiegan has new a scenario to the folder, so I started implementing a parser (?) yesterday, and continuing today
 
 * Anthony
   * Updated and sent résumé (finally)
   * Started writing a test bash script which uses `gh` (GitHub CLI) to move issues to a new milestone, see [OpenDRR/opendrr-platform#126](https://github.com/OpenDRR/opendrr-platform/issues/126)
+  * [non-OpenDRR] Update Debian’s Hugo package to v0.81.0 (and dependent packages) in anticipation of the end of freeze when Debian 11 (bullseye) is scheduled to be released on August 14, 2021
+
+### Thursday, August 12, 2021
+
+* Damon
+  * Making pretty good progress on the GitHub Pages stuff.
+    - Got the Python script that's auto-generating the HTML that gets added into it
+    - To discuss with Will on Slack in order to sort out the naming of some of the GeoPackage files for the automated script
+
+* Will
+  * Have still been comparing the new canada-srm2 repo;
+    mostly, the changes are very minor.
+    - One of the ebRisk files have an additional indicator to be added,
+      so I think change needs to be made to the `PSRA_copyTables.py` (?) script to incorporate that one indicator.
+    - Some of the "Retrofit 2" is not "Retrofit 1", which is an easy fix,
+      but there's only a few files that actually been updated in that repo, so it's not the whole Canada, i.e. not ready yet,
+      so not going to bother changing the Python scripts yet,
+      but have been updating [SQL] scripts on my side to account for the `r2` "Retrofit 2" to "Retrofit 1" change
+    - Had an 1½-hour meeting with Phil yesterday to do some QC on the physical exposure datasets.
+      Looks like there's a few more items that we have to adjust and fix,
+      so I'm gonna go ahead and continue those revisions today.
+      That also requires some updating of the source files in the openquake-input repo;
+      one of those files needs to be updated with some new updates for the daytime population
+    - Been continuing to work on the hex grids for the GEM global fabric (Joost);
+      to continue working on that probably next week
+
+* Anthony
+  * Continued working a little on the proof-of-concept "moving issues to the new milestone" Bash script ([OpenDRR/opendrr-platform#126](https://github.com/OpenDRR/opendrr-platform/issues/126))
+    - [Advertised the script on the Hugo forum](https://discourse.gohugo.io/t/script-to-move-issues-to-new-milestone-proof-of-concept/34181)
+      in response to their [tweet complaining that GitHub web UI allows only 25 issues to be moved at a time when Hugo has 200+ issues](https://twitter.com/GoHugoIO/status/1421181681717944323)
+
+### Tuesday, August 17, 2021
+
+* Damon:
+  * Finished at least the baseline of the stuff I was working on for the GitHub Pages;
+    finished with most of the stuff that I talked to Joost before
+  * Going to start poking around in GitHub Actions because of the need to link between repos
+    in order to get the GitHub Pages working properly and updating properly
+  * Going to try to rewrite something I did in python in a Bash script just for ease of use
+
+* Will:
+  * Since last week:
+    - Going over revisions with the physical exposure pieces with Phil
+    - Had a meeting, similar details on some more indicator changes, that now off my plate; Phil is now looking over the reviews
+    - Went over some of Tiegan's papers, so i'm going to put in my comments today in PNT
+  * To do:
+    - To continue on working on my sprint goals for the rest of this week
+    - To connect with Tiegan on some of the questions she raised yesterday on the ESRi(?) scenario lists/indicators
+
+* Tiegan:
+  * My number one priority is the National Model; had some failed runs
+  * Hypothetically, the new plan is: instead of splitting the regions into economic regions,
+    I wrote a script to split it into the census division geometry, which is, instead of 76 units to divide the country, 293 units.
+  * Had some test runs going last night that seemed to be working okay when I signed off for the night, so I'll check on those this morning.
+  * I have Will's GeoPackages from some of the scenarios that I started going through yesterday,
+    and I'll keep working on that today just to verify that everything, after having gone through the DSRA presets(??), still looks correct,
+    and double check all the numbers.
+
+* Anthony:
+  * Fix a bug where the inability to handle bot messages caused a crash in my proof-of-concept Python-based Slack history capture tool.
+  * Non-OpenDRR work (sorry!):
+    * Now that Debian 11 (bullseye) was released on August 14, I got busy with the start of the development cycle for the future Debian 12 (bookworm):
+      - Uploading held new upstream packages during the 6-month freeze
+      - Communication with fellow Debian contributors, look at Go programming and font packages, etc.
+
+
+### Thursday, August 19, 2021
+
+* Damon:
+  * Tinkering: Got a GitHub Action that copies file from one repo to another
+
+* Will:
+  * Still working on the corrections or some QA/QC with Phil on the physical exposure data set.
+    We just had another revision yesterday (Aug 18).
+    We're trying to troubleshoot some questionable source or some for the population _______ in it,
+    so we're just trying to figure that out and working through that.
+  * Finished the review for Tiegan's paper; submitted that yesterday to her.
+  * Later today: to meet with Tiegan, Phil and Murray to go over some of the ESRA scenarios.
+    There are some indicators that she wants to go over and need to adjust,
+    so there's going to be changes for that piece coming as well.
+
+* Anthony:
+  * Non-OpenDRR work (sorry!):
+    * [Debian] Start of Debian 12 (bookworm) development cycle: Fix bugs and add features to [`dh-make-golang`](https://github.com/Debian/dh-make-golang)
+      to allow fellow Debian Developers/Maintainers to package `gh`, see [#951374](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=951374)
+      * Migrated from .travis.yml to GitHub Actions workflow for CI tests (migration to travis-ci.com failed to work).
+        Pros: better integration thus easier to use in the long run.
+        Cons: Lost access to arm64 and ppc64le architecture runners.
+    * [Chinese school] Discovered https://hambaanglaang.hk/, an inspiring and innovative open-source effort
+      on creating Cantonese stories books in printed and audiovisual formats
+      with software tools and fonts too.  ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+  * To do:
+    * Regain my access to AWS in participation of Tiegan's call for help on getting OpenQuake to run in parallel for upcoming PSRA calculations.
+
+
+Anthony asked for more details about Tiegan's call for help, to which Will explained:
+
+* The previous PSRA calculations were at the economic region level, about 75 or 76 regions
+* The new PSRA calculations are much finer at the division level, 293 census divisions across all Canada
+* It sounds like it might take a few days to run each census division
+* The ability to run these calculations concurrently (on, say, a dozen machine instances) will save _x_ amount of time
+* Tiegan has two machines set up right now, we have to spin up like a dozen or so high-end machines,
+  but maybe if there's some way to actually like have a [template](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-launch-templates.html)
+  of an image with Python and OpenQuake stuff installed.
+* Suggested to talk to our resident AWS expert David Lemieux for ideas on what to do
