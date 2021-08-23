@@ -98,7 +98,7 @@ Scrums: [Aug 5](#thursday-august-5-2021), [Aug 10](#tuesday-august-10-2021), [Au
 * Damon
   * Making pretty good progress on the GitHub Pages stuff.
     - Got the Python script that's auto-generating the HTML that gets added into it
-    - To discuss with Will on Slack in order to sort out the naming of some of the GeoPackage files for the automated script
+    - To discuss with Will to sort out the naming of some of the GeoPackage files for the automated script
 
 * Will
   * Have still been comparing the new canada-srm2 repo;
@@ -188,11 +188,10 @@ Scrums: [Aug 5](#thursday-august-5-2021), [Aug 10](#tuesday-august-10-2021), [Au
 
 Anthony asked for more details about Tiegan's call for help, to which Will explained:
 
-* The previous PSRA calculations were at the economic region level, about 75 or 76 regions
-* The new PSRA calculations are much finer at the division level, 293 census divisions across all Canada
-* It sounds like it might take a few days to run each census division
-* The ability to run these calculations concurrently (on, say, a dozen machine instances) will save _x_ amount of time
-* Tiegan has two machines set up right now, we have to spin up like a dozen or so high-end machines,
-  but maybe if there's some way to actually like have a [template](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-launch-templates.html)
-  of an image with Python and OpenQuake stuff installed.
+* The previous PSRA calculations were at the economic region level: 76 regions
+* The new PSRA calculations are much finer at the census division level: 293 census divisions across all Canada
+* It sounds like it might take a few days to run each census division. So, running these calculations concurrently can save a lot of time
+* Tiegan has two machines set up right now; would be great if we can spin up like a dozen or so high-end machines.
+* Suggest the use of a [template](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-launch-templates.html)
+  of an image with Python and OpenQuake pre-installed
 * Suggested to talk to our resident AWS expert David Lemieux for ideas on what to do
