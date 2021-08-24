@@ -203,8 +203,21 @@ Anthony asked for more details about Tiegan's call for help, to which Will expla
 ### Tuesday, August 24, 2021
 
 * Joost
+  * Today:
+    * To set up meetings with the FGP Cloud Team on the review of the revised security control matrix for our infrastructure
+    * To start in on drafting on a deck that I need to present to the GEM (Global Earthquake Model) Steering Committee Meeting which is on September 1.
+  * Tomorrow:
+    * To restart my work on pygeoapi:
+      - I did get the bilingual support into our version, but apparently there's another PR: it needs to be merged into main branch of pygeoapi proper:
+      - The interface element is to be translated automatically, so right now I'm providing metadata in French and English, and pygeoapi is spitting out the metadata in the languages being requested, so that all works
+      - But what's not working is the interface isn't being translated automatically, and there's a separate PR for that
+      - To review that PR and see how mature it is, and to get Tom's advice on whether or the PR should be merged untested or not
 
 * Damon
+  * Mostly tinkering here and there, and looking into random things
+  * Completed most of the assigned tasks, but need to go over them with Joost to see where they are at, and need more direction to continue
+all the most the stuff i was doing is
+    * Joost: Yeah, we'll go through that at our meeting later today.  I'm interested in seeing the progress you've made.
 
 * Anthony
   * What I did:
@@ -217,10 +230,18 @@ Anthony asked for more details about Tiegan's call for help, to which Will expla
         Credit: https://www.benjaminrancourt.ca/how-to-push-to-a-git-repository-from-a-gitlab-ci-pipeline
   * To do:
     * [Non-OpenDRR] Finish up dh-make-golang and get 0.5.0-1 released
-    * Get back to my many long-overdue Sprint goals
+    * Get back to my many long-overdue Sprint goals :crossed_fingers:
     * To seek and discuss solutions for concurrent OpenQuake runs at the census-division level PSRA on AWS
   * Sharing (shameless plug):
     * DebConf21 happening now!  [Schedule](https://debconf21.debconf.org/schedule/), [Talks 1](https://debconf21.debconf.org/schedule/venue/1/), [Talks 2](https://debconf21.debconf.org/schedule/venue/2/)
     * e-procurement for new laptops
+
+Discussion on meeting notes for scrum:
+* New in this Sprint 40
+* Don't want to create more work for all: Scrum is supposed to be lightweight, and there is no need for everyone to come into wiki and prepopulate the entries.  We can leave it for the Scrum Master to take notes for everyone.
+* But it is very useful, especially for any team members who have been away to be kept informed on news and progress without having to ping everyone
+* Joost is all for it, and would be willing to try something new, and something not previously done before, unless anyone is adverse to it
+* To discuss at Planning next week: To start doing rotation on Scrum Master duties for the rest of the fiscal year so that everyone will get their hand at running planning sessions, review sessions and scrum meetings
+  * To rotate on a per-sprint or a couple sprints basis?  Let's talk about it at Planning next week
 
 ### Thursday, August 26, 2021
