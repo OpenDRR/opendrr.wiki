@@ -202,5 +202,22 @@ Anthony asked for more details about Tiegan's call for help, to which Will expla
 
 ### Tuesday, August 24, 2021
 
-### Thursday, August 26, 2021
+* Joost
 
+* Damon
+
+* Anthony
+  * What I did:
+    * Thu Aug 19: Got my AWS access restored!  Many thanks to David Lemieux who filed a request on my behalf
+    * Mon Aug 23: Finished catching up Scrum notes
+    * Seeked help for VPN access (in progress): laptop being re-imaged with Windows 10 as prerequisite (Thanks Raviraj and Kurt!)
+    * [Non-OpenDRR work, sorry!] Debian: dh-make-golang, [notepadqq](https://tracker.debian.org/news/1251248/accepted-notepadqq-200beta1-2-source-into-unstable/)
+  * To do:
+    * [Non-OpenDRR] Finish up dh-make-golang and get 0.5.0-1 released
+    * Get back to my many long-overdue Sprint goals
+    * To seek and discuss solutions for concurrent OpenQuake runs at the census-division level PSRA on AWS
+  * Sharing (shameless plug):
+    * DebConf21 happening now!  [Schedule](https://debconf21.debconf.org/schedule/), [Talks 1](https://debconf21.debconf.org/schedule/venue/1/), [Talks 2](https://debconf21.debconf.org/schedule/venue/2/)
+    * e-procurement for new laptops
+
+### Thursday, August 26, 2021
