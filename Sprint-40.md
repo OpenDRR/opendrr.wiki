@@ -138,7 +138,7 @@ Scrums: [Aug 5](#thursday-august-5-2021) | [Aug 10](#tuesday-august-10-2021) •
   * Since last week:
     - Going over revisions with the physical exposure pieces with Phil
     - Had a meeting, similar details on some more indicator changes, that now off my plate; Phil is now looking over the reviews
-    - Went over some of Tiegan's papers, so i'm going to put in my comments today in PNT
+    - Went over some of Tiegan's papers, so i'm going to put in my comments today in PNT(??)
   * To do:
     - To continue on working on my sprint goals for the rest of this week
     - To connect with Tiegan on some of the questions she raised yesterday on the ESRi(?) scenario lists/indicators
