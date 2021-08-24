@@ -211,7 +211,10 @@ Anthony asked for more details about Tiegan's call for help, to which Will expla
     * Thu Aug 19: Got my AWS access restored!  Many thanks to David Lemieux who filed a request on my behalf
     * Mon Aug 23: Finished catching up Scrum notes
     * Seeked help for VPN access (in progress): laptop being re-imaged with Windows 10 as prerequisite (Thanks Raviraj and Kurt!)
-    * [Non-OpenDRR work, sorry!] Debian: dh-make-golang, [notepadqq](https://tracker.debian.org/news/1251248/accepted-notepadqq-200beta1-2-source-into-unstable/)
+    * [Non-OpenDRR work, sorry!]
+      - Debian: dh-make-golang, [notepadqq](https://tracker.debian.org/news/1251248/accepted-notepadqq-200beta1-2-source-into-unstable/)
+      - Church: Set up a GitLab CI/CD job to refresh the URL to the latest Parish Newsletter (for QR code short URL).
+        Credit: https://www.benjaminrancourt.ca/how-to-push-to-a-git-repository-from-a-gitlab-ci-pipeline
   * To do:
     * [Non-OpenDRR] Finish up dh-make-golang and get 0.5.0-1 released
     * Get back to my many long-overdue Sprint goals
