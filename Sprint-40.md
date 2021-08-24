@@ -243,5 +243,6 @@ Discussion on meeting notes for scrum:
 * Joost is all for it, and would be willing to try something new, and something not previously done before, unless anyone is adverse to it
 * To discuss at Planning next week: To start doing rotation on Scrum Master duties for the rest of the fiscal year so that everyone will get their hand at running planning sessions, review sessions and scrum meetings
   * To rotate on a per-sprint or a couple sprints basis?  Let's talk about it at Planning next week
+* Sidenote: Anthony has been recording the meetings and using cloud-based speech-to-text service to help with the note-taking
 
 ### Thursday, August 26, 2021
