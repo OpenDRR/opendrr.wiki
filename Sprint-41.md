@@ -1,6 +1,6 @@
 ### Due by September 9th, 2021
 
-Scrums: [Aug 31](#tuesday-august-31-2021)
+Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021) | [Sep 7](#tuesday-september-7-2021) • [Sep 9](#thursday-september-9-2021)
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
@@ -51,3 +51,14 @@ Scrums: [Aug 31](#tuesday-august-31-2021)
 * Automatic milestones (Anthony)
 * pygeoapi bilingual and CQL support (Joost)
 
+***
+
+## Scrum Notes:
+
+### Tuesday, August 31, 2021
+
+### Thursday, September 2, 2021
+
+### Tuesday, September 7, 2021
+
+### Thursday, September 9, 2021
