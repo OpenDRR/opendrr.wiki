@@ -10,6 +10,7 @@ Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021
        * https://github.com/OpenDRR/opendrr-data-store/issues/53
        * https://github.com/OpenDRR/openquake-inputs/issues/15
   * QA/QC for DSRA indicators (Will w/ Tiegan)
+       * https://github.com/OpenDRR/opendrr-data-store/issues/54
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure - waiting on updates before pushing changes to Charles at FGP  > Sprint 41
