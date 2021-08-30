@@ -46,10 +46,11 @@ Scrums: [Aug 5](#thursday-august-5-2021) | [Aug 10](#tuesday-august-10-2021) •
 * ~Jekyll sample app for GitHub pages (Damon, Joost)~
 * Add bilingual support for pygeoapi - (Joost) > Sprint 41
 * Convert JSON to YML in data repo - (Damon) > Sprint 41
+* Automatic milestones (Anthony)
 
 ## Demos:
-* GitHub pages demo (Damon)
-* Demo map previews on data site (Joost)
+* ~GitHub pages demo (Damon)~
+* ~Demo map previews on data site (Joost)~ > Sprint 41 add attributes to map View with human readable alias
 * Pipeline optimization overview (Anthony)
 * Kibana demo (Drew)
 
