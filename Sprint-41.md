@@ -9,8 +9,6 @@ Scrums: [Aug 31](#tuesday-august-31-2021)
   * update/revise physical exposure
        * https://github.com/OpenDRR/opendrr-data-store/issues/53
        * https://github.com/OpenDRR/openquake-inputs/issues/15
-  * ~investigate upcoming psra changes (canada-srm2 repo)~ > Backlog
-       * https://github.com/OpenDRR/opendrr-data-store/issues/52
   * QA/QC for DSRA indicators (Will w/ Tiegan)
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
@@ -33,8 +31,7 @@ Scrums: [Aug 31](#tuesday-august-31-2021)
     * [ ] PSRA
 * Final run of the national model (PSRA) (Tiegan) - in progress
 * Kibana sample visualizations (Drew) - seeking input from others, 5 done
-* Draft Exposure OpenFile, discussion and validation sections (Phil) - almost done, final review next week.
-* Project coordination mapping (Phil, Joost) - with Phil, to meet (set up) with Malaika and Nicky
+* Draft Exposure OpenFile, discussion and validation sections (Phil) - almost done, final review next week
 * OpenDRR API pipeline tweaking (Anthony's backlog):
     * Flexible CSV header loading and verification (Anthony, 50% complete?)  [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
     * GitHub Actions for CI (Anthony)
@@ -47,8 +44,10 @@ Scrums: [Aug 31](#tuesday-august-31-2021)
 * Convert JSON to YML in data repo - (Damon) *** ADD ISSUE ***
 * Automatic milestones (Anthony)
 
-
 ## Demos:
 * Pipeline optimization overview (Anthony)
+* Github pages (Damon)
 * Kibana demo (Drew)
 * Automatic milestones (Anthony)
+* pygeoapi bilingual and CQL support (Joost)
+
