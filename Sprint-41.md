@@ -58,6 +58,23 @@ Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021
 
 ### Tuesday, August 31, 2021
 
+* Damon
+  * finished the initial conversion JSON, > YAML
+  * working on bilingual GitHub pages for DSRA
+
+* Will
+  *  working revisions for DSRA indicators
+  * Hazus meeting yesterday
+
+* Drew
+  * reviewing progress on add-data.sh
+  * considering OpenQuake training
+
+* Joost
+  * working on pygeoapi bilingual support
+  * prepping deck for GEM Steering Committee meeting
+  * set up meeting with AWS security team to walk through Phase 2 revision of SAAR/SCTM
+
 ### Thursday, September 2, 2021
 
 ### Tuesday, September 7, 2021
