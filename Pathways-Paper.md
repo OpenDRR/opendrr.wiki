@@ -30,19 +30,58 @@ Two ways to position the paper:
 
 # Brainstorming
 
-* On reproducibility: [[R5 principles]]
+* Resource requirements
+  * Some resource-intensive processes include: OpenQuake, loading CSV into PostgreSQL database using Python (solvable); SSD vs HDD; CPU and RAM requirement, etc.
+* Reproducible builds:
+   * [[R5 principles]]
+   * [Reproducible Builds — a set of software development practices that create an independently-verifiable path from source to binary code](https://reproducible-builds.org/), and see how e.g. Debian and Arch Linux are doing
+   * What we are facing:
+     * OpenQuake stable release vs. latest development snapshot with slight incompatibilities
+     * Python versions related to the above; Python libraries (requirements.txt) and their compatibilities.  (affects OpenQuake runs; opendrr-api; Docker image for running Python)
+     * underlying OS (Ubuntu 16.04 vs 18.04 vs 20.04); different distros (e.g. CentOS); different Debian versions in Docker image
+     * the current need to set up AWS EC2 instances and their environments manually...
+       * Potential solution: [GeoscienceAustralia/aws-openquake: Python (Boto3) script which installs, runs and downloads results from seismic hazard and risk software (OpenQuake Engine) on Amazon Web Services EC2.](https://github.com/GeoscienceAustralia/aws-openquake)
+* Concurrent builds
+  * Amazon services, EC2...
+* Storage strategies (?)
+  * Git LFS, Amazon S3, etc.
+* Backup strategies
+  * Backing up all our GitHub repos to AWS S3?
+* Security
+  * Protecting GitHub tokens, for example
+  * Security protocols/policies compliance within the Government of Canada
+* Open Science, Open Data (open/transparent process)
+  * How open?  Balancing transparency and confidentiality.  Accountability.
+  * Aggregating raw data to avoid privacy-sensitive data being exposed
+  * Potential issues/liabilities of making draft scientific papers available to the public before peer review: to soon, too premature?
+* Free-and-open-source software and commercial software
+* How can we make our work available for anyone to copy and use for other purposes for the greater good?  (feasibility, efforts; documentation, promotion, etc.)
 
-# Rendering to PDF
+# Rendering final output formats
+
+## HTML
+
+* Hugo with its AsciiDoc support (with Asciidoctor)?  :-)
+* Jekyll AsciiDoc Plugin
+* [Quire](https://quire.getty.edu/) and its [Community Showcase](https://quire.getty.edu/community/community-showcase/).  Some support for [interactive maps](https://quire.getty.edu/documentation/maps/) based on Hugo.  Does Quire support AsciiDoc?
+
+Some examples, with automatic Table of Contents on the side, and with built-in search:
+
+* [ReSpec Documentation](https://respec.org/docs/) used by W3C
+* [DocuAPI theme with Hugo](https://themes.gohugo.io/themes/docuapi/), see [demo](https://docuapi.netlify.app/)
+
+## PDF
 
 [How to convert asciidoc to pdf? - Stack Overflow](https://stackoverflow.com/questions/50477523/how-to-convert-asciidoc-to-pdf)
-
-To test and compare
 
 1. **AsciiDoc** → _Asciidoctor.js_ → **HTML** → _wkhtmltopdf_ → **PDF**  
    (Ctrl+Shift+P, select "AsciiDoc: Export document as PDF", from Visual Studio Code: asciidoctor.asciidoctor-vscode)
 1. **AsciiDoc** → _Asciidoctor PDF → **PDF**  
    (Ctrl+Shift+P, select "AsciiDoc: Export document as PDF", from Visual Studio Code: asciidoctor.asciidoctor-vscode, with setting "Use_asciidoctorpdf" turned on)
 1. [Asciidoctor PDF](https://asciidoctor.org/docs/asciidoctor-pdf/) (using [Prawn](https://prawnpdf.org/manual.pdf))
-1. **AsciiDoc** → _Asciidoctor or AsciiDoc_ → **DocBook** → _DocBook XSL and Apache-FOP_ → **PDF**  
+1. **AsciiDoc** → _Asciidoctor or AsciiDoc_ → **DocBook** → _DocBook XSL and [Apache FOP](http://xmlgraphics.apache.org/fop/)_ → **PDF**  
    ([asciidoctor/asciidoctor-fopub: A portable DocBook-to-PDF build command that wraps DocBook XSL and Apache FOP](https://github.com/asciidoctor/asciidoctor-fopub))
 1. **AsciiDoc** → _Asciidoctor or AsciiDoc_ → **DocBook** → _dblatex_ → **PDF**
+1. If [Quire](https://quire.getty.edu/) works, use its PDF generation method?  (with PrinceXML?)
+
+To do: To test and compare.
