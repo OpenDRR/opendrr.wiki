@@ -33,9 +33,9 @@ Two ways to position the paper:
 * State our problem and solution domain/scope: Geoscience and Geophysics; Disaster Risk Reduction.
   * Starting with Earthquake scenarios
   * Flooding (coastal and others?)
-  * Wild fires
-  * etc.
-* Tools used: OpenQuake, Hazus, Tableau, QGIS (ArcGIS, Esri?), MS Office; Docker, Python, PostgreSQL with PostGIS, Elasticsearch, Kibana; Jekyll, Asciidoctor, (Hugo?), WordPress...
+  * Wildfires
+  * ... etc.
+* Tools used: OpenQuake, Hazus, Tableau, QGIS (ArcGIS, Esri?), MS Office; Docker, Python, PostgreSQL with PostGIS, Elasticsearch, Kibana; Jekyll, Asciidoctor, (Hugo?), WordPress; Leaflet JS, GCWeb, WET-BOEW; AWS (EC2, Lambda, RDS (Aurora?))
 * Resource requirements
   * Some resource-intensive processes include: OpenQuake, loading CSV into PostgreSQL database using Python (solvable); SSD vs HDD; CPU and RAM requirement, etc.
 * Reproducible builds:
@@ -47,12 +47,14 @@ Two ways to position the paper:
      * underlying OS (Ubuntu 16.04 vs 18.04 vs 20.04); different distros (e.g. CentOS); different Debian versions in Docker image
      * the current need to set up AWS EC2 instances and their environments manually...
        * Potential solution: [GeoscienceAustralia/aws-openquake: Python (Boto3) script which installs, runs and downloads results from seismic hazard and risk software (OpenQuake Engine) on Amazon Web Services EC2.](https://github.com/GeoscienceAustralia/aws-openquake)
+  * Progress (new versions) and reproducibility: How to get both.  :-)
 * Concurrent builds
-  * Amazon services, EC2...
+  * Amazon services, EC2 launch template, etc.?
 * Storage strategies (?)
   * Git LFS, Amazon S3, etc.
-* Backup strategies
-  * Backing up all our GitHub repos to AWS S3?
+* Backup strategies (User Story: Disaster Recovery):
+  * Backing up all our GitHub repos to Amazon S3; see Issues [#8](https://github.com/OpenDRR/opendrr-platform/issues/8), [#87](https://github.com/OpenDRR/opendrr-platform/issues/87), [#88](https://github.com/OpenDRR/opendrr-platform/issues/88), [#89](https://github.com/OpenDRR/opendrr-platform/issues/89)
+  * Having a parallel mirror on GitLab.com and/or on government servers?
 * Security
   * Protecting GitHub tokens, for example
   * Security protocols/policies compliance within the Government of Canada
@@ -61,6 +63,7 @@ Two ways to position the paper:
   * Aggregating raw data to avoid privacy-sensitive data being exposed
   * Potential issues/liabilities of making draft scientific papers available to the public before peer review: to soon, too premature?
 * Free-and-open-source software and commercial software
+  * Partnership between Global Earthquake Model (GEM) Foundation and Geological Survey of Canada (NRCan, the Government of Canada) on OpenQuake is a very good example of how the open-source software model works, how it is beneficial to both parties and to the world
 * How can we make our work available for anyone to copy and use for other purposes for the greater good?  (feasibility, efforts; documentation, promotion, etc.)
 
 # Rendering final output formats
