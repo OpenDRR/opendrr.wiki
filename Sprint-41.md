@@ -59,7 +59,7 @@ Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021
 ### Tuesday, August 31, 2021
 
 * Damon
-  * finished the initial conversion JSON, > YAML
+  * finished the initial conversion JSON > YAML
   * working on bilingual GitHub pages for DSRA
 
 * Will
