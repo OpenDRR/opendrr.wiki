@@ -30,6 +30,12 @@ Two ways to position the paper:
 
 # Brainstorming
 
+* State our problem and solution domain/scope: Geoscience and Geophysics; Disaster Risk Reduction.
+  * Starting with Earthquake scenarios
+  * Flooding (coastal and others?)
+  * Wild fires
+  * etc.
+* Tools used: OpenQuake, Hazus, Tableau, QGIS (ArcGIS, Esri?), MS Office; Docker, Python, PostgreSQL with PostGIS, Elasticsearch, Kibana; Jekyll, Asciidoctor, (Hugo?), WordPress...
 * Resource requirements
   * Some resource-intensive processes include: OpenQuake, loading CSV into PostgreSQL database using Python (solvable); SSD vs HDD; CPU and RAM requirement, etc.
 * Reproducible builds:
