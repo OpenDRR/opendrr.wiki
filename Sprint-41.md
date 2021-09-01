@@ -79,7 +79,10 @@ Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021
   * Learned about XSLT from two YouTube videos ([1](https://www.youtube.com/watch?v=BujLy71JY1k), [2](https://www.youtube.com/watch?v=W--Yhp0m35A)), went through the tutorial in Google Chrome (supports XSLT 1.0).
     * Installed [Saxon-HE](http://saxon.sourceforge.net/) (`apt install libsaxonhe-java`) and got the XSLT 2.0 script for MEI to LilyPond conversion at https://github.com/rettinghaus/MEILER to work.  Hope this knowledge will help with AsciiDoc → DocBook → PDF conversion if necessary.
   * Explored [IBM Watson's speech-to-text offering](https://www.ibm.com/cloud/watson-speech-to-text/pricing): 500 minutes for free every month.  Will check out Azure's and Google's offerings too.
-  * [Debian] Read Michael Stapelberg's [https://michael.stapelberg.ch/posts/2019-03-10-debian-winding-down/ Winding down my Debian involvement (2019)]  blog post again; totally understand the pain he's feeling, and I myself feeling somewhat conflicted (ancient inefficient workflows, but too much momentum with Debian and derivatives...)  Updated the [workflow changes](https://go-team.pages.debian.net/workflow-changes.html) to show that Michael's workflow changes have indeed been implemented about a year since he left the project.
+  * [Non-OpenDRR] Debian Go Packaging Team:
+    * Inquired why Debian Go CI/CD on Salsa (GitLab) not working; fortunately, it has been mostly dealt with by a fellow Debian developer; merged his documentation updates into https://go-team.pages.debian.net/ci.html
+    * Re-read Michael Stapelberg's blog post titled [https://michael.stapelberg.ch/posts/2019-03-10-debian-winding-down/ Winding down my Debian involvement (2019)].  I am lamenting too.
+    * Updated [workflow changes](https://go-team.pages.debian.net/workflow-changes.html) to reflect that Michael's proposals have been implemented circa early 2020.
   * Add random brainstorming ideas and AsciiDoc → HTML and PDF solutions to [[Pathways Paper]]
 
 ### Thursday, September 2, 2021
