@@ -89,16 +89,16 @@ Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021
 
 * Anthony
   * Some brainstorming on the Pathways paper and looking at ASCIIDoc into HTML and PDF
-  * Continue with ASCIIDoc
-  * Continue with milestones
+  * Continue with ASCIIDoc research
+  * Continue with milestones GitHub CLI scripts
 * Damon
   * data repo work completed for now,  some translation still needed
   * looking at GeoJSON maps translations
 * Drew
-  * Yesterday dashboard demos, well received, they will reach out to us to share how we did this
+  * yesterday dashboard demos, well received, they will reach out to us to share how we did this
   * OpenQuake training for the next couple of weeks
-  * Looking into add-data.sh again
-  * Will create repo for Kibana saved objects
+  * looking into add-data.sh again
+  * will create repo for Kibana saved objects
 * Will
   * revising DSRA indicators
   * revisions for PSRA
