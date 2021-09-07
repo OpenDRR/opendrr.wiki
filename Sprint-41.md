@@ -117,4 +117,9 @@ Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021
   * Framework for French geoJSON is finished
   * Working on automating translations for earthquake scenario descriptions, and streamlining data repo JS and CSS
 
+* Drew
+  * Attending GEM OpenQuake training (Sept 6,8,9,14 & 16 6am-9am) Might miss next 3x scrums unless they finish early. Will update the wiki
+  * Picking up updates to add_data.sh - revised DSRA source repo, no more prov/territory indexes in ES, changes to hexbins 
+  * More changes to DSRA processing to be defined by Tiegan/Will
+
 ### Thursday, September 9, 2021
