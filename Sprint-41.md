@@ -110,4 +110,7 @@ Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021
 
 ### Tuesday, September 7, 2021
 
+* Will
+  * revising DSRA indicators - more revisions on some more indicators, .ini needs to be updated for DSRA outputs. Displaced household / shelter calculations require more investigation.  Meeting w/ others to follow up tomorrow and next steps.
+
 ### Thursday, September 9, 2021
