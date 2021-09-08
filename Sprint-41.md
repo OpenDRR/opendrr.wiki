@@ -46,11 +46,11 @@ Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021
 * Automatic milestones (Anthony)
 
 ## Demos:
-* Pipeline optimization overview (Anthony)
 * Github pages (Damon)
 * Kibana demo (Drew)
 * Automatic milestones (Anthony)
 * pygeoapi bilingual and CQL support (Joost)
+* Pipeline optimization overview (Anthony) > Sprint 42 (?)
 
 ***
 
@@ -121,5 +121,10 @@ Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021
   * Attending GEM OpenQuake training (Sept 6,8,9,14 & 16 6am-9am) Might miss next 3x scrums unless they finish early. Will update the wiki
   * Picking up updates to add_data.sh - revised DSRA source repo, no more prov/territory indexes in ES, changes to hexbins 
   * More changes to DSRA processing to be defined by Tiegan/Will
+
+* Anthony
+  * Looking at Python-based [Textual](https://github.com/willmcgugan/textual) and [Rich](https://github.com/willmcgugan/rich), and Go-based [Glow](https://github.com/charmbracelet/glow) and [Glamour](https://github.com/charmbracelet/glamour) as TUI (Text User Interface); determining whether these are feasible and cross-platform enough for future helper CLI tools
+  * Inspired by Drew, signed up for GEM OpenQuake training for January 2022
+  * [Debian Go Team] Packaged gh (GitHub CLI) dependencies; trying [Glamour](https://github.com/charmbracelet/glamour) to improve Markdown-to-text rendering for dh-make-golang; Go 1.15 to Go 1.16 transition
 
 ### Thursday, September 9, 2021
