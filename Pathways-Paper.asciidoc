@@ -19,12 +19,41 @@ Two ways to position the paper:
 
 # TOC ideas
 
-* Summary
-* Introduction to OpenDRR (mention why opendrr platform was needed/created before Intro to openDRR)
-* Platform Requirements
-* Architecture
-* Lessons learned
-* Future development
+* Summary - Joost
+* Introduction to OpenDRR (mention why opendrr platform was needed/created before Intro to openDRR) - Joost w/Murray/Sahar/Phil
+* Platform Requirements - Joost
+  * Open Science
+    * R5 ???? (Docker)
+    * FAIR
+  * Community
+  * Transparency
+
+* Architecture - Will, Drew,
+  * Skip CGP, and OpenQuake, FGP, otherwise speak to components in slide 16 of URBC deck
+  * High-level details
+  * GitHub: 
+    * version control, CI, project management, issues, websites (i.e. GitHub Pages), etc.
+    * See GEM deck for ideas
+    * How the repo is structured and why
+  * Containerization/reproducibility (Docker) > speaks to R5 and FAIR
+  * API's - specifically the ESRI REST API which requirement BC Govt.
+
+* Lessons learned - Anthony, Joost
+  * Model changes constant, flexibility should have been addressed at the outset
+  * Open science is hard in the GC - policies not clear
+  * Public/Private repos (Protected B)
+  * Test-driven development would have been a good idea, but...
+  * Project outgrew the resources
+  * Organic growth, initial ideas/concepts
+
+* Future development - Drew, Will, Anthony
+  * CI/CD additions
+  * AWS Cloud Formation Template
+  * Updating the models (every 5yrs) - maintenance
+  * Adding additional models (flood, fire, tsunami, etc.)
+
+
+
 
 ***
 
