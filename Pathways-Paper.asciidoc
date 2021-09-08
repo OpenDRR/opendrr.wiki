@@ -22,11 +22,9 @@ Two ways to position the paper:
 * Summary - Joost
 * Introduction to OpenDRR (mention why opendrr platform was needed/created before Intro to openDRR) - Joost w/Murray/Sahar/Phil
 * Platform Requirements - Joost
-  * Open Science
-    * R5 ???? (Docker)
-    * FAIR
-  * Community
-  * Transparency
+  - Open Science (R5 (Docker), FAIR)
+  - Community
+  - Transparency
 
 * Architecture - Will, Drew,
   * Skip CGP, and OpenQuake, FGP, otherwise speak to components in slide 16 of URBC deck
