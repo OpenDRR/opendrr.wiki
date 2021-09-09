@@ -1,6 +1,6 @@
 ### Due by September 9th, 2021
 
-Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021) | [Sep 7](#tuesday-september-7-2021) • [Sep 9](#thursday-september-9-2021)
+Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021) | [Sep 7](#tuesday-september-7-2021)
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
