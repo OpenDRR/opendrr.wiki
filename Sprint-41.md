@@ -127,4 +127,6 @@ Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021
   * Inspired by Drew, signed up for GEM OpenQuake training for January 2022
   * [Debian Go Team] Packaged gh (GitHub CLI) dependencies; trying [Glamour](https://github.com/charmbracelet/glamour) to improve Markdown-to-text rendering for dh-make-golang; Go 1.15 to Go 1.16 transition
 
-### Thursday, September 9, 2021
+* Joost
+  * working on pygeoapi provider bug
+  * reviewing PR's
