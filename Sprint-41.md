@@ -4,12 +4,12 @@ Scrums: [Aug 31](#tuesday-august-31-2021) | [Sep 2](#thursday-september-2-2021) 
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
-  * hex bin queries for all NHSL's and put in ES (Will, Drew) - still needs to be pushed to PostGIS
+  * hex bin queries for all NHSL's and put in ES (Will, Drew) - still needs to be pushed to PostGIS  > Sprint 42
        * https://github.com/OpenDRR/opendrr-data-store/issues/49
-  * update/revise physical exposure
+  * ~update/revise physical exposure~
        * https://github.com/OpenDRR/opendrr-data-store/issues/53
        * https://github.com/OpenDRR/openquake-inputs/issues/15
-  * QA/QC for DSRA indicators (Will w/ Tiegan)
+  * QA/QC for DSRA indicators (Will w/ Tiegan) > Sprint 42
        * https://github.com/OpenDRR/opendrr-data-store/issues/54
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
@@ -30,27 +30,28 @@ Scrums: [Aug 31](#tuesday-august-31-2021) | [Sep 2](#thursday-september-2-2021) 
     * [x] Social Vulnerability
     * [ ] Multi-Hazard
     * [ ] PSRA
-* Final run of the national model (PSRA) (Tiegan) - in progress
-* Kibana sample visualizations (Drew) - seeking input from others, 5 done
-* Draft Exposure OpenFile, discussion and validation sections (Phil) - almost done, final review next week
+* Final run of the national model (PSRA) (Tiegan) - in progress  > Sprint 42
+* Kibana sample visualizations (Drew) - seeking input from others, 5 done  > Sprint 42
+* Draft Exposure OpenFile, discussion and validation sections (Phil) - almost done, final review next week  > Sprint 42
 * OpenDRR API pipeline tweaking (Anthony's backlog):
-    * Flexible CSV header loading and verification (Anthony, 50% complete?)  [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
-    * GitHub Actions for CI (Anthony)
-    * Pipeline optimization (Anthony)
-    * Migrate from Backblaze to S3 (Anthony, 50% complete?)
-* Revised SCM to Stephen and Arash - gather feedback (Joost) - Joost to set up meeting this week with Stephen and Arash
-* Update add_data.sh - ES loading refactoring (Drew, Anthony, Damon) - We need a user story for this with tasks
-* Bilingual support for scenario metadata pages in data repo (Damon) [See issue](https://github.com/OpenDRR/data/issues/57)
-* Add bilingual support for pygeoapi - (Joost) [See issue](https://github.com/OpenDRR/pygeoapi/issues/10)
-* Convert JSON to YML in data repo - (Damon) [See issue](https://github.com/OpenDRR/data/issues/56)
-* Automatic milestones (Anthony)
+    * Flexible CSV header loading and verification (Anthony, 50% complete?)  [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)  > Sprint 42
+    * GitHub Actions for CI (Anthony)  > Sprint 42
+    * Pipeline optimization (Anthony)  > Sprint 42
+    * Migrate from Backblaze to S3 (Anthony, 50% complete?)  > Sprint 42
+* ~Revised SCM to Stephen and Arash - gather feedback (Joost) - Joost to set up meeting this week with Stephen and Arash~
+* Update add_data.sh - ES loading refactoring (Drew, Anthony, Damon) - We need a user story for this with tasks  > Sprint 42
+* ~Bilingual support for scenario metadata pages in data repo (Damon) [See issue](https://github.com/OpenDRR/data/issues/57)~
+* ~Add bilingual support for pygeoapi - (Joost) [See issue](https://github.com/OpenDRR/pygeoapi/issues/10)~
+* ~Convert JSON to YML in data repo - (Damon) [See issue](https://github.com/OpenDRR/data/issues/56)~
+* Automatic milestones (Anthony) - some progress  > Sprint 42
 
 ## Demos:
-* Github pages (Damon)
-* Kibana demo (Drew)
-* Automatic milestones (Anthony)
-* pygeoapi bilingual and CQL support (Joost)
+* ~Github pages (Damon)~
+* ~Kibana demo (Drew)~
+* ~Automatic milestones (Anthony)~
+* ~pygeoapi bilingual and CQL support (Joost)~
 * Pipeline optimization overview (Anthony) > Sprint 42 (?)
+* 
 
 ***
 
