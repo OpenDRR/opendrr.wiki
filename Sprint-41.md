@@ -13,7 +13,7 @@ Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021
        * https://github.com/OpenDRR/opendrr-data-store/issues/54
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
-    * [x] Physical Exposure - waiting on updates before pushing changes to Charles at FGP  > Sprint 41
+    * [x] Physical Exposure - waiting on updates before pushing changes to Charles at FGP
     * [x] Social Vulnerability
     * [ ] Multi-Hazard
     * [ ] PSRA
@@ -40,9 +40,9 @@ Scrums: [Aug 31](#tuesday-august-31-2021) • [Sep 2](#thursday-september-2-2021
     * Migrate from Backblaze to S3 (Anthony, 50% complete?)
 * Revised SCM to Stephen and Arash - gather feedback (Joost) - Joost to set up meeting this week with Stephen and Arash
 * Update add_data.sh - ES loading refactoring (Drew, Anthony, Damon) - We need a user story for this with tasks
-* Bilingual support for scenario metadata pages in data repo (Damon) *** ADD ISSUE ***
-* Add bilingual support for pygeoapi - (Joost) *** ADD ISSUE ***
-* Convert JSON to YML in data repo - (Damon) *** ADD ISSUE ***
+* Bilingual support for scenario metadata pages in data repo (Damon) [See issue](https://github.com/OpenDRR/data/issues/57)
+* Add bilingual support for pygeoapi - (Joost) [See issue](https://github.com/OpenDRR/pygeoapi/issues/10)
+* Convert JSON to YML in data repo - (Damon) [See issue](https://github.com/OpenDRR/data/issues/56)
 * Automatic milestones (Anthony)
 
 ## Demos:
