@@ -8,6 +8,7 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
        * https://github.com/OpenDRR/opendrr-data-store/issues/49
   * QA/QC for DSRA indicators (Will w/ Tiegan)
        * https://github.com/OpenDRR/opendrr-data-store/issues/54
+  * Update FGP datasets
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure - waiting on updates before pushing changes to Charles at FGP
@@ -28,19 +29,21 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
     * [ ] Multi-Hazard
     * [ ] PSRA
 * Final run of the national model (PSRA) (Tiegan) - in progress
-* Kibana sample visualizations (Drew) - seeking input from others, 5 done
 * Draft Exposure OpenFile, discussion and validation sections (Phil) - almost done, final review next week
 * OpenDRR API pipeline tweaking (Anthony's backlog):
-    * Flexible CSV header loading and verification (Anthony, 50% complete?)  [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
+    * Flexible CSV header loading and verification (Anthony, 50% complete?) [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
     * Migrate from Backblaze to S3 (Anthony, 50% complete?)
 * Update add_data.sh - ES loading refactoring (Drew, Anthony, Damon) - We need a user story for this with tasks
-* Automatic milestones (Anthony) - some progress  > Sprint 42
+* Automatic milestones (Anthony) - some progress
+* Move content from data repo to nhsl repo (Damon, Joost)
+* View attributes in map preview on data repo (Damon, Joost)
 
 ## Demos:
 * Pipeline optimization overview (Anthony)
-* 
+* Automated translation (Damon)
+* Map preview of attributes (Damon, Joost)
 
 ***
 
