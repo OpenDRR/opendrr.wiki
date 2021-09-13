@@ -1,0 +1,53 @@
+### Due by September 23rd, 2021
+
+Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2021) | [Sep 21](#tuesday-september-21-2021)
+
+## Sprint Goals:
+* Finalize views & support edits/revisions (Will)
+  * hex bin queries for all NHSL's and put in ES (Will, Drew) - still needs to be pushed to PostGIS  > Sprint 42
+       * https://github.com/OpenDRR/opendrr-data-store/issues/49
+  * QA/QC for DSRA indicators (Will w/ Tiegan)
+       * https://github.com/OpenDRR/opendrr-data-store/issues/54
+* Publish FGP records (Joost)
+  * [x] Send revised data files and MXD's to FGP (Will, Phil)
+    * [x] Physical Exposure - waiting on updates before pushing changes to Charles at FGP
+    * [x] Social Vulnerability
+    * [ ] Multi-Hazard
+    * [ ] PSRA
+  * [ ] Review revised FGP data layers (Murray, Phil, Tiegan, Joost, Will)
+    * [ ] Physical Exposure
+    * [ ] Social Vulnerability
+    * [ ] Multi-Hazard
+    * [ ] PSRA
+  * [x] Prep indicator tables (next to final) for FGP documentation resources (Murray, Phil, Joost)
+  * [ ] Fitness for purpose statement (Phil) DRAFT for Murray & Tiegan [See issue](https://github.com/OpenDRR/opendrr-platform/issues/74)
+  * [x] Disclaimer (Phil) [See issue](https://github.com/OpenDRR/opendrr-platform/issues/74)
+  * [x] Prep legend files (MXD's) for FGP data (Phil) [See issue](https://github.com/OpenDRR/data/issues/24)
+    * [x] Physical Exposure
+    * [x] Social Vulnerability
+    * [ ] Multi-Hazard
+    * [ ] PSRA
+* Final run of the national model (PSRA) (Tiegan) - in progress
+* Kibana sample visualizations (Drew) - seeking input from others, 5 done
+* Draft Exposure OpenFile, discussion and validation sections (Phil) - almost done, final review next week
+* OpenDRR API pipeline tweaking (Anthony's backlog):
+    * Flexible CSV header loading and verification (Anthony, 50% complete?)  [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
+    * GitHub Actions for CI (Anthony)
+    * Pipeline optimization (Anthony)
+    * Migrate from Backblaze to S3 (Anthony, 50% complete?)
+* Update add_data.sh - ES loading refactoring (Drew, Anthony, Damon) - We need a user story for this with tasks
+* Automatic milestones (Anthony) - some progress  > Sprint 42
+
+## Demos:
+* Pipeline optimization overview (Anthony)
+* 
+
+***
+
+## Scrum Notes:
+
+### Tuesday, September 14 31, 2021
+
+### Thursday, September 16, 2021
+
+### Tuesday, September 21, 2021
