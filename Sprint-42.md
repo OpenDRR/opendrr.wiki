@@ -46,7 +46,7 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
 
 ## Scrum Notes:
 
-### Tuesday, September 14 31, 2021
+### Tuesday, September 14, 2021
 
 ### Thursday, September 16, 2021
 
