@@ -4,7 +4,7 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
-  * hex bin queries for all NHSL's and put in ES (Will, Drew) - still needs to be pushed to PostGIS  > Sprint 42
+  * hex bin queries for all NHSL's and put in ES (Will, Drew) - still needs to be pushed to PostGIS
        * https://github.com/OpenDRR/opendrr-data-store/issues/49
   * QA/QC for DSRA indicators (Will w/ Tiegan)
        * https://github.com/OpenDRR/opendrr-data-store/issues/54
