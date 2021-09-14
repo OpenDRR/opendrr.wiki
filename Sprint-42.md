@@ -50,6 +50,11 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
 ## Scrum Notes:
 
 ### Tuesday, September 14, 2021
+* Drew: - Working on verifying updates to add_data.sh, new dsra repo, hexbins 
+        - changes to indicator storage in ES, incorporate GSC space in index pattern generation
+        - single index for national model
+        - hexbin geometries added to ES
+        - new prefix for indexes added to distinguish from system indices
 
 ### Thursday, September 16, 2021
 
