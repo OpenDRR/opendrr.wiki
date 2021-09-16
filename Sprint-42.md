@@ -62,6 +62,7 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
 
 * Anthony
   * working on GitHub CLI milestone scripts
+  * _(forgot to mention)_ learned of [Asciidoctor reveal.js converter](https://docs.asciidoctor.org/reveal.js-converter/latest/), impressed by its [showcase presentation](https://docs.asciidoctor.org/reveal.js-converter/latest/showcase/), learned some AsciiDoc tips from its [source](https://github.com/bentolor/java9to13/tree/master/docs) especially about sectioning
 
 * Will
   * compiling updates for FGP, Phil needs to update text descriptions, we will need to have them translated
@@ -82,4 +83,11 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
   * working with Damon on mapping
   * renewing ES keys
   * GitHub cleanup
+* Anthony:
+   * minor bug fix re: asset download links at OpenDRR/data ([#55](https://github.com/OpenDRR/data/issues/55))
+   * while looking around for AsciiDoc `include` directive and sectioning best practices, came across [AsciiDoc Language Documentation
+](https://github.com/asciidoctor/asciidoc-docs) and their use of a curious tool called [Antora](https://antora.org/) as the "multi-repository documentation site generator for tech writers who :heart: writing in AsciiDoc"
+
+
+
 ### Tuesday, September 21, 2021
