@@ -78,5 +78,8 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
 * Will
    * Working on QC DSRA
    * Reviewing a sample PSRA dataset subset, meeting with Phil later to go over new additional indicator
-
+* Joost:
+  * working with Damon on mapping
+  * renewing ES keys
+  * GitHub cleanup
 ### Tuesday, September 21, 2021
