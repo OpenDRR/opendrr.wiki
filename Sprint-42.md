@@ -57,6 +57,16 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
     * hexbin geometries added to ES
     * new prefix for indexes added to distinguish from system indices
 
+* Damon
+  * getting attributes into map previews, looking into descriptions for indicators
+
+* Anthony
+  * working on GitHub CLI milestone scripts
+
+* Will
+  * compiling updates for FGP, Phil needs to update text descriptions, we will need to have them translated
+  * working on PSRA indicators
+
 ### Thursday, September 16, 2021
 * Damon: 
     * Finishing up attributes for map previews, applying to all maps
