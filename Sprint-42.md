@@ -75,5 +75,8 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
 * Damon: 
     * Finishing up attributes for map previews, applying to all maps
     * Working on auto translation generic script
+* Will
+   * Working on QC DSRA
+   * Reviewing a sample PSRA dataset subset, meeting with Phil later to go over new additional indicator
 
 ### Tuesday, September 21, 2021
