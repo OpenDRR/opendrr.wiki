@@ -58,5 +58,8 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
     * new prefix for indexes added to distinguish from system indices
 
 ### Thursday, September 16, 2021
+* Damon: 
+    * Finishing up attributes for map previews, applying to all maps
+    * Working on auto translation generic script
 
 ### Tuesday, September 21, 2021
