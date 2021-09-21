@@ -95,7 +95,6 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
   * Work to finish up ASCII template for Pathway’s paper
 
 * Drew:
-
   * Updating model factory 
   * Updating indices (eg. national PSRA)
   * Update indie names (remove all)
@@ -103,7 +102,6 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
   * opendrr prefix being added to index names
 
 * Will:
-
   * finishing up PSRA views
   * global hex bin geometries ready
   * continue updating PSRA layers - adding new indicator
