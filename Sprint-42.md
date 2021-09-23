@@ -41,9 +41,10 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
 * View attributes in map preview on data repo (Damon, Joost)
 
 ## Demos:
-* Pipeline optimization overview (Anthony)
+* Pipeline optimization overview (Anthony) ⇒ Sprint 43
 * Automated translation (Damon)
 * Map preview of attributes (Damon, Joost)
+* Quick showing [OpenDRR/pathways-paper](https://github.com/OpenDRR/pathways-paper) skeleton AsciiDoc template
 
 ***
 
