@@ -92,7 +92,7 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
 
 * Anthony: 
   * GitHub Action fix for boundaries bug on the boundary repo
-  * Work to finish up ASCII template for Pathway’s paper
+  * Work to finish up AsciiDoc template for Pathway’s paper
 
 * Drew: 
   * Updating model factory 
