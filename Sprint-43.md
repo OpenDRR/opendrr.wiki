@@ -34,12 +34,14 @@ Scrums:
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
     * Migrate from Backblaze to S3 (Anthony, 50% complete?)
-* ~Update add_data.sh - ES loading refactoring (Drew, Anthony, Damon) - We need a user story for this with tasks~
 * Automatic milestones (Anthony) - some progress
 * View attributes in map preview on data repo (Damon, Joost) > NHSL done, working on DSRA
+* Finalizing index names (Drew, Will)
 
 ## Demos:
 * Pipeline optimization overview (Anthony)
+* DSRA attribute demo (Damon)
+* pygeoapi on Staging with developer portal (Joost)
 
 ***
 
