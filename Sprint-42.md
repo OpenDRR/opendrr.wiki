@@ -4,11 +4,12 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
-  * hex bin queries for all NHSL's and put in ES (Will, Drew) - still needs to be pushed to PostGIS
+  * PSRA indicator revisions (Will) > Sprint 43
+  * ~hex bin queries for all NHSL's and put in ES (Will, Drew)~
        * https://github.com/OpenDRR/opendrr-data-store/issues/49
-  * QA/QC for DSRA indicators (Will w/ Tiegan)
+  * QA/QC for DSRA indicators (Will w/ Tiegan) > Sprint 43
        * https://github.com/OpenDRR/opendrr-data-store/issues/54
-  * Update FGP datasets
+  * Update FGP datasets > waiting on translations - Joost to follow up. > Sprint 43
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure - waiting on updates before pushing changes to Charles at FGP
@@ -30,21 +31,22 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
     * [ ] PSRA
 * Final run of the national model (PSRA) (Tiegan) - in progress
 * Draft Exposure OpenFile, discussion and validation sections (Phil) - almost done, final review next week
-* OpenDRR API pipeline tweaking (Anthony's backlog):
+* OpenDRR API pipeline tweaking (Anthony's backlog): > Sprint 43
     * Flexible CSV header loading and verification (Anthony, 50% complete?) [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
     * Migrate from Backblaze to S3 (Anthony, 50% complete?)
-* Update add_data.sh - ES loading refactoring (Drew, Anthony, Damon) - We need a user story for this with tasks
-* Automatic milestones (Anthony) - some progress
-* Move content from data repo to nhsl repo (Damon, Joost)
-* View attributes in map preview on data repo (Damon, Joost)
+* ~Update add_data.sh - ES loading refactoring (Drew, Anthony, Damon) - We need a user story for this with tasks~
+* Automatic milestones (Anthony) - some progress > Sprint 43
+* ~Move content from data repo to nhsl repo (Damon, Joost)~
+* View attributes in map preview on data repo (Damon, Joost) > NHSL done, working on DSRA > Sprint 43
 
 ## Demos:
 * Pipeline optimization overview (Anthony) ⇒ Sprint 43
-* Automated translation (Damon)
-* Map preview of attributes (Damon, Joost)
-* Quick showing [OpenDRR/pathways-paper](https://github.com/OpenDRR/pathways-paper) skeleton AsciiDoc template
+* ~Automated translation (Damon)~
+* ~Map preview of attributes (Damon, Joost)~
+* ~Quick showing [OpenDRR/pathways-paper](https://github.com/OpenDRR/pathways-paper) skeleton AsciiDoc template~
+* ~Demo pygeoapi translations (Joost)~
 
 ***
 
