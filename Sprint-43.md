@@ -1,6 +1,6 @@
 ### Due by October 7, 2021
 
-Scrums:
+Scrums: [Sep 28](#tuesday-september-28-2021) | [Oct 5](#tuesday-october-5-2021)
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
@@ -47,3 +47,14 @@ Scrums:
 
 ## Scrum Notes:
 
+### Tuesday, September 28, 2021
+* Will: 
+  * DSRA - some more minor edits, added placeholder for new indicator 'MMI', added extra level of aggregation at CSD level
+  * PSRA - finished creating new indicator Seismic Risk Index, still testing/reviewing pulling in new PSRA runs into the stack for eastern provinces
+* Damon: 
+  * Finished adding map attributes to all NHSL maps, waiting on feedback for final formatting
+  * Working on DSRA maps
+* Anthony:
+  * To work on assigned issues at OpenDRR/opendrr-api
+
+### Tuesday, October 5, 2021
