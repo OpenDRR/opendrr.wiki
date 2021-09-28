@@ -1,6 +1,6 @@
 ### Due by September 23rd, 2021
 
-Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2021) | [Sep 21](#tuesday-september-21-2021)
+Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2021) | [Sep 21](#tuesday-september-21-2021) | [Sep 28](#tuesday-september-28-2021)
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
@@ -119,5 +119,8 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
   * finished merging latest bug fixes from pygeoapi into opendrr/pygeoapi
   * will work on finishing up translations
   * once indices are updated, will generate a revised config for Arash
+
+
+### Tuesday, September 28, 2021
 
 
