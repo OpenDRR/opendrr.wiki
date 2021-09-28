@@ -125,5 +125,8 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
 * Will: 
   * DSRA - some more minor edits, added placeholder for new indicator 'MMI', added extra level of aggregation at CSD level
   * PSRA - finished creating new indicator Seismic Risk Index, still testing/reviewing pulling in new PSRA runs into the stack for eastern provinces
+* Damon: 
+  * Finished adding map attributes to all NHSL maps, waiting on feedback for final formatting
+  * Working on DSRA maps
 
 
