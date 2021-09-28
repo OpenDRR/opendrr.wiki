@@ -122,5 +122,8 @@ Scrums: [Sep 14](#tuesday-september-14-2021) | [Sep 16](#thursday-september-16-2
 
 
 ### Tuesday, September 28, 2021
+* Will: 
+  * DSRA - some more minor edits, added placeholder for new indicator Tiegan wants to add into the shakemaps 'MMI'
+  * PSRA - finished creating new indicator Seismic Risk Index, still testing/reviewing pulling in new PSRA runs into the stack for eastern provinces
 
 
