@@ -95,29 +95,4 @@ Two ways to position the paper:
 
 # Rendering final output formats
 
-## HTML
-
-* Hugo with its AsciiDoc support (with Asciidoctor)?  :-)
-* Jekyll AsciiDoc Plugin
-* [Quire](https://quire.getty.edu/) and its [Community Showcase](https://quire.getty.edu/community/community-showcase/).  Some support for [interactive maps](https://quire.getty.edu/documentation/maps/) based on Hugo.  Does Quire support AsciiDoc?
-
-Some examples, with automatic Table of Contents on the side, and with built-in search:
-
-* [ReSpec Documentation](https://respec.org/docs/) used by W3C
-* [DocuAPI theme with Hugo](https://themes.gohugo.io/themes/docuapi/), see [demo](https://docuapi.netlify.app/)
-
-## PDF
-
-[How to convert asciidoc to pdf? - Stack Overflow](https://stackoverflow.com/questions/50477523/how-to-convert-asciidoc-to-pdf)
-
-1. **AsciiDoc** → _Asciidoctor.js_ → **HTML** → _wkhtmltopdf_ → **PDF**  
-   (Ctrl+Shift+P, select "AsciiDoc: Export document as PDF", from Visual Studio Code: asciidoctor.asciidoctor-vscode)
-1. **AsciiDoc** → _Asciidoctor PDF → **PDF**  
-   (Ctrl+Shift+P, select "AsciiDoc: Export document as PDF", from Visual Studio Code: asciidoctor.asciidoctor-vscode, with setting "Use_asciidoctorpdf" turned on)
-1. [Asciidoctor PDF](https://asciidoctor.org/docs/asciidoctor-pdf/) (using [Prawn](https://prawnpdf.org/manual.pdf))
-1. **AsciiDoc** → _Asciidoctor or AsciiDoc_ → **DocBook** → _DocBook XSL and [Apache FOP](http://xmlgraphics.apache.org/fop/)_ → **PDF**  
-   ([asciidoctor/asciidoctor-fopub: A portable DocBook-to-PDF build command that wraps DocBook XSL and Apache FOP](https://github.com/asciidoctor/asciidoctor-fopub))
-1. **AsciiDoc** → _Asciidoctor or AsciiDoc_ → **DocBook** → _dblatex_ → **PDF**
-1. If [Quire](https://quire.getty.edu/) works, use its PDF generation method?  (with PrinceXML?)
-
-To do: To test and compare.
+See https://github.com/OpenDRR/pathways-paper/wiki/Output-rendering
