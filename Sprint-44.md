@@ -5,6 +5,7 @@ Scrums: [Oct 14](#thursday-october-14-2021)
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
   * PSRA indicator revisions (Will)
+  * Update exposure indicators (Will)
   * Update FGP datasets, waiting on:
     * Joost to send Will translations
     * Phil to do QA/QC on Social layer based on Damon's issue #22
@@ -29,7 +30,7 @@ Scrums: [Oct 14](#thursday-october-14-2021)
     * [ ] PSRA
 * Final run of the national model (PSRA) (Tiegan) - in progress
 * Draft Exposure OpenFile, discussion and validation sections (Phil) - almost done, final review next week
-* OpenDRR API pipeline tweaking (Anthony's backlog)
+* OpenDRR API pipeline tweaking
     * Flexible CSV header loading and verification (Anthony, Drew, 50% complete?) [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
