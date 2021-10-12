@@ -1,4 +1,4 @@
-### Due by October 7, 2021
+### Due by October 12, 2021
 
 Scrums: [Sep 28](#tuesday-september-28-2021) | [Oct 5](#tuesday-october-5-2021)
 
@@ -29,7 +29,7 @@ Scrums: [Sep 28](#tuesday-september-28-2021) | [Oct 5](#tuesday-october-5-2021)
     * [ ] PSRA
 * Final run of the national model (PSRA) (Tiegan) - in progress
 * Draft Exposure OpenFile, discussion and validation sections (Phil) - almost done, final review next week
-* OpenDRR API pipeline tweaking (Anthony's backlog)
+* OpenDRR API pipeline tweaking (Anthony's backlog) > Sprint 44
     * Flexible CSV header loading and verification (Anthony, 50% complete?) [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
@@ -39,9 +39,10 @@ Scrums: [Sep 28](#tuesday-september-28-2021) | [Oct 5](#tuesday-october-5-2021)
 * Finalizing index names (Drew, Will)
 
 ## Demos:
-* Pipeline optimization overview (Anthony)
+* Pipeline optimization overview (Anthony) > Sprint 44
 * DSRA attribute demo (Damon)
 * pygeoapi on Staging with developer portal (Joost)
+* GitHub Actions for pushing pygeoapi image to Docker Hub and GitHub Container Registry (ghcr.io) (Anthony)
 
 ***
 
