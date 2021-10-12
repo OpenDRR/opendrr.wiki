@@ -5,9 +5,11 @@ Scrums: [Sep 28](#tuesday-september-28-2021) | [Oct 5](#tuesday-october-5-2021)
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
   * PSRA indicator revisions (Will)
-  * QA/QC for DSRA indicators (Will w/ Tiegan)
+  * ~QA/QC for DSRA indicators (Will w/ Tiegan)~
        * https://github.com/OpenDRR/opendrr-data-store/issues/54
-  * Update FGP datasets > waiting on translations - Joost to follow up.
+  * Update FGP datasets, waiting on:
+    * Joost to send Will translations
+    * Phil to do QA/QC on Social layer based on Damon's issue #22
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure - waiting on updates before pushing changes to Charles at FGP
@@ -30,13 +32,14 @@ Scrums: [Sep 28](#tuesday-september-28-2021) | [Oct 5](#tuesday-october-5-2021)
 * Final run of the national model (PSRA) (Tiegan) - in progress
 * Draft Exposure OpenFile, discussion and validation sections (Phil) - almost done, final review next week
 * OpenDRR API pipeline tweaking (Anthony's backlog) > Sprint 44
-    * Flexible CSV header loading and verification (Anthony, 50% complete?) [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
+    * Flexible CSV header loading and verification (Anthony, Drew, 50% complete?) [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
     * Migrate from Backblaze to S3 (Anthony, 50% complete?)
 * Automatic milestones (Anthony) - some progress
-* View attributes in map preview on data repo (Damon, Joost) > NHSL done, working on DSRA
-* Finalizing index names (Drew, Will)
+* View attributes in map preview on data repo (Damon, Joost) > Done, waiting on feedback
+* ~Finalizing index names (Drew, Will)~
+* Draft of CanSRM1 technical document (Tiegan)
 
 ## Demos:
 * Pipeline optimization overview (Anthony) > Sprint 44
