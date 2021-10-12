@@ -1,7 +1,8 @@
 Welcome to the OpenDRR Wiki / Bienvenue sur l'OpenDRR Wiki
 
 # Sprints
-* **[Sprint 43 - Due October 7, 2021](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-43) (Current)**
+* **[Sprint 44 - Due October 21, 2021](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-44) (Current)**
+* [Sprint 43 - Due October 7, 2021](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-43) (Closed)
 * [Sprint 42 - Due September 23, 2021](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-42) (Closed)
 * [Sprint 41 - Due September 9, 2021](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-41) (Closed)
 * [Sprint 40 - Due August 26, 2021](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-40) (Closed)
