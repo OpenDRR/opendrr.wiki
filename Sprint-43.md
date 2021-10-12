@@ -43,9 +43,9 @@ Scrums: [Sep 28](#tuesday-september-28-2021) | [Oct 5](#tuesday-october-5-2021)
 
 ## Demos:
 * Pipeline optimization overview (Anthony) > Sprint 44
-* DSRA attribute demo (Damon)
-* pygeoapi on Staging with developer portal (Joost)
-* GitHub Actions for pushing pygeoapi image to Docker Hub and GitHub Container Registry (ghcr.io) (Anthony)
+* ~DSRA attribute demo (Damon)~
+* ~pygeoapi on Staging with developer portal (Joost)~
+* ~GitHub Actions for pushing pygeoapi image to Docker Hub and GitHub Container Registry (ghcr.io) (Anthony)~
 
 ***
 
