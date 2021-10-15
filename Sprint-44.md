@@ -47,3 +47,38 @@ Scrums: [Oct 14](#thursday-october-14-2021)
 ## Scrum Notes:
 
 ### Thursday, October 14, 2021
+
+Anthony:
+
+- working on images to ghcr
+- some issues with pygeoapi
+- python-env next
+- will look in the API work
+
+Drew:
+
+- finishing up indices
+- finalizing stack build
+- some progress on flexible header loading
+- working on stack build bugs with Will
+- will look at loading CSDUID aggregations for DSRA
+
+Will:
+
+- Hazus work last couple of days
+- edits to Physical exposure complete
+- will work on PSRA with Tiegan
+
+Damon:
+
+- additions to DSRA maps
+- adding error handling to maps
+
+Joost:
+
+- attended W3C meetings this morning
+- updated pygeoapi configuration
+- updated Postman samples
+- review PR's today
+- attend meetings
+
