@@ -1,6 +1,6 @@
 ### Due by October 21, 2021
 
-Scrums: [Oct 14](#thursday-october-14-2021)
+Scrums: [Oct 14](#thursday-october-14-2021) | [Oct 19](#tuesday-october-19-2021)
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
