@@ -82,3 +82,33 @@ Joost:
 - review PR's today
 - attend meetings
 
+### Tuesday, October 19, 2021
+
+Damon:
+
+- data repo changes, PR submitted
+- looking into GitHub Actions
+
+Will:
+
+- PSRA revisions
+- Away Thursday/Friday
+- DSRA additional aggregations CSDUID
+- support new stack build changes
+
+Drew:
+
+- working on model factory updates
+- CSV header flexibility done, will be in next PR
+    - better error checking
+- Aggregated DSRA CSDUID indices
+
+Anthony:
+
+- Docker image in GitHub Container Registry now
+
+Joost:
+
+- working on Linked Data Pilot 
+- reviewing PR's
+- updating pygeoapi configurations in various repo's
