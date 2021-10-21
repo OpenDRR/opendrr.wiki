@@ -52,8 +52,8 @@ NOTES for Sprint 45:
 * Docker hub container migration to GitHub Container Registry (Anthony)
 * ~Auto-generated README (Damon)~
 * ~GitHub pages migration (Damon)~
-* Pipeline optimization (Drew)
-* Shake maps (Drew)
+* ~Pipeline optimization (Drew)~
+* ~Shake maps (Drew)~
 
 ***
 
