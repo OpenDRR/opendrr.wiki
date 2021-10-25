@@ -3,6 +3,11 @@
 Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021)
 
 ## Sprint Goals:
+* Publish DSRA on data repo
+  * generate revised GPKG's (Will)
+  * translate indicators (Joost)
+  * provide CSV for indicators (Will, Damon)
+  * update DSRA layers in ES: CSD (Will, Drew)
 * Finalize views & support edits/revisions (Will)
   * PSRA indicator revisions (Will)
   * Update FGP datasets, waiting on:
@@ -32,20 +37,23 @@ Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021)
 * Final run of the national model (PSRA) (Tiegan) - in progress
 * Draft Exposure OpenFile, discussion and validation sections (Phil) - almost done, final review next week
 * OpenDRR API pipeline tweaking
-    * Flexible CSV header loading and verification (DONE, needs to be reviewed and merged) [Issue model-factory#53](https://github.com/OpenDRR/model-factory/issues/53)
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
     * Migrate from Backblaze to S3 (Anthony, 50% complete?)
-* Automatic milestones (Anthony) - some progress
-* View attributes in map preview on data repo (Damon, Joost) > Done, waiting on feedback from Phil
+* Automatic milestones (Anthony) - almost done
 * Draft of CanSRM1 technical document (Tiegan)
-* Migrating GitHub pages to source repo (Damon)
-* Auto-generated README files (Damon)
-* Adding CSD aggregations and shake maps (Drew)
-* Prep DSRA for FGP (Will, Joost, Tiegan)
+* Migrating GitHub pages to source repo (Damon) NHSL is almost done, DSRA next
+* Pathways Paper:
+  * Architecture (Drew, Will)
+  * Requirements (Joost)
+  * Lessons learned (Anthony)
+  * Future developments (Anthony)
 
 ## Demos:
-* Docker hub container migration to GitHub Container Registry (Anthony)
+* DSRA downloads (Damon, Joost)
+* NHSL repo enhancements (Damon)
+* 
+
 
 ***
 
