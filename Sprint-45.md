@@ -65,6 +65,9 @@ Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021)
 * Will - Finished generating new gpkg for updated physical exposure, updated physical exposure attributes xlsx.
       * Generate new gpkg for finished earthquake scenarios and create the attributes xlsx.
       * Continue psra updates
+* Damon - Finishing github action for nhsl repo
+        - Starting work on DSRA repo
+        - Working on mandatory courses
 
 ### Thursday, October 28, 2021
 
