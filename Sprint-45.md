@@ -68,7 +68,7 @@ Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021)
 * Damon - Finishing github action for nhsl repo
         - Starting work on DSRA repo
         - Working on mandatory courses
-* Anthony - Working on pipeline optimization with [python-env#4 (update OS image)](https://github.com/OpenDRR/python-env/pull/4), [opendrr-api#137 (PyPy)](https://github.com/OpenDRR/opendrr-api/issues/137) and [opendrr-api#137 (replace LIMIT/OFFSET with cursor)](https://github.com/OpenDRR/opendrr-api/issues/138)
+* Anthony - Working on pipeline optimization with [python-env#4 (update OS image)](https://github.com/OpenDRR/python-env/pull/4), [opendrr-api#137 (PyPy)](https://github.com/OpenDRR/opendrr-api/issues/137) and [opendrr-api#138 (replace LIMIT/OFFSET with cursor)](https://github.com/OpenDRR/opendrr-api/issues/138)
 
 
 ### Thursday, October 28, 2021
