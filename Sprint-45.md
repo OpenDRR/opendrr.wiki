@@ -62,6 +62,9 @@ Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021)
 ### Tuesday, October 26, 2021
 * Drew - Working on scripts to add region field to agg losses and agg curves.
        - CSD aggregations coming soon
+* Will - Finished generating new gpkg for updated physical exposure, updated physical exposure attributes xlsx.
+       - Generate new gpkg for finished earthquake scenarios and create the attributes xlsx.
+       - Continue psra updates
 ### Thursday, October 28, 2021
 
 
