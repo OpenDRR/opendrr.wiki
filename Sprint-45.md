@@ -61,7 +61,7 @@ Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021)
 
 ### Tuesday, October 26, 2021
 * Drew - Working on scripts to add region field to agg losses and agg curves.
-* CSD aggregations coming soon
+       - CSD aggregations coming soon
 ### Thursday, October 28, 2021
 
 
