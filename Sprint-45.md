@@ -73,5 +73,30 @@ Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021)
 
 ### Thursday, October 28, 2021
 
+* Will
+- generating DSRA outputs
+- generating attribute data dictionary, will send to Tiegan for review
+- PSRA 
+
+* Drew
+- CSD aggregations are up on ES!
+- PSRA model factory changes underway
+
+* Anthony
+- python optimizations
+- revisit repo compression
+- revisit checksum
+
+* Damon
+- GitHub actions
+- Mandatory Training Courses
+- DSRA updates
+
+* Joost
+- updated developer samples
+- TPAC/Inspire conference
+- pygeoapi updates
+- tomorrow working on Linked Data Pilot activities
+
 
 
