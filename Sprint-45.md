@@ -1,6 +1,6 @@
 ### Due by November 4, 2021
 
-Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021)
+Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021) | [Nov 2](#tuesday-november-2-2021) 
 
 ## Sprint Goals:
 * Publish DSRA on data repo
