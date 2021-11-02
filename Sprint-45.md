@@ -60,62 +60,69 @@ Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021)
 ## Scrum Notes:
 
 ### Tuesday, October 26, 2021
-* Drew - Working on scripts to add region field to agg losses and agg curves.
-       - CSD aggregations coming soon
-* Will - Finished generating new gpkg for updated physical exposure, updated physical exposure attributes xlsx.
-      * Generate new gpkg for finished earthquake scenarios and create the attributes xlsx.
-      * Continue psra updates
-* Damon - Finishing github action for nhsl repo
-        - Starting work on DSRA repo
-        - Working on mandatory courses
-* Anthony - Working on pipeline optimization with [python-env#4 (update OS image)](https://github.com/OpenDRR/python-env/pull/4), [opendrr-api#137 (PyPy)](https://github.com/OpenDRR/opendrr-api/issues/137) and [opendrr-api#138 (replace LIMIT/OFFSET with cursor)](https://github.com/OpenDRR/opendrr-api/issues/138)
+* Drew 
+  - Working on scripts to add region field to agg losses and agg curves.
+  - CSD aggregations coming soon
+* Will 
+  - Finished generating new gpkg for updated physical exposure, updated physical exposure attributes xlsx.
+    * Generate new gpkg for finished earthquake scenarios and create the attributes xlsx.
+    * Continue psra updates
+* Damon 
+  - Finishing github action for nhsl repo
+  - Starting work on DSRA repo
+   - Working on mandatory courses
+* Anthony 
+  - Working on pipeline optimization with [python-env#4 (update OS image)](https://github.com/OpenDRR/python-env/pull/4), [opendrr-api#137 (PyPy)](https://github.com/OpenDRR/opendrr-api/issues/137) and [opendrr-api#138 (replace LIMIT/OFFSET with cursor)](https://github.com/OpenDRR/opendrr-api/issues/138)
 
 
 ### Thursday, October 28, 2021
 
 * Will
-- generating DSRA outputs
-- generating attribute data dictionary, will send to Tiegan for review
-- PSRA 
+  - generating DSRA outputs
+  - generating attribute data dictionary, will send to Tiegan for review
+  - PSRA updates
 
 * Drew
-- CSD aggregations are up on ES!
-- PSRA model factory changes underway
+  - CSD aggregations are up on ES!
+  - PSRA model factory changes underway
 
 * Anthony
-- python optimizations
-- revisit repo compression
-- revisit checksum
+  - python optimizations
+  - revisit repo compression
+  - revisit checksum
 
 * Damon
-- GitHub actions
-- Mandatory Training Courses
-- DSRA updates
+  - GitHub actions
+  - Mandatory Training Courses
+  - DSRA updates
 
 * Joost
-- updated developer samples
-- TPAC/Inspire conference
-- pygeoapi updates
-- tomorrow working on Linked Data Pilot activities
+  - updated developer samples
+  - TPAC/Inspire conference
+  - pygeoapi updates
+  - tomorrow working on Linked Data Pilot activities
 
 ### Tuesday, November 2, 2021
 
 * Damon
-- DSRA CSD/SAUID maps
-- all data repos have their own pages now
-- data repo pages are updated
-- will work on release assets via GitHub Actions
+  - DSRA CSD/SAUID maps
+  - all data repos have their own pages now
+  - data repo pages are updated
+  - will work on release assets via GitHub Actions
 
 * Anthony
-- some more time off this week
-- working with Arash on no-binary flag hack for pygeoapi
+  - some more time off this week
+  - working with Arash on no-binary flag hack for pygeoapi
 
 * Will
-- DSRA dictionary finished and sent to Tiegan for review, should be done by tomorrow
-- PSRA model run complete
-- FGP we are revisiting Social Fabric/Vulnerability
-- Main branch on opend-drr branch building
+  - DSRA dictionary finished and sent to Tiegan for review, should be done by tomorrow
+  - PSRA model run complete
+  - FGP we are revisiting Social Fabric/Vulnerability
+  - Main branch on opend-drr branch building
 
 * Joost
-- 
+  - review/merge PR's
+  - continue working on linked data harvester
+  - meet with Tiegan later this afternoon to discuss FGP publishing
+
 
