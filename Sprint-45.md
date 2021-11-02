@@ -125,4 +125,8 @@ Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021)
   - continue working on linked data harvester
   - meet with Tiegan later this afternoon to discuss FGP publishing
 
+* Drew
+  - Met with Elastic support
+  - Solution to mapping problems with point geometries implemented in 'update_psra_dsra_oct2021' branch
+
 
