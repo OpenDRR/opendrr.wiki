@@ -98,5 +98,24 @@ Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021)
 - pygeoapi updates
 - tomorrow working on Linked Data Pilot activities
 
+### Tuesday, November 2, 2021
 
+* Damon
+- DSRA CSD/SAUID maps
+- all data repos have their own pages now
+- data repo pages are updated
+- will work on release assets via GitHub Actions
+
+* Anthony
+- some more time off this week
+- working with Arash on no-binary flag hack for pygeoapi
+
+* Will
+- DSRA dictionary finished and sent to Tiegan for review, should be done by tomorrow
+- PSRA model run complete
+- FGP we are revisiting Social Fabric/Vulnerability
+- Main branch on opend-drr branch building
+
+* Joost
+- 
 
