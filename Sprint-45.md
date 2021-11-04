@@ -4,10 +4,11 @@ Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021)
 
 ## Sprint Goals:
 * Publish DSRA on data repo
-  * generate revised GPKG's (Will)
+  * ~generate revised GPKG's (Will)~
   * translate indicators (Joost)
-  * provide CSV for indicators (Will, Damon)
-  * update DSRA layers in ES: CSD (Will, Drew)
+  * ~provide CSV for indicators (Will, Damon)~
+  * ~update DSRA layers in ES: CSD (Will, Drew)~
+  * update DSRA layers in ES: Shake Map (Will, Drew)
 * Finalize views & support edits/revisions (Will)
   * PSRA indicator revisions (Will)
   * Update FGP datasets, waiting on:
@@ -42,7 +43,7 @@ Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021)
     * Migrate from Backblaze to S3 (Anthony, 50% complete?)
 * Automatic milestones (Anthony) - almost done
 * Draft of CanSRM1 technical document (Tiegan)
-* Migrating GitHub pages to source repo (Damon) NHSL is almost done, DSRA next
+* ~Migrating GitHub pages to source repo (Damon) NHSL is almost done, DSRA next~
 * Pathways Paper:
   * Architecture (Drew, Will)
   * Requirements (Joost)
@@ -52,7 +53,6 @@ Scrums: [Oct 26](#tuesday-october-26-2021) | [Oct 28](#thursday-october-28-2021)
 ## Demos:
 * DSRA downloads (Damon, Joost)
 * NHSL repo enhancements (Damon)
-* 
 
 
 ***
