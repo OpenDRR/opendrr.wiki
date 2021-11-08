@@ -5,21 +5,22 @@ Scrums: [Nov 19](#tuesday-november-9-2021) | [Nov 16](#tuesday-november-16-2021)
 ## Sprint Goals:
 * Publish DSRA on data repo
   * translate indicators (Joost)
-  * update DSRA layers in ES: Shake Map (Will, Drew)
+  * Check with Tiegan on revised data strategy (Damon, Joost)
+  * Update maps to include shakemap layers (Damon) - NOT BLOCKING
 * Finalize views & support edits/revisions (Will)
   * PSRA indicator revisions (Will)
   * Update FGP datasets, waiting on:
-    * Phil to do QA/QC on Social "Vulnerability" layer based on Damon's issue #22
+    * Phil to do QA/QC on Social Fabric layer based on Damon's issue #22
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure
-    * [x] Social Vulnerability
+    * [x] Social Fabric
     * [ ] Multi-Hazard
     * [ ] PSRA
     * [ ] DSRA
   * [ ] Review revised FGP data layers (Murray, Phil, Tiegan, Joost, Will)
     * [ ] Physical Exposure
-    * [ ] Social Vulnerability
+    * [ ] Social Fabric
     * [ ] Multi-Hazard
     * [ ] PSRA
     * [ ] DSRA
@@ -28,12 +29,11 @@ Scrums: [Nov 19](#tuesday-november-9-2021) | [Nov 16](#tuesday-november-16-2021)
   * [x] Disclaimer (Phil) [See issue](https://github.com/OpenDRR/opendrr-platform/issues/74)
   * [x] Prep legend files (MXD's) for FGP data [See issue](https://github.com/OpenDRR/data/issues/24)
     * [x] Physical Exposure
-    * [x] Social Vulnerability
+    * [x] Social Fabric
     * [ ] Multi-Hazard
     * [ ] PSRA
     * [ ] DSRA
 * Final run of the national model (PSRA) (Tiegan) - in progress
-* Draft Exposure OpenFile, discussion and validation sections (Phil) - almost done, final review next week
 * OpenDRR API pipeline tweaking
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
@@ -45,10 +45,11 @@ Scrums: [Nov 19](#tuesday-november-9-2021) | [Nov 16](#tuesday-november-16-2021)
   * Requirements (Joost)
   * Lessons learned (Anthony)
   * Future developments (Anthony)
+* Geopackage GitHub Action for NHSL & DSRA repos (Damon)
+* Website copy for RiskProfiler (Phil)
 
 ## Demos:
-* 
-
+* Shakemap (Damon)
 
 ***
 
