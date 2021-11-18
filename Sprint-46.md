@@ -52,7 +52,7 @@ Scrums: [Nov 19](#tuesday-november-9-2021) | [Nov 16](#tuesday-november-16-2021)
 
 ## Demos:
 * Shakemap (Damon)
-* GitHub Actions (Damon)
+* ~GitHub Actions (Damon)~
 
 PLANNING NOTES:
 
