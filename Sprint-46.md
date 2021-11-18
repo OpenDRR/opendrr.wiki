@@ -57,4 +57,43 @@ Scrums: [Nov 19](#tuesday-november-9-2021) | [Nov 16](#tuesday-november-16-2021)
 
 ### Tuesday, November 9, 2021
 
+Anthony:
+- looking into boundary repo LFS data bandwidth issue
+
+Drew:
+- bug with adding economic region fields in PSRA datasets
+- looking at coordinates mapping issue for shake-up layers
+
+Damon:
+- working on GitHub actions for generating GPKG’s
+- looking at visualization strategies for shake maps
+
+Will:
+- working on the PSRA regions
+- working on HAZUS
+- working with Damon on GPKG generation
+
+Joost:
+- prep configuration for additional DRSA layers
+- update developer samples on Postman
+- administration
+
 ### Tuesday, November 16, 2021
+
+Damon:
+- working GitHub actions for check links, geopackages, bug fixes
+- paperwork
+
+Anthony:
+- today work on automatic repo compression
+- will work with Damon on coordinating
+
+Joost:
+- administration
+- DSRA metadata
+- PR reviews
+
+Will:
+- working on PSRA updates
+- working on spreadsheet for PSRA
+- new views for PSRA
