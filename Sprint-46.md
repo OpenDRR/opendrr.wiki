@@ -3,14 +3,14 @@
 Scrums: [Nov 19](#tuesday-november-9-2021) | [Nov 16](#tuesday-november-16-2021)
 
 ## Sprint Goals:
-* Publish DSRA on data repo
-  * translate indicators (Joost)
-  * Check with Tiegan on revised data strategy (Damon, Joost)
-  * Update maps to include shakemap layers (Damon) - NOT BLOCKING
+* ~Publish DSRA on data repo~
+  * translate indicators (Joost) OUT FOR TRANSLATION 
+  * ~Check with Tiegan on revised data strategy (Damon, Joost)~
+  * Update maps to include shakemap layers (Damon) - NOT BLOCKING - BLOCKED BY PYGEOAPI See: https://github.com/OpenDRR/opendrr-api/issues/144
 * Finalize views & support edits/revisions (Will)
   * PSRA indicator revisions (Will)
-  * Update FGP datasets, waiting on:
-    * Phil to do QA/QC on Social Fabric layer based on Damon's issue #22
+  * Update FGP datasets, waiting on: NO LONGER WAITING ON THIS, WILL SEND PHYSICAL EXPOSURE
+    * Phil to do QA/QC on Social Fabric layer based on Damon's issue #22 - Damon to update status.
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure
@@ -47,9 +47,18 @@ Scrums: [Nov 19](#tuesday-november-9-2021) | [Nov 16](#tuesday-november-16-2021)
   * Future developments (Anthony)
 * Geopackage GitHub Action for NHSL & DSRA repos (Damon)
 * Website copy for RiskProfiler (Phil)
+* Review Physical Exposure Paper (Will)
+* ~CI/CD scripts (Actions) for checking links in GitHub Pages (Damon)~
 
 ## Demos:
 * Shakemap (Damon)
+* GitHub Actions (Damon)
+
+PLANNING NOTES:
+
+* DSRA 
+  - speak with Tiegan on map views required for FGP and then work with Carol to generate the MXD's
+  - we should think about how this will be organized on FGP
 
 ***
 
