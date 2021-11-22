@@ -1,4 +1,4 @@
-### Due by November 18, 2021
+### Due by December 2, 2021
 
 Scrums: [Nov 23](#tuesday-november-23-2021) | [Nov 25](#thursday-november-25-2021) | [Nov 30](#tuesday-november-30-2021) 
 
