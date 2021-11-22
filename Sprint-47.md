@@ -44,11 +44,16 @@ Scrums: [Nov 23](#tuesday-november-23-2021) | [Nov 25](#thursday-november-25-202
 * Geopackage GitHub Action for NHSL & DSRA repos (Damon)
 * Website copy for RiskProfiler (Phil)
 * Review Physical Exposure Paper (Will)
-* Update maps to include shakemap layers (Damon) - NOT BLOCKING - BLOCKED BY PYGEOAPI See: https://github.com/OpenDRR/opendrr-api/issues/144
-* Discuss with Tiegan on map views required for FGP and then work with Carol to generate the MXD's (Joost, Will)
+* Shakemap Viz
+  * Update maps to include shakemap layers (Damon) - NOT BLOCKING - BLOCKED BY PYGEOAPI See: https://github.com/OpenDRR/opendrr-api/issues/144
+  * Discuss with Tiegan on map views required for FGP and then work with Carol to generate the MXD's (Joost, Will, Damon, Carol)
+* Finalize FGP metadata for DSRA (Joost, Tiegan)
+* Downloads site migration (Damon)
 
 ## Demos:
 * Shakemap (Damon)
+* DSRA on FGP (Joost)
+* Downloads site (Damon)
 
 ***
 
