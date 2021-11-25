@@ -68,4 +68,7 @@ Damon:
 - data repo migration to downloads finished
 - finishing updating links in nhsl and earthquake-scenarios pages
 
+Will:
+- reviewing physical exposure paper
+
 ### Tuesday, November 30, 2021
