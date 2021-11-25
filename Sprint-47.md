@@ -63,4 +63,9 @@ Scrums: [Nov 23](#tuesday-november-23-2021) | [Nov 25](#thursday-november-25-202
 
 ### Thursday, November 25, 2021
 
+Damon:
+- working on GitHub actions for generating GPKG’s
+- data repo migration to downloads finished
+- finishing updating links in nhsl and earthquake-scenarios pages
+
 ### Tuesday, November 30, 2021
