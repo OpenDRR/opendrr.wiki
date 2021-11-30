@@ -72,3 +72,8 @@ Will:
 - reviewing physical exposure paper
 
 ### Tuesday, November 30, 2021
+
+Damon:
+- working on GitHub actions for generating GPKG’s
+- updated nhsl readme generation
+- nhsl and earthquake-scenarios pages links updated to align with data repo migration
