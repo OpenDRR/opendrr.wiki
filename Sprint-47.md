@@ -77,3 +77,8 @@ Damon:
 - working on GitHub actions for generating GPKG’s
 - updated nhsl readme generation
 - nhsl and earthquake-scenarios pages links updated to align with data repo migration
+
+Will:
+- finished reviewing physical exposure paper
+- worked on a GitHub page to help guide Jordan in the indexes/indicators
+https://github.com/OpenDRR/riskprofiler/wiki/Layer-Guide
