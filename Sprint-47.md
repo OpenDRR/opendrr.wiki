@@ -80,5 +80,6 @@ Damon:
 
 Will:
 - finished reviewing physical exposure paper
-- worked on a GitHub page to help guide Jordan in the indexes/indicators
+- worked on a GitHub page to help guide Jordan/H7 in the indexes/indicators
 https://github.com/OpenDRR/riskprofiler/wiki/Layer-Guide
+- continue revision of PSRA
