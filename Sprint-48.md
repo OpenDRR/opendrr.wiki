@@ -29,7 +29,7 @@ Scrums: [Nov 23](#tuesday-november-23-2021) | [Nov 25](#thursday-november-25-202
     * [ ] Multi-Hazard
     * [ ] PSRA
     * [ ] DSRA
-* Final run of the national model (PSRA) (Tiegan) - in progress
+* Final run of the national model (PSRA) (Tiegan) - in progress - just missing BC
 * OpenDRR API pipeline tweaking
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
@@ -42,18 +42,21 @@ Scrums: [Nov 23](#tuesday-november-23-2021) | [Nov 25](#thursday-november-25-202
   * Lessons learned (Anthony)
   * Future developments (Anthony)
 * Geopackage GitHub Action for NHSL & DSRA repos (Damon)
-* Website copy for RiskProfiler (Phil)
-* Review Physical Exposure Paper (Will)
+* Website copy for RiskProfiler (Phil) - Joost to ask for update
 * Shakemap Viz
   * Update maps to include shakemap layers (Damon) - NOT BLOCKING - BLOCKED BY PYGEOAPI See: https://github.com/OpenDRR/opendrr-api/issues/144
   * Discuss with Tiegan on map views required for FGP and then work with Carol to generate the MXD's (Joost, Will, Damon, Carol)
+    * perhaps wait on H7???
 * Finalize FGP metadata for DSRA (Joost, Tiegan)
-* Downloads site migration (Damon)
+* Security Documentation (Joost)
+* DSRA Dashboards in Kibana (Drew)
 
 ## Demos:
 * Shakemap (Damon)
 * DSRA on FGP (Joost)
 * Downloads site (Damon)
+* GitHub Action for GPKG generation (Damon)
+* Dashboard for DSRA (Drew)
 
 ***
 
