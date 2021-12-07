@@ -1,6 +1,6 @@
 ### Due by December 16, 2021
 
-Scrums: [Dec 7](#tuesday-december-7-2021) | [Nov 25](#thursday-november-25-2021) | [Nov 30](#tuesday-november-30-2021) 
+Scrums: [Dec 7](#tuesday-december-7-2021) | [Dec 9](#thursday-december-9-2021) | [Dec 14](#tuesday-december-14-2021) 
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
@@ -85,25 +85,6 @@ Will
 * PSRA revisions going well
 * tried to run build with QC data but there is an issue, perhaps with CSV headers
 
-### Thursday, November 25, 2021
+### Thursday, December 9, 2021
 
-Damon:
-- working on GitHub actions for generating GPKG’s
-- data repo migration to downloads finished
-- finishing updating links in nhsl and earthquake-scenarios pages
-
-Will:
-- reviewing physical exposure paper
-
-### Tuesday, November 30, 2021
-
-Damon:
-- working on GitHub actions for generating GPKG’s
-- updated nhsl readme generation
-- nhsl and earthquake-scenarios pages links updated to align with data repo migration
-
-Will:
-- finished reviewing physical exposure paper
-- worked on a GitHub page to help guide Jordan/H7 in the indexes/indicators
-https://github.com/OpenDRR/riskprofiler/wiki/Layer-Guide
-- continue revision of PSRA
+### Tuesday, December 14, 2021
