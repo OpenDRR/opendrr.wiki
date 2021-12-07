@@ -62,7 +62,28 @@ Scrums: [Dec 7](#tuesday-december-7-2021) | [Nov 25](#thursday-november-25-2021)
 
 ## Scrum Notes:
 
-### Tuesday, November 23, 2021
+### Tuesday, December 7, 2021
+
+Drew
+* Kibana Dashboards, setting up repo for saved objects
+
+Anthony
+* Looking into Go-Lang
+* HR forms
+
+Damon
+* Geopackage automation 
+* Shakemap visualizations
+
+Joost
+* Working FGP metadata, completed Leech River and Sidney scenario records
+* Found bug with our pygeoapi for get capabilities
+* HR related paper 
+* OCG meetings this week
+
+Will
+* PSRA revisions going well
+* tried to run build with QC data but there is an issue, perhaps with CSV headers
 
 ### Thursday, November 25, 2021
 
