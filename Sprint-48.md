@@ -87,4 +87,27 @@ Will
 
 ### Thursday, December 9, 2021
 
+Damon:
+
+* GitHub action for geopackage
+* continue working on shake-map viz
+* continue working on downloads repo
+
+Anthony:
+
+* RiskProfiler meeting prep
+
+Drew:
+
+* Kibana work
+
+Will:
+
+* PSRA - 6-7 provinces in, QC not finished running, working with Phil on revised earthquake risk index
+
+Joost:
+
+* worked on Death, Damage, Dollars developer samples for H7
+* OGC meetings yesterday and today
+
 ### Tuesday, December 14, 2021
