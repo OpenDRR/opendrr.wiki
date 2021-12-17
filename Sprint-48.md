@@ -4,7 +4,7 @@ Scrums: [Dec 7](#tuesday-december-7-2021) | [Dec 9](#thursday-december-9-2021) |
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
-  * PSRA indicator revisions (Will)
+  * PSRA indicator revisions - 95% done, waiting on input from Tiegan (Will)
   * Update FGP datasets, waiting on: NO LONGER WAITING ON THIS, WILL SEND PHYSICAL EXPOSURE
     * Phil to do QA/QC on Social Fabric layer based on Damon's issue #22 - Damon to update status.
 * Publish FGP records (Joost)
@@ -29,7 +29,7 @@ Scrums: [Dec 7](#tuesday-december-7-2021) | [Dec 9](#thursday-december-9-2021) |
     * [ ] Multi-Hazard
     * [ ] PSRA
     * [ ] DSRA
-* Final run of the national model (PSRA) (Tiegan) - in progress - just missing BC
+* Final run of the national model (PSRA) (Tiegan) - in progress - just missing BC 
 * OpenDRR API pipeline tweaking
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
@@ -41,7 +41,7 @@ Scrums: [Dec 7](#tuesday-december-7-2021) | [Dec 9](#thursday-december-9-2021) |
   * Requirements (Joost)
   * Lessons learned (Anthony)
   * Future developments (Anthony)
-* Geopackage GitHub Action for NHSL & DSRA repos (Damon)
+* ~Geopackage GitHub Action for NHSL & DSRA repos (Damon)~
 * Website copy for RiskProfiler (Phil) - Joost to ask for update
 * Shakemap Viz
   * Update maps to include shakemap layers (Damon) - NOT BLOCKING - BLOCKED BY PYGEOAPI See: https://github.com/OpenDRR/opendrr-api/issues/144
@@ -50,13 +50,20 @@ Scrums: [Dec 7](#tuesday-december-7-2021) | [Dec 9](#thursday-december-9-2021) |
 * Finalize FGP metadata for DSRA (Joost, Tiegan)
 * Security Documentation (Joost)
 * DSRA Dashboards in Kibana (Drew)
+* Log4J vulnerability mitigation (Joost)
+* pygeoapi configuration (Joost, Anthony)
+* ~Shakemap extents layer (Will)~
+* ~Add shakemaps into Elasticsearch (Drew)~
 
 ## Demos:
-* Shakemap (Damon)
+* Shakemap viz (Damon)
 * DSRA on FGP (Joost)
-* Downloads site (Damon)
-* GitHub Action for GPKG generation (Damon)
+* ~Downloads site (Damon)~
+* ~GitHub Action for GPKG generation (Damon)~
 * Dashboard for DSRA (Drew)
+* Shakemap updates (Will)
+* Presentation: Introduction to Github Cherry Picking (Anthony)
+
 
 ***
 
@@ -111,3 +118,30 @@ Joost:
 * OGC meetings yesterday and today
 
 ### Tuesday, December 14, 2021
+
+Anthony:
+
+* shell check updates
+* looked at Log4J impacts
+
+Damon:
+
+* working on geopackage actions
+  * nhsl complete, working on DSRA
+* some work on shake-map
+
+Will:
+
+* issue with shake map filters
+  * resolved, will demo at iteration review
+* working with Phil on department of finance queries
+
+Drew:
+
+* Log4J updates
+  * Elasticsearch
+  * Python container updates due to vulnerability scan
+
+Joost:
+
+* Log4J response
