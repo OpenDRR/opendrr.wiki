@@ -1,4 +1,4 @@
-### Due by December 16, 2021
+### Due by January 13, 2021
 
 Scrums: [Dec 7](#tuesday-december-7-2021) | [Dec 9](#thursday-december-9-2021) | [Dec 14](#tuesday-december-14-2021) 
 
@@ -76,3 +76,9 @@ Scrums: [Dec 7](#tuesday-december-7-2021) | [Dec 9](#thursday-december-9-2021) |
 ### Tuesday, December 28, 2021
 
 ### Thursday, December 30, 2021
+
+### Tuesday, January 4, 2022
+
+### Thursday, January 6, 2022
+
+### Tuesday, January 11, 2022
