@@ -49,13 +49,13 @@ Scrums: [Dec 21](#tuesday-december-21-2021) | [Dec 23](#thursday-december-23-202
 * Finalize FGP metadata for DSRA (Joost, Tiegan)
 * Security Documentation (Joost)
 * DSRA Dashboards in Kibana (Drew)
-* Log4J vulnerability mitigation (Joost)
 * pygeoapi configuration automation (Joost, Anthony)
 
 ## Demos:
 * Shakemap viz (Damon)
 * DSRA on FGP (Joost)
 * Dashboard for DSRA (Drew)
+* Github Actions with pull requests (Damon)
 
 ***
 
