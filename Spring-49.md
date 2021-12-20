@@ -1,6 +1,6 @@
-### Due by January 13, 2021
+### Due by January 13, 2022
 
-Scrums: [Dec 7](#tuesday-december-7-2021) | [Dec 9](#thursday-december-9-2021) | [Dec 14](#tuesday-december-14-2021) 
+Scrums: [Dec 21](#tuesday-december-21-2021) | [Dec 23](#thursday-december-23-2021) | [Dec 28](#tuesday-december-28-2021) | [Dec 30](#tuesday-december-30-2021) | [Jan 4](#thursday-january-4-2022) | [Jan 6](#tuesday-january-6-2022) | [Jan 11](#tuesday-january-11-2022)
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
@@ -41,7 +41,6 @@ Scrums: [Dec 7](#tuesday-december-7-2021) | [Dec 9](#thursday-december-9-2021) |
   * Requirements (Joost)
   * Lessons learned (Anthony)
   * Future developments (Anthony)
-* ~Geopackage GitHub Action for NHSL & DSRA repos (Damon)~
 * Website copy for RiskProfiler (Phil) - Joost to ask for update
 * Shakemap Viz
   * Update maps to include shakemap layers (Damon) - NOT BLOCKING - BLOCKED BY PYGEOAPI See: https://github.com/OpenDRR/opendrr-api/issues/144
@@ -51,19 +50,12 @@ Scrums: [Dec 7](#tuesday-december-7-2021) | [Dec 9](#thursday-december-9-2021) |
 * Security Documentation (Joost)
 * DSRA Dashboards in Kibana (Drew)
 * Log4J vulnerability mitigation (Joost)
-* pygeoapi configuration (Joost, Anthony)
-* ~Shakemap extents layer (Will)~
-* ~Add shakemaps into Elasticsearch (Drew)~
+* pygeoapi configuration automation (Joost, Anthony)
 
 ## Demos:
 * Shakemap viz (Damon)
 * DSRA on FGP (Joost)
-* ~Downloads site (Damon)~
-* ~GitHub Action for GPKG generation (Damon)~
 * Dashboard for DSRA (Drew)
-* Shakemap updates (Will)
-* Presentation: Introduction to Github Cherry Picking (Anthony)
-
 
 ***
 
