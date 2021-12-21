@@ -63,6 +63,29 @@ Scrums: [Dec 21](#tuesday-december-21-2021) | [Dec 23](#thursday-december-23-202
 
 ### Tuesday, December 21, 2021
 
+Damon:
+
+* Github actions for GPKG's now working - issuing pull request
+* learning React for the info-viz
+
+Drew:
+
+* blocked on Kibana work due to Log4J vulnerability
+* deploying dependabot on repos
+
+Will:
+
+* python environment set up for Q/A
+* Phil had some edits on the risk profile and they have been implemented
+
+Joost:
+
+* working on Pathways paper
+* OGC and W3C work
+* cleaning up repo's
+
+
+
 ### Thursday, December 23, 2021
 
 ### Thursday, December 30, 2021
