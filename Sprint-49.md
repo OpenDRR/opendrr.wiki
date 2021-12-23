@@ -84,9 +84,30 @@ Joost:
 * OGC and W3C work
 * cleaning up repo's
 
-
-
 ### Thursday, December 23, 2021
+
+Anthony:
+
+* dependabot vs. debian packages work with Drew, determining what the best approach is
+* coding test yesterday
+
+Damon:
+
+* working on React components in info-viz repo
+* working on GPKG export GitHub Action
+
+Will:
+
+* PSRA revisions and bug fixes
+* Working on Social Fabric revisions
+* PSRA indicator spreadsheet
+
+Joost:
+
+* Pathways paper edits and editions
+  * PR in waiting for Anthony's review
+  * will add more architecture diagrams
+* Repo cleanup this week
 
 ### Thursday, December 30, 2021
 
