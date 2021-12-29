@@ -1,6 +1,6 @@
-[Sprint Planning](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-Planning)
+[Sprint Planning](https://github.com/OpenDRR/opendrr/wiki/Sprint-Planning)
 |
-[Sprint Review](https://github.com/OpenDRR/opendrr-platform/wiki/Sprint-Review)  
+[Sprint Review](https://github.com/OpenDRR/opendrr/wiki/Sprint-Review)  
 Wikis:
 [data](https://github.com/OpenDRR/data/wiki)
 |
@@ -8,7 +8,7 @@ Wikis:
 |
 [opendrr-api](https://github.com/OpenDRR/opendrr-api/wiki)
 |
-opendrr-platform
+opendrr
 |
 [python-env](https://github.com/OpenDRR/python-env/wiki)
 |
