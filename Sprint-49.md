@@ -111,6 +111,20 @@ Joost:
 
 ### Thursday, December 30, 2021
 
+Anthony:
+
+* looking into checksum for verifying release assets
+
+Damon:
+
+* working on React components in the info-viz repository
+* GPKG GitHub actions for initiating PR requiring an access token so looking into a workaround
+
+Joost
+
+* working on phase two security controls
+* updating Pathways paper
+
 ### Tuesday, January 4, 2022
 
 ### Thursday, January 6, 2022
