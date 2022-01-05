@@ -1,6 +1,6 @@
 ### Due by January 13, 2022
 
-Scrums: [Dec 21](#tuesday-december-21-2021) | [Dec 23](#thursday-december-23-2021) | [Dec 30](#tuesday-december-30-2021) | [Jan 4](#thursday-january-4-2022) | [Jan 6](#tuesday-january-6-2022) | [Jan 11](#tuesday-january-11-2022)
+Scrums: [Dec 21](#tuesday-december-21-2021) | [Dec 23](#thursday-december-23-2021) | [Dec 30](#tuesday-december-30-2021) | [Jan 4](#tuesday-january-4-2022) | [Jan 6](#tuesday-january-6-2022) | [Jan 11](#tuesday-january-11-2022)
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
@@ -126,6 +126,31 @@ Joost
 * updating Pathways paper
 
 ### Tuesday, January 4, 2022
+
+Anthony:
+
+* Working on updating packages for Debian
+
+Drew:
+
+* Dependabot administration
+* Blocked by staging environment outage
+
+Joost:
+
+* Completed review of Phase 2 SCTM. Need to meet with security and document controls.
+* Will start GitHub clean-up
+* Will configure Dependabot on remaining repositories
+
+Damon:
+
+* React component development. Developer samples in info-viz are no longer working
+* Github Action Security best practices being reviewed and implemented where needed
+
+Will:
+
+* PSRA checks, waiting on Phils review of the Earthquake Risk profile
+* Social Fabric updates for the next days
 
 ### Thursday, January 6, 2022
 
