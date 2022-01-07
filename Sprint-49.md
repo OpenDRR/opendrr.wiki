@@ -154,4 +154,29 @@ Will:
 
 ### Thursday, January 6, 2022
 
+Damon:
+
+* Dependabot updates
+* Still working on the React components
+
+Drew:
+
+* Integrating new PSRA models
+    * All but BC in
+* Event-based risk datasets will be added to the PSRA collection
+    * Every province and territory
+* Working on Dashboards 
+
+Anthony:
+
+* Mandatory courses
+* Working on Elasticsearch module for Debian
+* Working on static website of RiskProfiler
+
+Joost:
+
+* GitHub cleanup continues
+* Facilitating H7 access to staging
+* Planning on continuing writing Pathways paper
+
 ### Tuesday, January 11, 2022
