@@ -1,6 +1,6 @@
 ### Due by January 13, 2022
 
-Scrums: [Dec 21](#tuesday-december-21-2021) | [Dec 23](#thursday-december-23-2021) | [Dec 30](#tuesday-december-30-2021) | [Jan 4](#tuesday-january-4-2022) | [Jan 6](#tuesday-january-6-2022) | [Jan 11](#tuesday-january-11-2022)
+Scrums: [Dec 21](#tuesday-december-21-2021) | [Dec 23](#thursday-december-23-2021) | [Dec 30](#tuesday-december-30-2021) | [Jan 4](#tuesday-january-4-2022) | [Jan 6](#thursday-january-6-2022) | [Jan 11](#tuesday-january-11-2022)
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
