@@ -43,17 +43,17 @@ Scrums: [Jan 18](#tuesday-january-18-2022) | [Jan 20](#thursday-january-20-2022)
 * Shakemap Viz
   * Update maps to include shakemap layers (Damon) - NOT BLOCKING - BLOCKED BY PYGEOAPI [See issue](https://github.com/OpenDRR/opendrr-api/issues/144)
   * Discuss with Tiegan on map views required for FGP and then work with Carol to generate the MXD's (Joost, Will, Damon, Carol) [See issue](https://github.com/OpenDRR/downloads/issues/14)
-    * perhaps wait on H7???
 * Security Documentation (Joost)
 * DSRA Dashboards in Kibana (Drew)
 * pygeoapi configuration automation (Joost, Anthony)
 * info-viz updates (Damon)
-
-* Will update layer guide for h7
-* descript for charts (Tiegan)
+* Get RiskProfiler code base into repo (Damon, Anthony, Joost)
+* PR for DSRA and PSRA repos (Will, Drew)
 
 ## Demos:
-* 
+* info-viz (Damon)
+* Kibana viz (Drew)
+* Compression (Anthony)
 
 ***
 
