@@ -5,8 +5,9 @@ Scrums: [Dec 21](#tuesday-december-21-2021) | [Dec 23](#thursday-december-23-202
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
   * PSRA indicator revisions - 95% done, waiting on input from Tiegan (Will)
-  * Update FGP datasets, waiting on: NO LONGER WAITING ON THIS, WILL SEND PHYSICAL EXPOSURE
-    * Phil to do QA/QC on Social Fabric layer based on Damon's issue #22 - Damon to update status.
+    * Damon to start on the GPKG generation via GitHub Actions
+  * ~Update FGP datasets, waiting on: NO LONGER WAITING ON THIS, WILL SEND PHYSICAL EXPOSURE~
+  * Phil to do QA/QC on Social Fabric layer based on Damon's issue #22 - Damon to update status.
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure
@@ -29,13 +30,14 @@ Scrums: [Dec 21](#tuesday-december-21-2021) | [Dec 23](#thursday-december-23-202
     * [ ] Multi-Hazard
     * [ ] PSRA
     * [ ] DSRA
-* Final run of the national model (PSRA) (Tiegan) - in progress - just missing BC 
+* Final run of the national model (PSRA) (Tiegan) - in progress - just missing parts of BC, document out for review.
+  * Will to review documentation (Open file)
 * OpenDRR API pipeline tweaking
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
-    * Migrate from Backblaze to S3 (Anthony, 50% complete?)
-* Automatic milestones (Anthony) - almost done
-* Draft of CanSRM1 technical document (Tiegan)
+    * ~Migrate from Backblaze to S3 (Anthony, 50% complete?) - moving to release assets~
+* ~Automatic milestones (Anthony)~
+* ~Draft of CanSRM1 technical document (Tiegan)~
 * Pathways Paper:
   * Architecture (Drew, Will)
   * Requirements (Joost)
@@ -46,16 +48,21 @@ Scrums: [Dec 21](#tuesday-december-21-2021) | [Dec 23](#thursday-december-23-202
   * Update maps to include shakemap layers (Damon) - NOT BLOCKING - BLOCKED BY PYGEOAPI [See issue](https://github.com/OpenDRR/opendrr-api/issues/144)
   * Discuss with Tiegan on map views required for FGP and then work with Carol to generate the MXD's (Joost, Will, Damon, Carol) [See issue](https://github.com/OpenDRR/downloads/issues/14)
     * perhaps wait on H7???
-* Finalize FGP metadata for DSRA (Joost, Tiegan)
+* ~Finalize FGP metadata for DSRA (Joost, Tiegan)~
 * Security Documentation (Joost)
 * DSRA Dashboards in Kibana (Drew)
 * pygeoapi configuration automation (Joost, Anthony)
+* info-viz updates (Damon)
+
+* Will update layer guide for h7
+* descript for charts (Tiegan)
 
 ## Demos:
-* Shakemap viz (Damon)
-* DSRA on FGP (Joost)
-* Dashboard for DSRA (Drew)
-* Github Actions with pull requests (Damon)
+* ~Shakemap viz (Damon)~
+* ~DSRA on FGP (Joost)~
+* ~Dashboard for DSRA (Drew)~
+* ~Github Actions with pull requests (Damon)~
+* ~Open file figures (Tiegan)~
 
 ***
 
