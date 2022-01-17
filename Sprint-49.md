@@ -180,3 +180,28 @@ Joost:
 * Planning on continuing writing Pathways paper
 
 ### Tuesday, January 11, 2022
+
+Damon:
+* Making progress on info-viz
+* Shake-map visualization
+  * CSD rendering improvement
+
+Will:
+* PSRA changes in build with Drew (Master)
+* Some more tweaking on the earthquake risk matrix, working with Phil
+* There is a PSRA indicator change, changed in scripts already
+* Working on Social Fabric
+  * Addressing comments/concerns from Jackie
+  * This is a dependency for earthquake risk indicators
+* Pathways paper
+
+Drew:
+* PSRA results integration
+* Landslide work
+* IP is whitelisted so can work on Dashboards
+
+Joost:
+
+* GitHub cleanup continues
+* Planning on continuing writing Pathways paper
+* Off on Thursday-Friday
