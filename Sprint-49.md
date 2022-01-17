@@ -43,8 +43,8 @@ Scrums: [Dec 21](#tuesday-december-21-2021) | [Dec 23](#thursday-december-23-202
   * Future developments (Anthony)
 * Website copy for RiskProfiler (Phil) - Joost to ask for update
 * Shakemap Viz
-  * Update maps to include shakemap layers (Damon) - NOT BLOCKING - BLOCKED BY PYGEOAPI See: https://github.com/OpenDRR/opendrr-api/issues/144
-  * Discuss with Tiegan on map views required for FGP and then work with Carol to generate the MXD's (Joost, Will, Damon, Carol)
+  * Update maps to include shakemap layers (Damon) - NOT BLOCKING - BLOCKED BY PYGEOAPI [See issue](https://github.com/OpenDRR/opendrr-api/issues/144)
+  * Discuss with Tiegan on map views required for FGP and then work with Carol to generate the MXD's (Joost, Will, Damon, Carol) [See issue](https://github.com/OpenDRR/downloads/issues/14)
     * perhaps wait on H7???
 * Finalize FGP metadata for DSRA (Joost, Tiegan)
 * Security Documentation (Joost)
