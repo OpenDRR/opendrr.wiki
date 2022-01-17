@@ -22,7 +22,7 @@ Scrums: [Dec 21](#tuesday-december-21-2021) | [Dec 23](#thursday-december-23-202
     * [ ] DSRA
   * [x] Prep indicator tables for FGP documentation resources (Phil (NHSL), Tiegan (PSRA,DSRA), Joost)
   * [ ] Fitness for purpose statement (Phil) DRAFT for Murray & Tiegan [See issue](https://github.com/OpenDRR/opendrr-platform/issues/74)
-  * [x] Disclaimer (Phil) [See issue](https://github.com/OpenDRR/opendrr-platform/issues/74)
+  * [x] Disclaimer (Phil)
   * [x] Prep legend files (MXD's) for FGP data [See issue](https://github.com/OpenDRR/data/issues/24)
     * [x] Physical Exposure
     * [x] Social Fabric
