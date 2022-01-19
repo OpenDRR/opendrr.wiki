@@ -61,4 +61,28 @@ Scrums: [Jan 18](#tuesday-january-18-2022) | [Jan 20](#thursday-january-20-2022)
 
 ### Tuesday, January 18, 2022
 
+Anthony:
+
+* Working with Arash PyGeoAPI HTTPS issue 
+* No blocks 
+
+Damon:
+
+* Working on PR for earthquake scenario GPKG’s
+* Continuing with info-viz refactoring
+* GitHub actions for PSRA datasets
+
+Drew:
+
+* Tiegans paper review
+* Pathways paper
+* Initiating setup of Kibana for Tiegan
+
+Will:
+
+* Working on PR preparation
+* Pathways paper
+* Waiting on Canada2SRM paper from Tiegan review
+
+
 ### Thursday, January 20, 2022
