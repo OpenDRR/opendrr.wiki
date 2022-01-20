@@ -86,3 +86,27 @@ Will:
 
 
 ### Thursday, January 20, 2022
+
+Anthony:
+
+* working with Arash on GUnicorn HTTPS for PyGeoAPI
+* review big kahuna PR for Drew and Will
+    * will be submitting a new branch with rebase
+
+Damon:
+
+* GitHub action for PSRA completed, ready for testing
+* REACT work continuing
+* Reviewing PR for additional earthquake scenarios
+
+Drew:
+
+* reviewing Tiegan’s paper
+* will look at big kahuna PR
+* pathways paper
+
+Will:
+
+* looking at Carols hex bin issue
+    * found some issues with GPKG in Arc toolchain, will look at this next week
+* SRM paper review starting today
