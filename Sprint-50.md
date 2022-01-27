@@ -110,3 +110,35 @@ Will:
 * looking at Carols hex bin issue
     * found some issues with GPKG in Arc toolchain, will look at this next week
 * SRM paper review starting today
+
+### Tuesday, January 25, 2022
+
+Will:
+
+* working with Drew on sorting out the new bug in eq-scenarios
+* started new model-factory/opendrr-api branch to test social_fabric updates
+* released new version of boundaries with fixes to the hexbin geopackages
+* tested locally to script pre-agg shakemap  (avg, min, max PGA) values in hexbin geometry. 
+
+Anthony:
+
+* Communicated with Phil Evans regarding our need for a full WordPress backup, and Phil suggests that it may make more sense that he pushes to a git repo.
+  * Interesting idea (which I didn't even think of), probably closest to his original source
+  * For better or for worse, I told Phil not to rush, suggesting that we don't need it until early February
+* Learned how to automatically move GitHub notifications to a dedicated folder in Outlook; will do more testing, document it and share it with the team.
+* To put our GitHub LFS usage stats on an internal ("confidential") wiki page (thanks Joost for the screenshots!)
+* To work on compressing repos and reducing GitHub LFS bandwidth usage.
+
+Damon:
+
+* I'm chasing one (hopefully) final bug in info-viz, everything is now working and generating files for the new earthquake scenarios
+
+Joost:
+
+* Security documentation
+* W3C work
+
+
+Drew:
+
+* I'm working on getting the fresh ES indices into the staging API. A new bug was introduced when the new scenarios were added to the earthquake-scenarios repo that's causing the stack build to fail
