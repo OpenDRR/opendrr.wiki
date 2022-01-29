@@ -4,7 +4,7 @@ Scrums: [Jan 18](#tuesday-january-18-2022) | [Jan 20](#thursday-january-20-2022)
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions (Will)
-  * PSRA indicator revisions - 95% done, waiting on input from Tiegan (Will)
+  * PSRA indicator revisions - 95% done, waiting on input from Tiegan (Will) - still waiting on Lower Mainland
     * Damon to start on the GPKG generation via GitHub Actions
   * Phil to do QA/QC on Social Fabric layer based on Damon's issue #22 - Damon to update status.
 * Publish FGP records (Joost)
@@ -30,7 +30,7 @@ Scrums: [Jan 18](#tuesday-january-18-2022) | [Jan 20](#thursday-january-20-2022)
     * [ ] PSRA
     * [ ] DSRA
 * Final run of the national model (PSRA) (Tiegan) - in progress - just missing parts of BC, document out for review.
-  * Will to review documentation (Open file)
+  * ~Will to review documentation (Open file)~
 * OpenDRR API pipeline tweaking
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
@@ -44,11 +44,14 @@ Scrums: [Jan 18](#tuesday-january-18-2022) | [Jan 20](#thursday-january-20-2022)
   * Update maps to include shakemap layers (Damon) - NOT BLOCKING - BLOCKED BY PYGEOAPI [See issue](https://github.com/OpenDRR/opendrr-api/issues/144)
   * Discuss with Tiegan on map views required for FGP and then work with Carol to generate the MXD's (Joost, Will, Damon, Carol) [See issue](https://github.com/OpenDRR/downloads/issues/14)
 * Security Documentation (Joost)
-* DSRA Dashboards in Kibana (Drew)
+* DSRA Dashboards in Kibana (Drew) - 1/3 done
 * pygeoapi configuration automation (Joost, Anthony) [See issue](https://github.com/OpenDRR/opendrr-api/issues/73)
-* info-viz updates (Damon)
+* ~info-viz updates (Damon)~
 * Get RiskProfiler code base into repo (Damon, Anthony, Joost)
-* PR for DSRA and PSRA repos (Will, Drew)
+* ~PR for DSRA and PSRA repos (Will, Drew)~
+  * ~changed to address bug in earthquake-scenarios repo additions (Drew, Will, Anthony)~
+* in stack build pull from versioned release assets (Drew, Anthony)
+* UML documentation for NHSL and earthquake-scenarios (Damon)
 
 ## Demos:
 * info-viz (Damon)
