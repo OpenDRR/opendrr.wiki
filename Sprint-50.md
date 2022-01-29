@@ -54,9 +54,9 @@ Scrums: [Jan 18](#tuesday-january-18-2022) | [Jan 20](#thursday-january-20-2022)
 * UML documentation for NHSL and earthquake-scenarios (Damon)
 
 ## Demos:
-* info-viz (Damon)
-* Kibana viz (Drew)
-* Compression (Anthony)
+* ~info-viz (Damon)~
+* ~Kibana viz (Drew)~
+* ~Compression (Anthony)~
 
 ***
 
