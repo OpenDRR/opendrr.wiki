@@ -3,17 +3,21 @@
 Scrums: [Feb 1](#tuesday-february-1-2022) | [Feb 3](#thursday-february-3-2022) | [Feb 8](#tuesday-february-8-2022)
 
 ## Sprint Goals:
-* Finalize views & support edits/revisions (Will)
+* Finalize views & support edits/revisions
   * PSRA indicator revisions - 95% done, waiting on input from Tiegan (Will) - still waiting on Lower Mainland
     * Damon to start on the GPKG generation via GitHub Actions
-  * Phil to do QA/QC on Social Fabric layer based on Damon's issue #22 - Damon to update status.
+  * Social Fabric layer (Will)
+  * 1KM hexbin geometry for DSRA (Will, Drew) - Will to generate, Drew to update ES
+  * 5KM, 10KM, 25KM, 50KM, 100KM hexbin (Will, Drew) - Drew to update ES
+  * 1KM DSRA boundary layer (Will, Drew) 
+  * Update pygeoapi configuration (Joost)
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure
     * [x] Social Fabric
     * ~[ ] Multi-Hazard~
     * [ ] PSRA
-    * [ ] DSRA
+    * [ ] DSRA 1KM, 5KM
   * [ ] Review revised FGP data layers (Murray, Phil, Tiegan, Joost, Will)
     * [ ] Physical Exposure
     * [ ] Social Fabric
@@ -28,10 +32,10 @@ Scrums: [Feb 1](#tuesday-february-1-2022) | [Feb 3](#thursday-february-3-2022) |
     * [x] Social Fabric
     * ~[ ] Multi-Hazard~
     * [ ] PSRA
-    * [ ] DSRA
+    * [ ] DSRA (Carol)
 * Final run of the national model (PSRA) (Tiegan) - in progress - just missing parts of BC, document out for review.
-  * ~Will to review documentation (Open file)~
 * OpenDRR API pipeline tweaking
+    * Compression (Anthony)
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
 * Pathways Paper:
@@ -47,11 +51,15 @@ Scrums: [Feb 1](#tuesday-february-1-2022) | [Feb 3](#thursday-february-3-2022) |
 * DSRA Dashboards in Kibana (Drew) - 1/3 done
 * pygeoapi configuration automation (Joost, Anthony) [See issue](https://github.com/OpenDRR/opendrr-api/issues/73)
 * Get RiskProfiler code base into repo (Damon, Anthony, Joost)
-* in stack build pull from versioned release assets (Drew, Anthony)
+* In stack build pull from versioned release assets (Drew, Anthony) > Sprint 52
 * UML documentation for NHSL and earthquake-scenarios (Damon)
 
 ## Demos:
-* 
+* 1KM hexbin layers (Will)
+* UML models (Damon)
+* Demo layers in pygeoapi on staging (Joost)
+* Kibana dashboard (Drew)
+* Pathways paper (All)
 
 ***
 
