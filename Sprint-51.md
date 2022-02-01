@@ -67,6 +67,34 @@ Scrums: [Feb 1](#tuesday-february-1-2022) | [Feb 3](#thursday-february-3-2022) |
 
 ### Tuesday, February 1, 2022
 
+Damon:
+
+* working on earthquake-scenarios release assets script - related to tags
+* UML diagramming
+
+Anthony:
+
+* exploring best practices
+* interviewing today
+* will look at compression if time permits
+
+Drew:
+
+* moving revised and new indices to ES, requires some scripting, will push PR today
+* pathways paper
+
+Will:
+
+* 1KM hex grid, almost ready to push to boundary repo
+* writing queries for scenarios for 1KM grid
+* pathways paper
+
+Joost:
+
+* pathways paper
+* security documentation
+* PyGeoAPI translation bug
+
 
 ### Thursday, February 3, 2022
 
