@@ -50,6 +50,11 @@ Let’s find out how we can <s>abuse</s> fully utilize GitHub Actions and [https
 
 Special thanks to Antonio Ettorre from GEM for the great suggestion!
 
+=== Upload release assets (and create release) ===
+
+* https://github.com/softprops/action-gh-release
+* More details about [[GitHub release assets]] are being studied.
+
 === easimon/maximize-build-space ===
 
 [https://github.com/easimon/maximize-build-space easimon/maximize-build-space: Github action to maximize the available disk space on Github runners]
