@@ -98,5 +98,63 @@ Joost:
 
 ### Thursday, February 3, 2022
 
+Damon:
+
+* finishing up UML
+* working on Action for ensuring README files exist and have a French equivalent
+
+Anthony:
+
+* working on compression
+* working on RiskProfiler static site bugs
+
+Will:
+
+* added hex bin geometries to boundaries repo
+* working on stack changes to accommodate the hex bin layers
+
+
+Drew:
+
+* script to pull new shakemap, exposure indices to ES
+* will do a PR today/tomorrow
+* testing ES dump
+
+Joost:
+
+* looking at ways to generate and store vector tiles
+* updating pygeoapi configuration
+
 
 ### Tuesday, February 8, 2022
+
+Damon
+
+* finished hexbin shakemaps into Github Pages
+* will work on 1KM when available
+* working on action to check for mandatory readme file
+
+Anthony
+
+* refactoring boundaries repo GitHub Actions
+* fixing workflow issue where Actions are duplicated
+* looking at ways to report on LFS usage
+* compression
+
+Drew
+
+* pathways paper
+* adding additional indices
+* exploring ES dump to S3 bucket
+
+Will
+
+* PSRA is not fully running yet
+* 1KM hexbin PR coming
+* Some new indicators for DSRA so the data dictionaries need to be updated
+* Social Fabric is good to go to FGP
+
+Joost:
+
+* fixing bug in pygeoapi generation script
+* meetings
