@@ -38,21 +38,13 @@ Scrums: [Feb 15](#tuesday-february-15-2022) | [Feb 17](#thursday-february-17-202
   * Requirements (Joost)
   * Lessons learned (Anthony)
   * Future developments (Anthony)
-* ~Website copy for RiskProfiler (Phil)~
-* ~Shakemap Viz~
-  * ~Update maps to include shakemap layers (Damon) - NOT BLOCKING - BLOCKED BY PYGEOAPI [See issue](https://github.com/OpenDRR/opendrr-api/issues/144)~
-  * ~Discuss with Tiegan on map views required for FGP and then work with Carol to generate the MXD's (Joost, Will, Damon, Carol) [See issue](https://github.com/OpenDRR/downloads/issues/14)~
 * Security Documentation (Joost)
 * DSRA Dashboards in Kibana (Drew) - 1/5 done
 * pygeoapi configuration automation (Joost, Anthony) [See issue](https://github.com/OpenDRR/opendrr-api/issues/73)
 * Get RiskProfiler code base into repo (Damon, Anthony, Joost)
-* In stack build pull from versioned release assets (Drew, Anthony) > Sprint 52
-* ~UML documentation for NHSL and earthquake-scenarios (Damon)~
+* In stack build pull from versioned release assets (Drew, Anthony)
 
 ## Demos:
-* ~1KM hexbin layers (Will)~
-* ~UML models (Damon)~
-* ~Demo layers in pygeoapi on staging (Joost)~
 * Kibana dashboard (Drew)
 * Pathways paper (All)
 
