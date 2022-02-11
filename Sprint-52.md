@@ -1,16 +1,11 @@
 ### Due by February 10, 2022
 
-Scrums: [Feb 1](#tuesday-february-1-2022) | [Feb 3](#thursday-february-3-2022) | [Feb 8](#tuesday-february-8-2022)
+Scrums: [Feb 15](#tuesday-february-15-2022) | [Feb 17](#thursday-february-17-2022) | [Feb 22](#tuesday-february-22-2022)
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions
   * PSRA indicator revisions - 95% done, waiting on input from Tiegan (Will) - still waiting on Lower Mainland
     * Damon to start on the GPKG generation via GitHub Actions
-  * ~Social Fabric layer (Will)~
-  * ~1KM hexbin geometry for DSRA (Will, Drew) - Will to generate, Drew to update ES~
-  * ~5KM, 10KM, 25KM, 50KM, 100KM hexbin (Will, Drew) - Drew to update ES~
-  * ~DSRA boundary layer (Will, Drew)~
-  * ~Update pygeoapi configuration (Joost)~
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure
