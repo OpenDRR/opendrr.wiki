@@ -9,10 +9,10 @@ Scrums: [Feb 15](#tuesday-february-15-2022) | [Feb 17](#thursday-february-17-202
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure
-    * [x] Social Fabric
+    * [x] Social Fabric - Will sent on Feb 11
     * ~[ ] Multi-Hazard~
     * [ ] PSRA
-    * [ ] DSRA 1KM, 5KM, 25KM
+    * [ ] DSRA 1KM, 5KM, 25KM - Joost to get translations and Will to send with latest MXD's
   * [ ] Review revised FGP data layers (Murray, Phil, Tiegan, Joost, Will)
     * [ ] Physical Exposure
     * [ ] Social Fabric
@@ -20,7 +20,7 @@ Scrums: [Feb 15](#tuesday-february-15-2022) | [Feb 17](#thursday-february-17-202
     * [ ] PSRA
     * [ ] DSRA
   * [x] Prep indicator tables for FGP documentation resources (Phil (NHSL), Tiegan (PSRA,DSRA), Joost)
-  * [ ] Fitness for purpose statement (Phil) DRAFT for Murray & Tiegan [See issue](https://github.com/OpenDRR/opendrr-platform/issues/74)
+  * [x] Fitness for purpose statement (Phil) DRAFT for Murray & Tiegan [See issue](https://github.com/OpenDRR/opendrr-platform/issues/74)
   * [x] Disclaimer (Phil)
   * [x] Prep legend files (MXD's) for FGP data [See issue](https://github.com/OpenDRR/data/issues/24)
     * [x] Physical Exposure
@@ -33,20 +33,18 @@ Scrums: [Feb 15](#tuesday-february-15-2022) | [Feb 17](#thursday-february-17-202
     * Compression (Anthony)
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
-* Pathways Paper:
-  * Architecture (Drew, Will)
-  * Requirements (Joost)
-  * Lessons learned (Anthony)
-  * Future developments (Anthony)
+* Pathways Paper (Joost)
 * Security Documentation (Joost)
 * DSRA Dashboards in Kibana (Drew) - 1/5 done
 * pygeoapi configuration automation (Joost, Anthony) [See issue](https://github.com/OpenDRR/opendrr-api/issues/73)
 * Get RiskProfiler code base into repo (Damon, Anthony, Joost)
 * In stack build pull from versioned release assets (Drew, Anthony)
+* Elasticsearch dump/backup in S3 (Drew)
 
 ## Demos:
 * Kibana dashboard (Drew)
 * Pathways paper (All)
+* FGP records (Social Vulnerability, DSRA, etc.)(Joost)
 
 ***
 
