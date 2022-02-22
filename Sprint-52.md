@@ -54,6 +54,25 @@ Scrums: [Feb 15](#tuesday-february-15-2022) | [Feb 17](#thursday-february-17-202
 
 ### Thursday, February 17, 2022
 
+Anthony:
+* supporting Jeremy and Tiegan with AWS - disk space issues
+
+Drew:
+* reminder that sandbox is not for mission critical applications
+* 1KM hex bins are loaded in staging
+* working on pie-charts in Kibana
+
+Will:
+
+* RGB values for Hexbins sent to Phil
+* met with Tiegan about the shake maps
+* will prep translations
+
+Joost:
+
+* HR
+* pygeoapi configuration edits
+
 ### Tuesday, February 22, 2022
 
 Will:
