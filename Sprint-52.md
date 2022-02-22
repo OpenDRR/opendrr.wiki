@@ -55,3 +55,27 @@ Scrums: [Feb 15](#tuesday-february-15-2022) | [Feb 17](#thursday-february-17-202
 ### Thursday, February 17, 2022
 
 ### Tuesday, February 22, 2022
+
+Will:
+
+* sent dsra hexbin layers/mxd to FGP
+* sent updated dsra descriptions for french translation
+* updated dsra to include 2 more indicators from exposure, 5 in total, merged into master opendrr/model-factory
+* continue working on an unclipped version of hexbin geometries and associated tables
+
+Joost:
+
+* Pathways paper
+* patched pygeoapi to fix translation issue
+* testing pygeoapi patch, then prompt Arash to update
+
+Drew:
+
+* updating indices with new indicators
+* updating Kibana
+* away Thursday and Friday AM
+
+Anthony:
+
+* AWS support to science team
+  * looking at backup of Tiegan's instances
