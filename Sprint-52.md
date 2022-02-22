@@ -52,6 +52,22 @@ Scrums: [Feb 15](#tuesday-february-15-2022) | [Feb 17](#thursday-february-17-202
 
 ### Tuesday, February 15, 2022
 
+Anthony:
+
+* Supporting Tiegan on AWS issues
+* Working with Jeremy
+* Trying to get compression
+
+Drew:
+
+* Merged PR with 1KM shake map hex bins, a few more coming
+* ES dump is working but it takes 24hrs, in S3 now
+
+Will:
+
+* Reviewing Carol’s MXD’s, will meet with Tiegan to review
+* Working on PSRA generation
+
 ### Thursday, February 17, 2022
 
 Anthony:
