@@ -29,10 +29,12 @@ Scrums: [Feb 15](#tuesday-february-15-2022) | [Feb 17](#thursday-february-17-202
     * [ ] PSRA
     * [ ] DSRA (Carol)
 * Final run of the national model (PSRA) (Tiegan) - in progress - just missing parts of BC, document out for review.
+<!--
 * OpenDRR API pipeline tweaking
-    * Compression (Anthony)
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
+* NRCan AWS tech support and documentation (Anthony)
+-->
 * Pathways Paper (Joost)
 * Security Documentation (Joost)
 * DSRA Dashboards in Kibana (Drew) - 1/5 done
@@ -40,6 +42,7 @@ Scrums: [Feb 15](#tuesday-february-15-2022) | [Feb 17](#thursday-february-17-202
 * Get RiskProfiler code base into repo (Damon, Anthony, Joost)
 * In stack build pull from versioned release assets (Drew, Anthony)
 * Elasticsearch dump/backup in S3 (Drew)
+* Use of XZ-compressed repos to reduce Git LFS data storage and bandwidth usage (Anthony) → Sprint 53
 
 ## Demos:
 * Kibana dashboard (Drew)
