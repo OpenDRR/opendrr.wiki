@@ -4,7 +4,7 @@ Scrums: [Feb 15](#tuesday-february-15-2022) | [Feb 17](#thursday-february-17-202
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions
-  * PSRA indicator revisions - 95% done, waiting on input from Tiegan (Will) - still waiting on Lower Mainland
+  * PSRA indicator revisions - 95% done, waiting on input from Tiegan (Will) - under revision
     * Damon to start on the GPKG generation via GitHub Actions
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
@@ -27,27 +27,30 @@ Scrums: [Feb 15](#tuesday-february-15-2022) | [Feb 17](#thursday-february-17-202
     * [x] Social Fabric
     * ~[ ] Multi-Hazard~
     * [ ] PSRA
-    * [ ] DSRA (Carol)
-* Final run of the national model (PSRA) (Tiegan) - in progress - just missing parts of BC, document out for review.
+    * [x] DSRA (Carol)
+* Final run of the national model (PSRA) (Tiegan) - in progress - under revision
 <!--
 * OpenDRR API pipeline tweaking
     * GitHub Actions for CI (Anthony)
     * Pipeline optimization (Anthony)
 * NRCan AWS tech support and documentation (Anthony)
 -->
-* Pathways Paper (Joost)
+* ~Pathways Paper (Joost)~
 * Security Documentation (Joost)
 * DSRA Dashboards in Kibana (Drew) - 1/5 done
-* pygeoapi configuration automation (Joost, Anthony) [See issue](https://github.com/OpenDRR/opendrr-api/issues/73)
-* Get RiskProfiler code base into repo (Damon, Anthony, Joost)
-* In stack build pull from versioned release assets (Drew, Anthony)
-* Elasticsearch dump/backup in S3 (Drew)
+* ~pygeoapi configuration automation (Joost, Anthony) [See issue](https://github.com/OpenDRR/opendrr-api/issues/73)~ BACKLOG 
+* ~Get RiskProfiler code base into repo (Damon, Anthony, Joost)~
+* ~In stack build pull from versioned release assets (Drew, Anthony)~ BACKLOG
+* ~Elasticsearch dump/backup in S3 (Drew)~
 * Use of XZ-compressed repos to reduce Git LFS data storage and bandwidth usage (Anthony) → Sprint 53
+* Unclipped Hexbin layers (Will)
+* Dockerize Wordpress experimentation (Anthony)
 
 ## Demos:
-* Kibana dashboard (Drew)
-* Pathways paper (All)
+* ~Kibana dashboard (Drew)~
+* ~Pathways paper (All)~
 * FGP records (Social Vulnerability, DSRA, etc.)(Joost)
+* ~1km non-clipped Hexbin (Will)~
 
 ***
 
