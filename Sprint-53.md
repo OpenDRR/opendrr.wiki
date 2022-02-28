@@ -1,0 +1,49 @@
+### Due by March 10, 2022
+
+Scrums: [Mar 1](#tuesday-march-1-2022) | [Mar 3](#thursday-march-3-2022) | [Mar 8](#tuesday-march-8-2022)
+
+## Sprint Goals:
+* Finalize views & support edits/revisions
+  * PSRA indicator revisions - 95% done, waiting on input from Tiegan (Will) - under revision
+    * Damon to start on the GPKG generation via GitHub Actions
+* Publish FGP records (Joost)
+  * [x] Send revised data files and MXD's to FGP (Will, Phil)
+    * [x] Physical Exposure
+    * [x] Social Fabric - Will sent on Feb 11
+    * ~[ ] Multi-Hazard~
+    * [ ] PSRA
+    * [ ] DSRA 1KM, 5KM, 25KM - Joost to get translations and Will to send with latest MXD's
+  * [ ] Review revised FGP data layers (Murray, Phil, Tiegan, Joost, Will)
+    * [ ] Physical Exposure
+    * [ ] Social Fabric
+    * ~[ ] Multi-Hazard~
+    * [ ] PSRA
+    * [ ] DSRA
+  * [x] Prep indicator tables for FGP documentation resources (Phil (NHSL), Tiegan (PSRA,DSRA), Joost)
+  * [x] Fitness for purpose statement (Phil) DRAFT for Murray & Tiegan [See issue](https://github.com/OpenDRR/opendrr-platform/issues/74)
+  * [x] Disclaimer (Phil)
+  * [x] Prep legend files (MXD's) for FGP data [See issue](https://github.com/OpenDRR/data/issues/24)
+    * [x] Physical Exposure
+    * [x] Social Fabric
+    * ~[ ] Multi-Hazard~
+    * [ ] PSRA
+    * [x] DSRA (Carol)
+* Final run of the national model (PSRA) (Tiegan) - in progress - under revision
+* Security Documentation (Joost)
+* DSRA Dashboards in Kibana (Drew) - 1/5 done
+* Use of XZ-compressed repos to reduce Git LFS data storage and bandwidth usage (Anthony) → Sprint 53
+* Unclipped Hexbin layers (Will)
+* Dockerize Wordpress experimentation (Anthony)
+
+## Demos:
+* FGP records (Social Vulnerability, DSRA, etc.)(Joost)
+
+***
+
+## Scrum Notes:
+
+### Tuesday, March 1, 2022
+
+### Thursday, March 3, 2022
+
+### Tuesday, March 8, 2022
