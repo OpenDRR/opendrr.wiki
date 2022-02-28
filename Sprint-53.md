@@ -4,7 +4,7 @@ Scrums: [Mar 1](#tuesday-march-1-2022) | [Mar 3](#thursday-march-3-2022) | [Mar 
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions
-  * PSRA indicator revisions - 95% done, waiting on input from Tiegan (Will) - under revision
+  * PSRA indicator revisions - Will to test this sprint
     * Damon to start on the GPKG generation via GitHub Actions
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
@@ -28,15 +28,16 @@ Scrums: [Mar 1](#tuesday-march-1-2022) | [Mar 3](#thursday-march-3-2022) | [Mar 
     * ~[ ] Multi-Hazard~
     * [ ] PSRA
     * [x] DSRA (Carol)
-* Final run of the national model (PSRA) (Tiegan) - in progress - under revision
 * Security Documentation (Joost)
 * DSRA Dashboards in Kibana (Drew) - 1/5 done
 * Use of XZ-compressed repos to reduce Git LFS data storage and bandwidth usage (Anthony)
 * Unclipped Hexbin layers (Will)
 * Dockerize Wordpress experimentation (Anthony)
+* Shakemap visualizations in GitHub pages (Damon)
 
 ## Demos:
 * FGP records (Social Vulnerability, DSRA, etc.)(Joost)
+* Shakemap visualizations (Damon)
 
 ***
 
