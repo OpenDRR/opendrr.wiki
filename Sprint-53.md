@@ -31,7 +31,7 @@ Scrums: [Mar 1](#tuesday-march-1-2022) | [Mar 3](#thursday-march-3-2022) | [Mar 
 * Final run of the national model (PSRA) (Tiegan) - in progress - under revision
 * Security Documentation (Joost)
 * DSRA Dashboards in Kibana (Drew) - 1/5 done
-* Use of XZ-compressed repos to reduce Git LFS data storage and bandwidth usage (Anthony) → Sprint 53
+* Use of XZ-compressed repos to reduce Git LFS data storage and bandwidth usage (Anthony)
 * Unclipped Hexbin layers (Will)
 * Dockerize Wordpress experimentation (Anthony)
 
