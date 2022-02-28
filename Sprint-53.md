@@ -38,6 +38,7 @@ Scrums: [Mar 1](#tuesday-march-1-2022) | [Mar 3](#thursday-march-3-2022) | [Mar 
 ## Demos:
 * FGP records (Social Vulnerability, DSRA, etc.)(Joost)
 * Shakemap visualizations (Damon)
+* Lintly options/alternatives (Anthony)
 
 ***
 
