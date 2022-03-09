@@ -49,3 +49,18 @@ Scrums: [Mar 1](#tuesday-march-1-2022) | [Mar 3](#thursday-march-3-2022) | [Mar 
 ### Thursday, March 3, 2022
 
 ### Tuesday, March 8, 2022
+
+Anthony:
+
+- OpenDRR/boundaries: Replaced gpkg-to-pgdump.yml with upload-opendrr-boundaries-sql.yml:
+    - Use opendrr-boundaries.sql in the repo instead of the recreating opendrr-boundaries.dump from GeoPackages (for time-saving)
+    - opendrr-boundaries.sql is split into 2GB-chunks before uploading as release assets
+    - Fixes ([#34](https://github.com/OpenDRR/boundaries/issues/34); see [#36](https://github.com/OpenDRR/boundaries/issues/36).
+- OpenDRR/python-env:
+- (TODO) OpenDRR/opendrr-api: add_data.sh to...
+
+Drew:
+
+Damon:
+
+Will:
