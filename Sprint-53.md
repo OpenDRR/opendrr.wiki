@@ -4,8 +4,10 @@ Scrums: [Mar 1](#tuesday-march-1-2022) | [Mar 3](#thursday-march-3-2022) | [Mar 
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions
-  * PSRA indicator revisions - Will to test this sprint
+  * PSRA indicator revisions - Will to test this sprint > review and loading into Sprint 54
     * Damon to start on the GPKG generation via GitHub Actions
+    * Damon to create GitHub pages/workflows > Sprint 54
+    * Additional aggregations for PSRA (Will) > Sprint ???
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure
@@ -28,17 +30,22 @@ Scrums: [Mar 1](#tuesday-march-1-2022) | [Mar 3](#thursday-march-3-2022) | [Mar 
     * ~[ ] Multi-Hazard~
     * [ ] PSRA
     * [x] DSRA (Carol)
-* Security Documentation (Joost)
-* DSRA Dashboards in Kibana (Drew) - 1/5 done
-* Use of XZ-compressed repos to reduce Git LFS data storage and bandwidth usage (Anthony)
-* Unclipped Hexbin layers (Will)
-* Dockerize Wordpress experimentation (Anthony)
-* Shakemap visualizations in GitHub pages (Damon)
+* Security Documentation (Joost) > 54
+* DSRA Dashboards in Kibana (Drew) - 1/5 done > 54
+* Use of XZ-compressed repos to reduce Git LFS data storage and bandwidth usage (Anthony) > 54
+* Unclipped Hexbin layers (Drew) - needs to be put into ES > 54
+* Dockerize Wordpress experimentation (Anthony) > 54
+* ~Shakemap visualizations in GitHub pages (Damon)~
+* Generate layer tiles (Joost) > 54
+* ~Document workflows (Damon, Anthony)~
+* Discussion via web form implementation (Damon)
 
 ## Demos:
-* FGP records (Social Vulnerability, DSRA, etc.)(Joost)
-* Shakemap visualizations (Damon)
-* Lintly options/alternatives (Anthony)
+* FGP records (Social Vulnerability, DSRA, etc.)(Joost) > 54
+* ~Shakemap visualizations (Damon)~
+* ~Discussion post form (Damon)~
+* ~Repo workflow for readme etc. (Damon)~
+* ~Lintly options/alternatives (Anthony)~
 
 ***
 
