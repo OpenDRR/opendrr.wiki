@@ -61,6 +61,15 @@ Anthony:
 
 Drew:
 
+- writing a paper for Dave's landslide projects
+- getting volcano project going
+- Kibana: helping Phil (H7) with some of the visualizations
+- TODO (Anthony)
+
 Damon:
 
+- TODO (Anthony)
+
 Will:
+
+- TODO (Anthony)
