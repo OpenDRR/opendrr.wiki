@@ -63,11 +63,13 @@ Drew:
 
 - writing a paper for Dave's landslide projects
 - getting volcano project going
-- Kibana: helping Phil (H7) with some of the visualizations
-- TODO (Anthony)
+- working through Kibana
+- helping Phil (H7) with some of the visualizations
 
 Damon:
 
+- did documentation for the release of the workflow and GitHub automation in the NHSL repo
+- ...
 - TODO (Anthony)
 
 Will:
