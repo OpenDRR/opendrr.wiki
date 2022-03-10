@@ -46,6 +46,7 @@ Scrums: [Mar 1](#tuesday-march-1-2022) | [Mar 3](#thursday-march-3-2022) | [Mar 
 * ~Discussion post form (Damon)~
 * ~Repo workflow for readme etc. (Damon)~
 * ~Lintly options/alternatives (Anthony)~
+* `Shakemap hex bins in Kibana (Drew)~
 
 ***
 
