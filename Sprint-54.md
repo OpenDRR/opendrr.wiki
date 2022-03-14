@@ -4,9 +4,9 @@ Scrums: [Mar 15](#tuesday-march-15-2022) | [Mar 17](#thursday-march-17-2022) | [
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions
-  * PSRA indicator revisions - Will to test this sprint > review and loading into Sprint 54
+  * PSRA indicator revisions - Will to test , Drew will review and load
     * Damon to start on the GPKG generation via GitHub Actions
-    * Damon to create GitHub pages/workflows > Sprint 54
+    * Damon to create GitHub pages/workflows
     * Additional aggregations for PSRA (Will) > Sprint ???
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
