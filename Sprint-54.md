@@ -4,10 +4,11 @@ Scrums: [Mar 15](#tuesday-march-15-2022) | [Mar 17](#thursday-march-17-2022) | [
 
 ## Sprint Goals:
 * Finalize views & support edits/revisions
-  * PSRA indicator revisions - Will to test , Drew will review and load
-    * Damon to start on the GPKG generation via GitHub Actions
+  * PSRA indicator revisions - waiting on Tiegan to merge final edits, we have them in PostGIS, Drew will review and load in ES
+    * GPKG generation via GitHub Actions for release assets (Damon)
+    * CSV's to be added to release assets (Damon confirm process)
     * Damon to create GitHub pages/workflows
-    * Additional aggregations for PSRA (Will) > Sprint ???
+    * Additional aggregations for PSRA if needed (Will)
 * Publish FGP records (Joost)
   * [x] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure
@@ -16,8 +17,8 @@ Scrums: [Mar 15](#tuesday-march-15-2022) | [Mar 17](#thursday-march-17-2022) | [
     * [ ] PSRA
     * [ ] DSRA 1KM, 5KM, 25KM - Joost to get translations and Will to send with latest MXD's
   * [ ] Review revised FGP data layers (Murray, Phil, Tiegan, Joost, Will)
-    * [ ] Physical Exposure
-    * [ ] Social Fabric
+    * [x] Physical Exposure
+    * [x] Social Fabric
     * ~[ ] Multi-Hazard~
     * [ ] PSRA
     * [ ] DSRA
@@ -31,7 +32,7 @@ Scrums: [Mar 15](#tuesday-march-15-2022) | [Mar 17](#thursday-march-17-2022) | [
     * [ ] PSRA
     * [x] DSRA (Carol)
 * Security Documentation (Joost)
-* DSRA Dashboards in Kibana (Drew) - 1/5 done
+* DSRA Dashboards in Kibana (Drew) - 1/5 done > 55
 * Use of XZ-compressed repos to reduce Git LFS data storage and bandwidth usage (Anthony)
 * Unclipped Hexbin layers (Drew) - needs to be put into ES
 * Dockerize Wordpress experimentation (Anthony)
@@ -40,6 +41,9 @@ Scrums: [Mar 15](#tuesday-march-15-2022) | [Mar 17](#thursday-march-17-2022) | [
 
 ## Demos:
 * FGP records (Social Vulnerability, DSRA, etc.)(Joost)
+* Canada SRM2 Repo (Damon)
+* Wordpress container (Anthony)
+* FGP geospatial services (Will)
 
 ***
 
