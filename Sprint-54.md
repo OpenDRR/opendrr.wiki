@@ -44,6 +44,7 @@ Scrums: [Mar 15](#tuesday-march-15-2022) | [Mar 17](#thursday-march-17-2022) | [
 * Canada SRM2 Repo (Damon)
 * Wordpress container (Anthony)
 * FGP geospatial services (Will)
+* ~DSRA downloads maps (Damon)~
 
 ***
 
