@@ -51,6 +51,61 @@ Scrums: [Mar 15](#tuesday-march-15-2022) | [Mar 17](#thursday-march-17-2022) | [
 
 ### Tuesday, March 15, 2022
 
+Damon:
+
+* Canada SRM 2 pages and actions almost ready
+
+Anthony:
+* supporting Tiegan and Jeremy on AWS/GitHub work
+* today will work on dockerizing wordpress
+
+Drew:
+* working on getting new indices into ES
+* PR review for SRM 2
+
+Will:
+* Reviewing FGP material
+* starting into PSRA today
+* Updated data dictionary with hex bins
+
 ### Thursday, March 17, 2022
 
+Damon:
+* PR for CanadaSRM2 in
+* Working on getting vector tiles into GitHub pages
+
+Anthony:
+* loose ends in boundaries repo
+* supporting Jeremy on AWS work
+* dockerization of Wordpress
+
+Drew:
+* loading hex bin’s into ES
+* will work on workflow on updating ES
+
+Will:
+* reviewing FGP services and documenting issues
+* waiting on NHSL translation
+
 ### Tuesday, March 22, 2022
+
+Anthony:
+
+* working with Jeremy to get OQ running on his local machine
+* set up and configured Tiegan server to not use root user
+* working on Docker container for Wordpress
+
+Damon:
+
+* off yesterday
+* got vector map tiles in the download maps
+* working on getting alternate scenarios
+
+Will:
+
+* away on Friday
+* sent off revision of NHSL and DSRA to FGP
+* exports for DSRA and PSRA is complete (sent links)
+* Hazus
+* PSRA hexbins
+
