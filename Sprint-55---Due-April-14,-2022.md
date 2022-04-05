@@ -26,7 +26,11 @@
 
 * Security Documentation (Joost)
 * DSRA Dashboards in Kibana (Drew, Damon) - 2/5 done
-  * [ ] individual scenario
+  * [ ] dsra_sim9p0_cascadiainterfacebestfault
+  * [ ] dsra_scm7p5_valdesbois
+  * [ ] dsra_acm7p3_leechriverfullfault
+  * [ ] dsra_idm7p1_sidney
+  * [ ] dsra_acm7p0_georgiastraitfault
   * [ ] onboard finance Canada - waiting for prod environment
 
 * Use of XZ-compressed repos to reduce Git LFS data storage and bandwidth usage (Anthony) > sprint 56
