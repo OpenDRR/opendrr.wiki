@@ -33,7 +33,7 @@
 * Unclipped Hexbin layers (Drew) - needs to be put into ES - in staging by April 5 
 * Add DSRA unclipped Hexbin layers to Downloads repo (Damon)
 * Fully automate riskprofiler static website generation in Docker Wordpress instance (Anthony)
-  * Deploy v1 build of beta.riskprofiler.ca
+  * [ ] Deploy v1 build of beta.riskprofiler.ca
 * Generate layer tiles (Joost, Damon, Anthony) - Done with SAUID, all but one CSD done, will work on hex bin layers next.
   * [ ] demo tutorial on tile generation in geo-server (Joost) > sprint 56 
 
