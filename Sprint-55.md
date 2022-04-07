@@ -68,7 +68,6 @@ Speed up tile generation with Tippecanoe
 
 Anthony: 
 setting up new EC2 instance - evaluating cost effectiveness.
-
 Got geo-server up and running 
 also testing Tippecanoe
 Reviewing Damon PR - better strategies for large numbers of files
