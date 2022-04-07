@@ -54,6 +54,38 @@
 
 ### Thurs April 7 ###
 
+Joost: 
+Still loading geotiles. 
+Worked with Damon setup geoserver. 
+Contract meeting later today
+
+Damon: 
+getting geo-server running. 
+Re-evaluating canada-srm2 release assets. 
+Canada-srm2 PR for Will's geopackages. 
+New release assets in earthquake scenarios. 
+Speed up tile generation with Tippecanoe
+
+Anthony: 
+setting up new EC2 instance - evaluating cost effectiveness.
+Got geo-server up and running 
+also testing Tippecanoe
+Reviewing Damon PR - better strategies for large numbers of files
+Working on static website 
+
+Will: 
+Running new branch of model-factory and opendrr-api
+Running Canada-srm from master
+remove cDamage
+Add psra hexbins
+waiting on Phil/Tiegan for review
+New PostGres version PGAdmin 6.7 postgres 14 - everything seems to run faster
+
+Drew:
+Re-build stack from master - Build process ran flawlessly
+Implement parallel multielasticsearch dump 8x faster than previous
+Dump v1.4.0 indices to AWS S3 bucket for Arash
+
 ### Tuesday April 12 ###
 
 ### Thursday April 14 ###
