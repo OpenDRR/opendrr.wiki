@@ -55,7 +55,7 @@
 ### Thurs April 7 ###
 
 Joost: 
-Still loading geotiles \ 
+Still loading geotiles
 Worked with Damon setup geoserver. 
 Contract meeting later today
 
