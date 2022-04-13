@@ -88,5 +88,25 @@ Dump v1.4.0 indices to AWS S3 bucket for Arash\
 
 ### Tuesday April 12 ###
 
+Will \
+minor changes to model-factory and opendrr-api
+moving exposure and other minor changes
+Waiting on Phil to review hexbin agg updates
+
+Anthony \ 
+Reviewing cost savings for EC2 spot instances on AWS
+Moving TH volumes from GP2 to GP3
+Realizing XZ repos have some issues robustness in compression 
+Looking into Z standard (zstd) as an alternative 
+
+Damon \ 
+1 km hexbin vector tiles loaded to RiskProfiler (Joost) 
+   - way faster to load but still slower than just loading bounding box
+PR in for PSRA geopackages
+CSD vector tiles
+
+Drew \ 
+
+
 ### Thursday April 14 ###
 
