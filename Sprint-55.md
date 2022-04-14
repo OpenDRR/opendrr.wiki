@@ -4,7 +4,7 @@
 ## Sprint Goals:
 * Finalize views & support edits/revisions
   * PSRA indicator revisions - waiting on Tiegan to merge final edits, we have them in PostGIS, Drew will review and load in ES
-    * GPKG generation via GitHub Actions for release assets (Damon, Anthony)
+    * GPKG generation via GitHub Actions for release assets (Damon, Anthony) > sprint 56
     * Additional aggregations for PSRA if needed (Will) - Draft aggregations are completed, need to review with Phil/Tiegan
 
 * Publish FGP records (Joost)
@@ -33,11 +33,11 @@
   * [x] dsra_acm7p0_georgiastraitfault
   * [ ] onboard finance Canada - waiting for prod environment
 
-* Use of XZ-compressed repos to reduce Git LFS data storage and bandwidth usage (Anthony) > sprint 56
+* Use of ~XZ-compressed repos~ XZ- or Zstd-compressed release assets to reduce Git LFS data storage and bandwidth usage (Anthony) > sprint 56
 * Unclipped Hexbin layers (Drew) - needs to be put into ES - in staging by April 5 
 * Add DSRA unclipped Hexbin layers to Downloads repo (Damon)
 * Fully automate riskprofiler static website generation in Docker Wordpress instance (Anthony)
-  * [ ] Deploy v1 build of beta.riskprofiler.ca
+  * [ ] Deploy v1 build of beta.riskprofiler.ca > sprint 56
 * Generate layer tiles (Joost, Damon, Anthony) - Done with SAUID, all but one CSD done, will work on hex bin layers next.
   * [ ] demo tutorial on tile generation in geo-server (Joost) > sprint 56 
 
@@ -89,20 +89,20 @@ Dump v1.4.0 indices to AWS S3 bucket for Arash\
 ### Tuesday April 12 ###
 
 Will \
-minor changes to model-factory and opendrr-api
-moving exposure and other minor changes
+minor changes to model-factory and opendrr-api  
+moving exposure and other minor changes  
 Waiting on Phil to review hexbin agg updates
 
 Anthony \ 
-Reviewing cost savings for EC2 spot instances on AWS
-Moving TH volumes from GP2 to GP3
-Realizing XZ repos have some issues robustness in compression 
-Looking into Z standard (zstd) as an alternative 
+Reviewing cost savings for EC2 spot instances on AWS  
+Moving TH volumes from GP2 to GP3  
+Realizing XZ repos have some issues robustness in compression  
+Looking into Zstandard (zstd) as an alternative
 
 Damon \ 
-1 km hexbin vector tiles loaded to RiskProfiler (Joost) 
-   - way faster to load but still slower than just loading bounding box
-PR in for PSRA geopackages
+1 km hexbin vector tiles loaded to RiskProfiler (Joost)  
+   - way faster to load but still slower than just loading bounding box  
+PR in for PSRA geopackages  
 CSD vector tiles
 
 Drew \ 
@@ -110,20 +110,20 @@ Drew \
 
 ### Thursday April 14 ###
 
-Damon \ 
-finding strategy for shakemap viz vector tiles
-Up and running with Kibana
+Damon \
+finding strategy for shakemap viz vector tiles  
+Up and running with Kibana  
 Testing vector tiles
 
-Will \ 
-Edits to ER diagrams, tweak in model-factory
+Will \
+Edits to ER diagrams, tweak in model-factory  
 Provence PSRA tables (hcurve) 
 
 Anthony \
-Help Jeremy Rimano with OQ scenario runs
+Help Jeremy Rimando with OQ scenario runs (Ubuntu in VirtualBox; SSH over Session Manager)  
 Misc GitHub script fixing tasks
 
-Drew \ 
-Got Damon up and running with Kibana
+Drew \
+Got Damon up and running with Kibana  
 Slowly correcting Kibana Dashboards
 
