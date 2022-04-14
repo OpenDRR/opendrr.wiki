@@ -110,3 +110,20 @@ Drew \
 
 ### Thursday April 14 ###
 
+Damon \ 
+finding strategy for shakemap viz vector tiles
+Up and running with Kibana
+Testing vector tiles
+
+Will \ 
+Edits to ER diagrams, tweak in model-factory
+Provence PSRA tables (hcurve) 
+
+Anthony \
+Help Jeremy Rimano with OQ scenario runs
+Misc GitHub script fixing tasks
+
+Drew \ 
+Got Damon up and running with Kibana
+Slowly correcting Kibana Dashboards
+
