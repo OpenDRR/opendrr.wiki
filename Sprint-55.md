@@ -5,19 +5,19 @@
 * Finalize views & support edits/revisions
   * PSRA indicator revisions - waiting on Tiegan to merge final edits, we have them in PostGIS, Drew will review and load in ES
     * GPKG generation via GitHub Actions for release assets (Damon, Anthony) > sprint 56
-    * Additional aggregations for PSRA if needed (Will) - Draft aggregations are completed, need to review with Phil/Tiegan
+    * Additional aggregations for PSRA if needed (Will) - Draft aggregations are completed, need to review with Phil/Tiegan > sprint 56
 
 * Publish FGP records (Joost)
-  * [x] Send revised data files and MXD's to FGP (Will, Phil)
-    * [x] Physical Exposure
-    * [x] Social Fabric - Will sent on Feb 11
-    * [ ] PSRA
-    * [x] DSRA 1KM, 5KM, 25KM - Joost to get translations and Will to send with latest MXD's
-  * [ ] Review revised FGP data layers (Murray, Phil, Tiegan, Joost, Will)
+  * [x] Send revised data files and MXD's to FGP (Will, Phil)                                
+    * [x] Physical Exposure                                                                
+    * [x] Social Fabric - Will sent on Feb 11                                               
+    * [ ] PSRA                                                                               > sprint 56
+    * [x] DSRA 1KM, 5KM, 25KM - Joost to get translations and Will to send with latest MXD's 
+  * [ ] Review revised FGP data layers (Murray, Phil, Tiegan, Joost, Will)             
     * [x] Physical Exposure
     * [x] Social Fabric
     * [ ] PSRA
-    * [ ] DSRA
+    * [x] DSRA
   * [ ] Prep legend files (MXD's) for FGP data [See issue](https://github.com/OpenDRR/data/issues/24)
     * [x] Physical Exposure
     * [x] Social Fabric
@@ -26,20 +26,23 @@
 
 * Security Documentation (Joost)
 * DSRA Dashboards in Kibana (Drew, Damon) - 2/5 done
-  * [ ] dsra_sim9p0_cascadiainterfacebestfault
-  * [ ] dsra_scm7p5_valdesbois
-  * [ ] dsra_acm7p3_leechriverfullfault
-  * [ ] dsra_idm7p1_sidney
+  * [ ] dsra_sim9p0_cascadiainterfacebestfault > sprint 56
+  * [ ] dsra_scm7p5_valdesbois                 > sprint 56
+  * [ ] dsra_acm7p3_leechriverfullfault        > sprint 56
+  * [ ] dsra_idm7p1_sidney                     > sprint 56
   * [x] dsra_acm7p0_georgiastraitfault
   * [ ] onboard finance Canada - waiting for prod environment
 
 * Use of ~XZ-compressed repos~ XZ- or Zstd-compressed release assets to reduce Git LFS data storage and bandwidth usage (Anthony) > sprint 56
-* Unclipped Hexbin layers (Drew) - needs to be put into ES - in staging by April 5 
-* Add DSRA unclipped Hexbin layers to Downloads repo (Damon)
+* Unclipped Hexbin layers (Drew) - needs to be put into ES - in staging by April 5 ** Done **
+* Add DSRA unclipped Hexbin layers to Downloads repo (Damon) - PR pending (Tiegan) ** Done **
 * Fully automate riskprofiler static website generation in Docker Wordpress instance (Anthony)
   * [ ] Deploy v1 build of beta.riskprofiler.ca > sprint 56
 * Generate layer tiles (Joost, Damon, Anthony) - Done with SAUID, all but one CSD done, will work on hex bin layers next.
-  * [ ] demo tutorial on tile generation in geo-server (Joost) > sprint 56 
+  * [ ] demo tutorial on tile generation in geo-server (Joost) > sprint 56
+
+* Added PSRA download to github pages - CanadaSRM2 repo (Damon) ** Done **
+* ER Diagrams for Opendrr-api postgis database (Will) ** Done **
 
 
 ## Demos:
