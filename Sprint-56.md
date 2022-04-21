@@ -61,5 +61,19 @@
 
 ### Thursday April 21 ###
 
+Anthony \ 
+Progress on fixing up static website
+automating the config adding wb-cli commands to docker compose
+Supporting science team with EC2
+
+Damon \
+Kibana dashboard fixes Leech River Scenario
+Carrying on with the other 4
+
+Will \ 
+Newest PSRA revisions 
+Removing ss_region
+Trying to meet with Phil,Tiegan,Murray to review revisions
+
 ### Tuesday April 26 ###
 
