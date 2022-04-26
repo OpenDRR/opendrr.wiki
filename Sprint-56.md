@@ -77,3 +77,22 @@ Trying to meet with Phil,Tiegan,Murray to review revisions
 
 ### Tuesday April 26 ###
 
+Anthony \ 
+Helping Jeremy with OQ support - helping him access EC2
+Got Beta RiskProfiler up and running
+Documented in Wiki - RiskProfiler-CMS repo
+
+Damon \
+Finished Kibana Dashboards
+Misc Housekeeping task
+Standing up Tippecanoe *generates vector tiles differently than previous format, single file rather than series of folders
+
+Will \ 
+Making revisions to PSRA updates build - waiting on Phil/Tiegan review (blocking)
+ERD updates
+ogr2ogr issues 
+
+Drew \
+Working with Phil on PSRA csd queries
+Distracted with GeoCalgary paper
+Looking into STAC, STAC-browser and STAC-API + pygeoapi support for it 
