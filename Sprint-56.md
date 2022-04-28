@@ -96,3 +96,23 @@ Drew \
 Working with Phil on PSRA csd queries
 Distracted with GeoCalgary paper
 Looking into STAC, STAC-browser and STAC-API + pygeoapi support for it 
+
+### Tuesday April 28 ###
+
+Damon \ 
+Fixing ogr2ogr bug and tippecannoe geo tiles
+
+Anthony \ 
+Started testing wordpress automation
+wp schedule and run command
+github info online conference
+Jeremy & Tiegan found cause in inconsistent PGA values 
+
+Drew \
+Wrapping head around wordpress geo-tiling 
+Misc HR tasks
+updating wireframes in repo
+H7 meeting - address dynamic rescaling and use of geotiles for map vis
+
+Joost \ 
+Working on pygeoapi config file generation for new index versions 
