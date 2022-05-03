@@ -71,6 +71,27 @@ Update on GPKG      (Damon)
 
 ### Tuesday May 3 ###
 
+Anthony:
+continued riskprofiler github actions automation 
+adding additional error checking e.g. for 0 byte files
+
+Damon:
+Vector Tile generation using geoserver
+ogr2ogr method not going to work 
+Noticed empty tables in Canada P/T aggregation *known issue
+
+Joost:
+pygeoapi configuration
+Might not have the same hexgrid geometry - unclipped for some indices and clipped for others
+
+Will:
+Will change names from hexgrid to hexbin
+working v1.4.1
+
+Drew:
+Working with Phil on getting PT Canada aggregations into RiskProfiler - turns out the indices were already in ES
+Thinking of ways to attach geometries
+
 ### Thursday May 5 ###
 
 ### Tuesday May 10 ###
