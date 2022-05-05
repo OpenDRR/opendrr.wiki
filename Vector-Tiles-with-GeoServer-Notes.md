@@ -1,4 +1,4 @@
-(Wiki page created by Joost van Ulden on 3 May 2022)
+> This wiki page was created by Joost van Ulden on 3 May 2022
 
 GeoServer in a Container
 
@@ -44,3 +44,22 @@ $ docker start geoserver
     ```console
     chmod -R 755 mapbox-tile-leaflet
     ```
+
+## GeoServer AWS EC2 instance
+
+Start the EC2 instance (if it is stopped):
+
+```console
+$ aws ec2 start-instances --instance-ids i-03e0603c20262c7b8
+```
+
+Log into the instance:
+
+```console
+$ aws sso login
+$ ssh -L 8080:localhost:8080 ubuntu@i-03e0603c20262c7b8
+```
+
+Once logged in, run `docker start geoserver` to start geoserver if it isn't running yet.
+
+Then, thanks to the SSH port-forwarding above, GeoServer running on on AWS EC2 may be accessed from the local computer at http://localhost:8080/geoserver
