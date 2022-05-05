@@ -94,6 +94,27 @@ Thinking of ways to attach geometries
 
 ### Thursday May 5 ###
 
+Anthony \
+Fixing consequences.py - issue with numpy multiplication
+
+Damon \ 
+5k hexbin added to scenario maps - vector tiles in leaflet
+updating github actions for geopackages
+looking into gh actions changing "hexbin" to "hexgrid"
+
+Will \ 
+fixed "hexbin" to "hexgrid" changes in v1.4.1 build 
+model-factory opendrr-api PR
+Heard back from Charles - links fixed in FGP 
+
+Joost \ 
+Getting revised pygeoapi config
+
+Drew \ 
+Working with Phil E. on Riskprofiler access
+HR and resource planning for next fiscal 
+Planning to bring Finance Canada into Kibana - Phil L to reach out to interested parties
+
 ### Tuesday May 10 ###
 
 
