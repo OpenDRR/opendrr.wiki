@@ -63,3 +63,7 @@ $ ssh -L 8080:localhost:8080 ubuntu@i-03e0603c20262c7b8
 Once logged in, run `docker start geoserver` to start geoserver if it isn't running yet.
 
 Then, thanks to the SSH port-forwarding above, GeoServer running on on AWS EC2 may be accessed from the local computer at http://localhost:8080/geoserver
+
+***
+
+See [More Notes on Vector Tiles with GeoServer](https://github.com/OpenDRR/confidential/wiki/More-Notes-on-Vector-Tiles-with-GeoServer) for more draft notes.
