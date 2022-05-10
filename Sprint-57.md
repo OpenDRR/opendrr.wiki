@@ -117,6 +117,27 @@ Planning to bring Finance Canada into Kibana - Phil L to reach out to interested
 
 ### Tuesday May 10 ###
 
+Anthony \ 
+Started working on deploying H7 wordpress updates (May 6) 
+Helping Jeremy troubleshoot OpenQuake runs on EC2
+Looking into optimizing OQ calcs with multi-processing
+
+Damon \ 
+Finished 5km tiles shakemaps vector tiles
+     - Added to S3
+     - Added to Github pages
+Getting caught up github actions
+
+Will \ 
+Working on updates to v1.4.1 model-factory - PR merged
+Tiegan/Phil meeting - different project - 
+Approved hexbin--> hexgrid - geopackages generated
+opendrr-api PR in progress v1.4.1 - merge conflict - Anthony to help
+
+Drew \ 
+Ran test build on my system v1.4.1 - 
+Arash getting everything
+QA script 
 
 
 
