@@ -1,0 +1,94 @@
+### Due by May 26, 2022 (Review on May 26)
+
+
+## Sprint Goals:
+
+Load v1.4.1 ES indices into prod ES environment and update ES Aliases (Drew) 
+                  
+v1.4.2 updates (Will)
+   * PSRA Canada aggregations and attach geometries
+
+* Publish FGP records (Joost) - waiting on Charles  
+  * [x] Send revised data files and MXD's to FGP (Will, Phil)                                
+    * [x] Physical Exposure                                                                
+    * [x] Social Fabric - Will sent on Feb 11                                               
+    * [ ] PSRA - waiting on v1.4.1                                 > sprint 58
+    * [x] DSRA 1KM, 5KM, 25KM 
+  * [ ] Review revised FGP data layers (Murray, Phil, Tiegan, Joost, Will)             
+    * [x] Physical Exposure
+    * [x] Social Fabric
+    * [ ] PSRA 
+    * [x] DSRA
+  * [ ] Prep legend files (MXD's) for FGP data [See issue](https://github.com/OpenDRR/data/issues/24)
+    * [x] Physical Exposure
+    * [x] Social Fabric
+    * [ ] PSRA
+    * [x] DSRA (Carol)
+  * Update API endpoints to prod in FGP metadata - Joost
+  * Update API endpoints in Downloads Repo - Damon
+
+* Security Documentation (Joost) > Sprint 58/59
+    * FGP CSV document
+
+* RiskProfiler QA/QC script (Drew) > Sprint 58
+   [ ] Inquire about internal quality controllers
+   [ ] Integrate Lighthouse check
+   [ ] Investigate WCAG Compliance 
+   [ ] Link-checker in gh-actions
+
+* Move riskprofiler-cms code,issues,content etc. to riskprofiler (Anthony) > Sprint 58
+
+* DSRA Dashboards in Kibana (Drew, Damon)
+  * [x] onboard finance Canada - waiting for prod environment - Drew
+  * [ ] create index alias in Kibana Prod - Drew/Damon
+  * [ ] create user accounts for Finance Canada 
+  * [ ] load Kibana saved objects - Arash
+
+* Beta.Riskprofiler.ca in Prod (Drew Arash) 
+
+
+* Review remaining translations (Drew, Joost, Phil)
+
+* GPKG generation via GitHub Actions for release assets opendrr-api (Damon, Anthony) > sprint 58
+  * Blocked by diskspace limits on GitHub Actions - Stack need to be optimized for disk usage - Anthony
+
+* Use of ~XZ-compressed repos~ XZ- or Zstd-compressed release assets to reduce Git LFS data storage and bandwidth usage (Anthony) > sprint 58
+
+* Fully automate riskprofiler static website generation in Docker Wordpress instance (Anthony) 90% done > sprint 58
+  * [x] March 30 version - deployed on beta.riskprofiler.ca
+  * [ ] May 11 version - deployed
+  * [ ] Document deployment process 
+
+* Generate layer tiles (Joost, Damon, Anthony) - Done with SAUID, all but one CSD done, will work on hex bin layers next.
+  * [ ] redo 5km shakemap as "hexgrid" replace "hexbin" webmercator & 4326  (Damon, Anthony)       > sprint 58
+  * [ ] add PSRA P/T aggregation levels *blocked by no geometry*            (Damon, Anthony, Will) > sprint 58
+        * Create Vector/Image Tile of aggregated contents/structural/non-structural for 500yr loss for each P/T
+
+  * [ ] Generate missing Val-des-bois tiles *all* zoom > 4 northern assets  (Damon)                > sprint 58
+  * [ ] PSRA at CSD & SAUID aggregation *waiting on Phil E. re:preference*  (Damon, Anthony)       > sprint 58
+  * [ ] Automate vector tiles for DSRA scenarios                            (Damon, Anthony)       > sprint 58
+  * [ ] Automate vector tile backup on github                               (Anthony)              > sprint 58  
+
+* [ ] Create 3857 Hexgrid geometries                                        (Will)                 > sprint 58
+
+* [ ] Document on GitHub EC2 deployment procedure for Openquake runs (Anthony)       > sprint 58
+
+
+
+## Demos:
+GeoServer REST automation (Drew)
+RiskProfiler Beta Deployment - New H7 updates into github pages (Anthony) > sprint 58
+Update on GPKG       (Damon) > sprint 58
+***
+
+
+## Scrum Notes:
+
+### Tuesday May 17 ###
+
+### Thursday May 19 ###
+
+### Tuesday May 24 ###
+
+
+
