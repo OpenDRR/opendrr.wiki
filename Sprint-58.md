@@ -85,6 +85,27 @@ Update on GPKG       (Damon) > sprint 58
 ## Scrum Notes:
 
 ### Tuesday May 17 ###
+Damon 
+- vector tyling
+- PSRA github action updated to match folder structure in repo - still blocked by github filesize
+- investigating val-des-bois cutoff 
+
+Will 
+- started on new views for canada wide agg
+- Conversation with Phil/Tiegan on FGP PSRA visualization - AAL metrics or EQ Risk index ranking
+- Starting on 3857 hexgrids 
+
+Anthony 
+- Documentation - experimenting with uploading vector tiles on github
+                - Deploying spot instances
+- Looking into geopackage generation - examining add_data.sh for optimization
+
+Joost
+- Added issue to riskprofiler
+
+Drew 
+- Script to create ES alias
+- Generated RiskProfiler issues with Tiegan
 
 ### Thursday May 19 ###
 
