@@ -108,6 +108,20 @@ Drew
 - Generated RiskProfiler issues with Tiegan
 
 ### Thursday May 19 ###
+Damon
+- Continue vector tiling 1km/5km
+- Found issue with hex clipping, due to scenario extents
+- Suggest changing extents to CSD
+
+Anthony
+- Helping Jeremy setting up AWS spot instances
+- Continue learning tiling/geoserver
+- Troubleshooting inconsistencies between h7 riskprofiler and beta riskprofiler
+
+Will
+- Continue working on canada-wide agg (50,100,250,500,1000,2500 year) in new branches, will need to pull/rebase? new updates from drew's PR on opendrr-master for versioning ES index
+- Continue work on psra FGP prep
+- Didn't start on 3857 yet
 
 ### Tuesday May 24 ###
 
