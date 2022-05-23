@@ -149,6 +149,21 @@ $ docker start geoserver
         -rw-r----- 1 geoserveruser geoserverusers       188 May 11 20:19 workspace.xml
         ```
 
+1. In GeoServer, go to Stores > Add new Store, then:
+    1. On "New data source" page, under Vector Data Sources, pick GeoPackage
+    1. On "New Vector Data Source" page:
+        1. Under "Basic Store Info":
+            1. ensure "OpenDRR" is selected as the Workspace;
+            1. fill "Data Source Name" with whatever you want (e.g. "Canada_Boundary")
+        1. Under "Connection Parameters":
+            1. click on "Browse..." to the right of the "database *" field,
+               go to the same directory as above (workspaces > OpenDRR), and choose e.g. Geometry_CANADA.gpkg,
+               which would result in the value of `file:workspaces/OpenDRR/Geometry_CANADA.gpkg`
+        1. You can just ignore the passwd.
+        1. Click "Save"
+
+
+
 ## GeoServer AWS EC2 instance
 
 Start the EC2 instance (if it is stopped):
