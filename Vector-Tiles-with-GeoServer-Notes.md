@@ -45,6 +45,110 @@ $ docker start geoserver
     chmod -R 755 mapbox-tile-leaflet
     ```
 
+## Notes from Joost’s demo on May 3, 2022:
+
+1. Add new workspace.
+    * Can work without a workspace, but a workspace to keep things compartmentalized and is recommended
+    * Don't worry about enabling any of the stuff (services, etc.)
+
+1. Upload data (whatever dataset) into the directory
+    * For DSRA, see OpenDRR/earthquake-scenarios repo, either in release assets,
+      or in FINISHED/geopackages/dsra_acm7p0_georgiastraitfault_indicators_csd.gpkg (stored in Git LFS)
+    * For Docker, Look at Joost’s notes above:
+        ```console
+        docker cp dsra_acm7p0_georgiastraitfault_indicators_s.gpkg \
+            geoserver:/opt/geoserver/data_dir/workspaces/OpenDRR/dsra_acm7p0_georgiastraitfault_indicators_s.gpkg
+        ```
+
+1. Check the files are indeed in there:
+    * If using Docker Desktop, click on the CLI button, which will run `docker exec -it geoserver /bin/sh` automatically.
+        * Convenient, but /bin/sh points to /bin/dash which does not support command-line completion.
+    * Run `docker exec -it geoserver /bin/bash` manually instead (from Windows PowerShell, macOS Terminal, etc.) for command-line completion.
+    * Inside the kartoza/docker-geoserver container:
+        ```console
+        $ docker exec -it geoserver /bin/bash
+         _  __          _                  ____             _                ____           ____                           
+        | |/ /__ _ _ __| |_ ___ ______ _  |  _ \  ___   ___| | _____ _ __   / ___| ___  ___/ ___|  ___ _ ____   _____ _ __ 
+        | ' // _` | '__| __/ _ \_  / _` | | | | |/ _ \ / __| |/ / _ \ '__| | |  _ / _ \/ _ \___ \ / _ \ '__\ \ / / _ \ '__|
+        | . \ (_| | |  | || (_) / / (_| | | |_| | (_) | (__|   <  __/ |    | |_| |  __/ (_) |__) |  __/ |   \ V /  __/ |   
+        |_|\_\__,_|_|   \__\___/___\__,_| |____/ \___/ \___|_|\_\___|_|     \____|\___|\___/____/ \___|_|    \_/ \___|_|   
+                                                                                                                           
+        geoserveruser@75d15ea62ded:/geoserver$ ls -l
+        total 0
+        geoserveruser@75d15ea62ded:/geoserver$ ls
+        geoserveruser@75d15ea62ded:/geoserver$ cd /opt
+        geoserveruser@75d15ea62ded:/opt$ ls -l
+        total 20
+        drwxr-xr-x 1 geoserveruser geoserverusers 4096 Jan 26 06:57 fonts
+        drwxr-xr-x 1 geoserveruser geoserverusers 4096 Jan 26 06:57 footprints_dir
+        drwxr-xr-x 1 root          root           4096 Jan 26 06:57 geoserver
+        drwxr-xr-x 7 root          root           4096 Feb  6 18:51 libjpeg-turbo
+        geoserveruser@75d15ea62ded:/opt$ cd geoserver/
+        geoserveruser@75d15ea62ded:/opt/geoserver$ ls -l
+        total 8
+        drwxr-xr-x 1 geoserveruser geoserverusers 4096 May 21 09:56 data_dir
+        geoserveruser@75d15ea62ded:/opt/geoserver$ cd data_dir
+        geoserveruser@75d15ea62ded:/opt/geoserver/data_dir$ ls -l
+        total 72
+        -rw-r--r-- 1 geoserveruser geoserverusers  134 Apr  6 19:38 controlflow.properties
+        drwxr-x--- 2 geoserveruser geoserverusers 4096 Apr  6 19:38 csw
+        -rw-r----- 1 geoserveruser geoserverusers 2910 May 21 09:56 global.xml
+        drwxr-xr-x 1 geoserveruser geoserverusers 4096 May 21 01:20 gwc
+        -rw-r----- 1 geoserveruser geoserverusers 1597 Apr  6 19:38 gwc-gs.xml
+        drwxr-x--- 2 geoserveruser geoserverusers 4096 May 20 19:11 gwc-layers
+        drwxr-x--- 2 geoserveruser geoserverusers 4096 Apr  6 19:38 inspire
+        -rw-r----- 1 geoserveruser geoserverusers  147 May 20 23:29 logging.xml
+        drwxr-xr-x 2 geoserveruser geoserverusers 4096 May 20 23:29 logs
+        drwxr-xr-x 3 geoserveruser geoserverusers 4096 Apr  6 19:38 monitoring
+        drwxr-x--- 2 geoserveruser geoserverusers 4096 Apr  6 19:38 printing
+        drwxr-xr-x 8 geoserveruser geoserverusers 4096 May 20 19:11 security
+        drwxr-x--- 2 geoserveruser geoserverusers 4096 Apr  6 19:38 styles
+        drwxr-x--- 3 geoserveruser geoserverusers 4096 Apr  6 19:38 temp
+        drwxr-x--- 2 geoserveruser geoserverusers 4096 Apr  6 19:38 tmp
+        drwxr-xr-x 2 geoserveruser geoserverusers 4096 Apr  6 19:38 user_projections
+        drwxr-x--- 3 geoserveruser geoserverusers 4096 May 11 20:19 workspaces
+        -rw-r----- 1 geoserveruser geoserverusers 1745 Apr  6 19:38 wps.xml
+        geoserveruser@75d15ea62ded:/opt/geoserver/data_dir$ cd workspaces
+        geoserveruser@75d15ea62ded:/opt/geoserver/data_dir/workspaces$ ls -l
+        total 8
+        drwxr-x--- 14 geoserveruser geoserverusers 4096 May 20 19:10 OpenDRR
+        -rw-r-----  1 geoserveruser geoserverusers  188 May 11 20:19 default.xml
+        geoserveruser@75d15ea62ded:/opt/geoserver/data_dir/workspaces$ cd OpenDRR
+        geoserveruser@75d15ea62ded:/opt/geoserver/data_dir/workspaces/OpenDRR$ ls -l
+        total 1395508
+        -rw-rw-r-- 1 geoserveruser           1000   3158016 May  6 17:00 dsra_acm7p0_georgiastraitfault_indicators_csd.gpkg
+        drwxr-x--- 3 geoserveruser geoserverusers      4096 May 19 21:55 dsra_acm7p0_georgiastraitfault_shakemap_hexgrid_1km
+        -rw-rw-r-- 1 geoserveruser           1000  81776640 May  6 17:02 dsra_acm7p0_georgiastraitfault_shakemap_hexgrid_1km.gpkg
+        drwxr-x--- 3 geoserveruser geoserverusers      4096 May 19 18:29 dsra_acm7p0_georgiastraitfault_shakemap_hexgrid_5km
+        -rw-rw-r-- 1 geoserveruser           1000   8028160 May  6 17:04 dsra_acm7p0_georgiastraitfault_shakemap_hexgrid_5km.gpkg
+        -rw-rw-r-- 1 geoserveruser           1000   2998272 May  6 17:00 dsra_acm7p3_leechriverfullfault_indicators_csd.gpkg
+        drwxr-x--- 3 geoserveruser geoserverusers      4096 May 20 19:04 dsra_acm7p3_leechriverfullfault_shakemap_hexgrid_1km
+        -rw-rw-r-- 1 geoserveruser           1000  61460480 May  6 17:02 dsra_acm7p3_leechriverfullfault_shakemap_hexgrid_1km.gpkg
+        drwxr-x--- 3 geoserveruser geoserverusers      4096 May 19 19:56 dsra_acm7p3_leechriverfullfault_shakemap_hexgrid_5km
+        -rw-rw-r-- 1 geoserveruser           1000   6807552 May  6 17:04 dsra_acm7p3_leechriverfullfault_shakemap_hexgrid_5km.gpkg
+        -rw-rw-r-- 1 geoserveruser           1000   3067904 May  6 17:00 dsra_idm7p1_sidney_indicators_csd.gpkg
+        drwxr-x--- 3 geoserveruser geoserverusers      4096 May 20 19:08 dsra_idm7p1_sidney_shakemap_hexgrid_1km
+        -rw-rw-r-- 1 geoserveruser           1000  65261568 May  6 17:02 dsra_idm7p1_sidney_shakemap_hexgrid_1km.gpkg
+        drwxr-x--- 3 geoserveruser geoserverusers      4096 May 19 19:15 dsra_idm7p1_sidney_shakemap_hexgrid_5km
+        -rw-rw-r-- 1 geoserveruser           1000   6828032 May  6 17:04 dsra_idm7p1_sidney_shakemap_hexgrid_5km.gpkg
+        -rw-rw-r-- 1 geoserveruser           1000   6959104 May  6 17:01 dsra_scm7p5_valdesbois_indicators_csd.gpkg
+        drwxr-x--- 3 geoserveruser geoserverusers      4096 May 20 19:10 dsra_scm7p5_valdesbois_shakemap_hexgrid_1km
+        -rw-rw-r-- 1 geoserveruser           1000 215785472 May  6 17:03 dsra_scm7p5_valdesbois_shakemap_hexgrid_1km.gpkg
+        drwxr-x--- 3 geoserveruser geoserverusers      4096 May 19 19:21 dsra_scm7p5_valdesbois_shakemap_hexgrid_5km
+        -rw-rw-r-- 1 geoserveruser           1000  14761984 May  6 17:04 dsra_scm7p5_valdesbois_shakemap_hexgrid_5km.gpkg
+        -rw-rw-r-- 1 geoserveruser           1000   5013504 May  6 17:00 dsra_sim9p0_cascadiainterfacebestfault_indicators_csd.gpkg
+        drwxr-x--- 3 geoserveruser geoserverusers      4096 May 20 19:11 dsra_sim9p0_cascadiainterfacebestfault_shakemap_hexgrid_1km
+        -rw-rw-r-- 1 geoserveruser           1000 263675904 May  6 17:02 dsra_sim9p0_cascadiainterfacebestfault_shakemap_hexgrid_1km.gpkg
+        drwxr-x--- 3 geoserveruser geoserverusers      4096 May 19 20:58 dsra_sim9p0_cascadiainterfacebestfault_shakemap_hexgrid_5km
+        -rw-rw-r-- 1 geoserveruser           1000  20471808 May  6 17:04 dsra_sim9p0_cascadiainterfacebestfault_shakemap_hexgrid_5km.gpkg
+        -rw-r----- 1 geoserveruser geoserverusers       165 May 11 20:19 namespace.xml
+        drwxr-x--- 3 geoserveruser geoserverusers      4096 May 19 17:15 psra_indicators_csd
+        -rw-rw-r-- 1 geoserveruser           1000  33619968 May  6 17:48 psra_indicators_csd.gpkg
+        drwxr-x--- 3 geoserveruser geoserverusers      4096 May 19 19:31 psra_indicators_s
+        -rw-rw-r-- 1 geoserveruser           1000 629260288 May  6 17:48 psra_indicators_s.gpkg
+        -rw-r----- 1 geoserveruser geoserverusers       188 May 11 20:19 workspace.xml
+        ```
+
 ## GeoServer AWS EC2 instance
 
 Start the EC2 instance (if it is stopped):
