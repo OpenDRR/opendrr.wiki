@@ -125,5 +125,29 @@ Will
 
 ### Tuesday May 24 ###
 
+Anthony
+- Working with Damon on GeoServer Tile generation - backend
+- finished most tile sets except psra indicators
+- starting new spot instance
+- issue with spot instances starting on their own
 
+Damon
+- Vector tiles generation 5k 1km scenario done SAUID 
 
+Joost
+- working on FGP/CCMEO 
+- Will start on security documentation
+- Updates on H7 
+
+Will
+- v1.4.2 changes - done in branch. Waiting on PR in master
+- Bug in hexgrid geoms fixed 
+- finished mocking up PSRA layers in FGP - meeting with Phil/Tiegan - will demo
+- Microzonation work
+- Will start on testing 3857 grid 
+
+Drew
+- Meet with Phil re:translation
+- working with arash on index mapping bug
+- demo to finance canada tomorrow 
+- 
