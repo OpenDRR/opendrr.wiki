@@ -186,3 +186,52 @@ Then, thanks to the SSH port-forwarding above, GeoServer running on on AWS EC2 m
 ***
 
 See [More Notes on Vector Tiles with GeoServer](https://github.com/OpenDRR/confidential/wiki/More-Notes-on-Vector-Tiles-with-GeoServer) for more draft notes.
+
+
+## Compressing/archiving the vector tiles for distribution
+
+### To include all files, even empty (zero-byte) ones:
+
+### To include just non-empty files:
+
+```bash
+for i in OpenDRR_psra_indicators_csd; do
+    time find $i -type f \! -empty \
+        | env XZ_OPT="-9vv -T0" eatmydata tar --owner=1000 --group=1000 --transform="s/^OpenDRR_//" -caf /data/tmp/${i#OpenDRR_}.NOEMPTY.tar.xz -T -
+done
+```
+
+where:
+
+* `--owner=1000 --group=1000` is optional: sets the UID and GID that happens to be ubuntu/ubuntu on Ubuntu.
+* `--transform="s/^OpenDRR_//"` and `${i#OpenDRR_}` both remove the `OpenDRR_` prefix (which is the workspace name appended to the layer by GeoServer)
+* `-T -` means reading the file list from stdin
+
+### Time logs
+
+```console
+$ for i in ?sra_*; do echo $i; time eatmydata find $i -type f \! -empty | tar -I 'xz -9vv -T0' -cf /data/FINISHED/no-empty/$i.NOEMPTY.tar.xz -T -; done                                      
+psra_indicators_csd                                            
+xz: Filter chain: --lzma2=dict=64MiB,lc=3,lp=0,pb=2,mode=normal,nice=64,mf=bt4,depth=0                                        
+xz: Using up to 16 threads.                                    
+xz: 19986 MiB of memory is required. The limiter is disabled.                                                                 
+xz: Decompression will need 65 MiB of memory.                  
+  100 %        512.9 MiB / 70.3 GiB = 0.007   6.2 MiB/s    3:14:15                                                            
+
+real    194m15.825s                                            
+user    100m47.036s                                            
+sys     25m39.977s
+```
+
+ZIP:
+
+```console
+$ for i in psra_indicators_csd; do echo $i; time find $i -type f \! -empty | eatmydata zip -9v /data/FINISHED/no-empty/$i.NOEMPTY.zip -@; done
+...
+  adding: psra_indicators_csd/EPSG_4326/6/31/5.pbf      (in=9387) (out=5939) (deflated 37%)
+total bytes=58784524793, compressed=28246126104 -> 52% savings
+
+real    251m23.305s
+user    42m29.416s
+sys     24m44.965s
+```
