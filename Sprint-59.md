@@ -91,7 +91,12 @@ Lighthouse check and WCAG Compliance: RiskProfler - Drew
 ## Scrum Notes:
 
 ### Tuesday May 31 ###
-
+Anthony - experimenting hosting vector tiles on Github
+Joost   - updating leaflet sample application, noticeed geotile grid aggregation still works
+Damon   - tying up loose ends, intro linux learning
+Will    - Heard back from Charles, PSRA updated in FGP, maybe ready to go live later this week
+        - generating hexgrid 900913 geopackages
+Drew    - Joost demo pygeoapi yml generation
 
 ### Thursday June 2 ###
 
