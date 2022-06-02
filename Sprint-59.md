@@ -99,6 +99,15 @@ Will    - Heard back from Charles, PSRA updated in FGP, maybe ready to go live l
 Drew    - Joost demo pygeoapi yml generation
 
 ### Thursday June 2 ###
+Joost   - New Build of PyGeoApi with openapi json cache - build failing 
+Damon   - Test tiles, loading properly
+Will    - 1.4.2 model-factory merged, opendrr-api PR
+        - working through 900913 hexgrids
+        - FGP for PSRA good to go 
+Anthony - Worked with Arash for PSRA indicator vector tiles
+Drew    - Fixing Kibana Dashboards
+        - H7 Contract Milestones
+        - H7 questions about API 
 
 
 ### Tuesday June 7 ###
