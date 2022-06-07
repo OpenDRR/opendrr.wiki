@@ -111,5 +111,18 @@ Drew    - Fixing Kibana Dashboards
 
 
 ### Tuesday June 7 ###
+Anthony - No updates
+Damon - No updates
+Will - Hexgrid 900913 96 hours to clip
+       - Continue with tables attached to haxgrids
+	   - Feedback from FGP
+	   - Another PSRA revision - EQ Index calculations
+	   - 
+Joost - FGP for DSRA 
+           - 2 scenarios rejected
+		   - FGPS records for NHSL 
+Drew - onboarded DFC - credentials out
+          - New credentials issued for Nicky
+		  - Presenting to GEM steering committee today Kibana dashboards
 
 
