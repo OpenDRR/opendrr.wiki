@@ -216,21 +216,22 @@ for i in OpenDRR_*/*; do
 done | tee /data/tmp/nonempty-stats.txt
 ```
 
-```
-dsra_acm7p0_georgiastraitfault_shakemap_hexgrid_1km/EPSG_4326:  368726  679945  54.229%
-dsra_acm7p0_georgiastraitfault_shakemap_hexgrid_1km/EPSG_900913:        147566  270854  54.482%
-dsra_acm7p3_leechriverfullfault_shakemap_hexgrid_1km/EPSG_4326: 274414  644036  42.608%
-dsra_acm7p3_leechriverfullfault_shakemap_hexgrid_1km/EPSG_900913:       109110  255926  42.633%
-dsra_idm7p1_sidney_shakemap_hexgrid_1km/EPSG_4326:      293300  651338  45.030%
-dsra_idm7p1_sidney_shakemap_hexgrid_1km/EPSG_900913:    116731  258881  45.091%
-dsra_scm7p5_valdesbois_shakemap_hexgrid_1km/EPSG_4326:  989690  2650210 37.344%
-dsra_scm7p5_valdesbois_shakemap_hexgrid_1km/EPSG_900913:        371041  1012006 36.664%
-dsra_sim9p0_cascadiainterfacebestfault_shakemap_hexgrid_1km/EPSG_4326:  1210119 3234668 37.411%
-dsra_sim9p0_cascadiainterfacebestfault_shakemap_hexgrid_1km/EPSG_900913:        515937  1395935 36.960%
-psra_indicators_csd/EPSG_4326:  12920124        40508757        31.895%
-psra_indicators_csd/EPSG_900913:        7929562 28162150        28.157%
-psra_indicators_s/EPSG_4326:    939041  39844423        2.357%
-psra_indicators_s/EPSG_900913:  451787  25104295        1.800%
+| Vector tiles directory | non-empty PBF files | all PBF files | % non-empty |
+| ---------------------- | ------------------- | ------------- | ----------- | 
+| dsra_acm7p0_georgiastraitfault_shakemap_hexgrid_1km/EPSG_4326 | 368726 | 679945 | 54.229% |
+| dsra_acm7p0_georgiastraitfault_shakemap_hexgrid_1km/EPSG_900913 |       147566 | 270854 | 54.482% |
+| dsra_acm7p3_leechriverfullfault_shakemap_hexgrid_1km/EPSG_4326 | 274414 | 644036 | 42.608% |
+| dsra_acm7p3_leechriverfullfault_shakemap_hexgrid_1km/EPSG_900913 |       109110 | 255926 | 42.633% |
+| dsra_idm7p1_sidney_shakemap_hexgrid_1km/EPSG_4326 |       293300 | 651338 | 45.030% |
+| dsra_idm7p1_sidney_shakemap_hexgrid_1km/EPSG_900913 |     116731 | 258881 | 45.091% |
+| dsra_scm7p5_valdesbois_shakemap_hexgrid_1km/EPSG_4326 |   989690 | 2650210 | 37.344% |
+| dsra_scm7p5_valdesbois_shakemap_hexgrid_1km/EPSG_900913 |         371041 | 1012006 | 36.664% |
+| dsra_sim9p0_cascadiainterfacebestfault_shakemap_hexgrid_1km/EPSG_4326 |   1210119 | 3234668 | 37.411% |
+| dsra_sim9p0_cascadiainterfacebestfault_shakemap_hexgrid_1km/EPSG_900913 |         515937 | 1395935 | 36.960% |
+| psra_indicators_csd/EPSG_4326 |   12920124 |       40508757 |       31.895% |
+| psra_indicators_csd/EPSG_900913 |         7929562 | 28162150 |       28.157% |
+| psra_indicators_s/EPSG_4326 |     939041 | 39844423 |        2.357% |
+| psra_indicators_s/EPSG_900913 |   451787 | 25104295 |       1.800% |
 ```
 
 This can also be used as one way to make sure the vector tiles are actually completely generated.  (E.g., the percentages for EPSG_4326 and EPSG_900913 should not differ too much.)
