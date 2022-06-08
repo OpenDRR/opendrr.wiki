@@ -232,9 +232,8 @@ done | tee /data/tmp/nonempty-stats.txt
 | psra_indicators_csd/EPSG_900913 |         7929562 | 28162150 |       28.157% |
 | psra_indicators_s/EPSG_4326 |     939041 | 39844423 |        2.357% |
 | psra_indicators_s/EPSG_900913 |   451787 | 25104295 |       1.800% |
-```
 
-This can also be used as one way to make sure the vector tiles are actually completely generated.  (E.g., the percentages for EPSG_4326 and EPSG_900913 should not differ too much.)
+This can also be used as a quick check to see the vector tiles are actually completely generated.  (E.g., the percentages for EPSG_4326 and EPSG_900913 should not differ too much.)
 
 ### Time logs
 
