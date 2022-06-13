@@ -6,11 +6,11 @@
 
 ## Risk Profiler # 
 * RiskProfiler QA/QC script (Drew) > Sprint 59
-   [x] Inquire about internal quality controllers  - Carol
-   [ ] Integrate Lighthouse check  > Sprint 59     - Drew  > Sprint 60
-   [ ] Investigate WCAG Compliance > Sprint 59     - Drew  > Sprint 60
-       NRCan has an internal resource - Joost
-   [ ] Link-checker in gh-actions  > Sprint 59     - Drew  > Sprint 60
+   - [x] Inquire about internal quality controllers  - Carol
+   - [ ] Integrate Lighthouse check  > Sprint 59     - Drew  > Sprint 60
+   - [ ] Investigate WCAG Compliance > Sprint 59     - Drew  > Sprint 60
+       *  NRCan has an internal resource - Joost
+   - [ ] Link-checker in gh-actions  > Sprint 59     - Drew  > Sprint 60
 
 * Add RiskProfiler Version number to website footer - (Anthony/Phil E.) > Sprint 60
 
@@ -86,9 +86,9 @@ Contract for pygeoapi versioning (Drew/Joost) > Sprint 60
 ## Demos:
 
 ***
-PSRA Revisions for FGP Layeras                    - Will    
-Github storage of large vector tiles              - Anthony > sprint 60
-Lighthouse check and WCAG Compliance: RiskProfler - Drew    > sprint 60
+* PSRA Revisions for FGP Layeras                    - Will    
+* Github storage of large vector tiles              - Anthony > sprint 60
+* Lighthouse check and WCAG Compliance: RiskProfler - Drew    > sprint 60
 ***
 
 ## Scrum Notes:
