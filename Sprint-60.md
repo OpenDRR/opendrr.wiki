@@ -97,43 +97,21 @@
 
 ## Scrum Notes:
 
-### Tuesday May 31 ###
+### Tuesday June 14 ###
+Will - repairing hexgrids, starting on 1km 
+     - ex PSRA/DSRA build
+     - postgres conference
 
-* Anthony - experimenting hosting vector tiles on GitHub
-* Joost   - updating leaflet sample application, noticed geotile grid aggregation still works
-* Damon   - tying up loose ends, intro Linux learning
-* Will    -
-  - Heard back from Charles, PSRA updated in FGP, maybe ready to go live later this week
-  - generating hexgrid 900913 geopackages
-* Drew    - Joost demo pygeoapi yml generation
+Damon - starting P/T tiling
+      - out of office on Thursday
 
-### Thursday June 2 ###
+Anthony - Cleaning AWS EC2 
+        - experimenting with Go disk usage utils
+        - Experimenting with R5A
+        - Starting on add_data.sh 
 
-* Joost   - New Build of pygeoapi with openapi json cache - build failing 
-* Damon   - Test tiles, loading properly
-* Will
-    - 1.4.2 model-factory merged, opendrr-api PR
-    - working through 900913 hexgrids
-    - FGP for PSRA good to go 
-* Anthony - Worked with Arash for PSRA indicator vector tiles
-* Drew
-    - Fixing Kibana Dashboards
-    - H7 Contract Milestones
-    - H7 questions about API 
-
-### Tuesday June 7 ###
-
-* Anthony - No updates
-* Damon - No updates
-* Will
-    - Hexgrid 900913 96 hours to clip
-    - Continue with tables attached to haxgrids
-    - Feedback from FGP
-    - Another PSRA revision - EQ Index calculations
-* Joost - FGP for DSRA 
-    - 2 scenarios rejected
-    - FGPS records for NHSL 
-* Drew
-    - onboarded DFC - credentials out
-    - New credentials issued for Nicky
-    - Presenting to GEM steering committee today Kibana dashboards
+Drew - Tweaking AWS cli script for stack build
+     - AWS password expired
+     - Meeting with EMS team 
+     - Still waiting on Finance Canada
+     - Building v1.4.2 locally
