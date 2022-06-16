@@ -1,10 +1,9 @@
-### Due by June 9, 2022 (Review on June 9)
-
+### Starts May 30, 2022; Due by June 9, 2022 (Review on June 9)
 
 # Sprint Goals:
 
+## Risk Profiler ##
 
-## Risk Profiler # 
 * RiskProfiler QA/QC script (Drew) > Sprint 59
    - [x] Inquire about internal quality controllers  - Carol
    - [ ] Integrate Lighthouse check  > Sprint 59     - Drew  > Sprint 60
@@ -24,13 +23,13 @@
 
 ## ElasticSearch - Kibana - PostGIS  # 
 
-Load v1.4.1 ES indices into prod ES environment and update ES Aliases (Drew) > Sprint 59
-v1.4.2 updates (Will) > Sprint 59  ** Done **
+* Load v1.4.1 ES indices into prod ES environment and update ES Aliases (Drew) > Sprint 59
+* v1.4.2 updates (Will) > Sprint 59  ** Done **
    * PSRA Canada aggregations and attach geometries  ** Done **
    * Fix to add_data.sh remove xz repos  ** Done **
    * cast loss period to double  ** Done **
-Build AWS CLI script to test opendrr-api docker-compose build and dump db to S3 bucket (Drew) ** Done **
-Contract for pygeoapi versioning (Drew/Joost) > Sprint 60
+* Build AWS CLI script to test opendrr-api docker-compose build and dump db to S3 bucket (Drew) ** Done **
+* Contract for pygeoapi versioning (Drew/Joost) > Sprint 60
 
 * DSRA Dashboards in Kibana (Drew, Damon)
   * [x] onboard finance Canada - waiting for prod environment - Drew
@@ -75,7 +74,8 @@ Contract for pygeoapi versioning (Drew/Joost) > Sprint 60
   * [ ] Create 3857   Hexgrid geometries                                        (Will)                 > backlog
 
 
-## OpenDRR Administrative #
+## OpenDRR Administrative ##
+
 * Security Documentation (Joost) > Sprint 60
     * FGP CSV document
 * Use of ~XZ-compressed repos~ XZ- or Zstd-compressed release assets to reduce Git LFS data storage and bandwidth usage (Anthony) > sprint 60
@@ -85,10 +85,10 @@ Contract for pygeoapi versioning (Drew/Joost) > Sprint 60
 
 ## Demos:
 
-***
 * PSRA Revisions for FGP Layeras                    - Will    
 * Github storage of large vector tiles              - Anthony > sprint 60
 * Lighthouse check and WCAG Compliance: RiskProfler - Drew    > sprint 60
+
 ***
 
 ## Scrum Notes:
