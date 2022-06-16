@@ -115,3 +115,18 @@ Drew - Tweaking AWS cli script for stack build
      - Meeting with EMS team 
      - Still waiting on Finance Canada
      - Building v1.4.2 locally
+
+
+### Thursday June 16 ###
+
+Anthony - Helping Tiegan access "Maisy" EC2 instance
+        - Misc debian work
+
+Will    - Working on new 900913 projections, 1km finished
+        - working on clipped version
+        - increasing the use of 7z compression
+        - working on ex PSRA/DSRA database backup
+
+Drew    - built v1.4.2 database working through populating ES environment
+        - Scheduling DFC workshop for Thursday
+        - H7 Progress meeting - inquiring about WCAG compliance
