@@ -37,7 +37,7 @@
 
 
 * DSRA Dashboards in Kibana (Drew, Damon)
-  * [ ] load v1.4.1 into prod + create aliases + use index templates
+  * [ ] load v1.4.2 into prod + create aliases + use index templates
   * [ ] Build demo PSRA dashboard (Drew)
   * [ ] <abbr title="Department of Finance Canada">DFC</abbr> Kibana Dashboard Workshop, week of June 20 (Investigate training contract with Elastic) (Drew)
 
@@ -130,3 +130,21 @@ Will    - Working on new 900913 projections, 1km finished
 Drew    - built v1.4.2 database working through populating ES environment
         - Scheduling DFC workshop for Thursday
         - H7 Progress meeting - inquiring about WCAG compliance
+
+
+### Tuesday June 21 ###
+
+Damon    - Problems with Geoserver not transferring 4326 tiles
+         - Should be finished by tomorrow
+         
+Anthony  - Started on EQ new scenario document 
+         - EC2 work with Tiegan/Jeremy
+
+Will     - Hazus work
+         - Working on 900913 grids * complete
+         - New repo on boundaries for 900913 gpkgs
+         - 
+
+Drew     - Small PR psra_postgres2es.py - missing version
+         - Loaded v1.4.2 into s3/prod
+         - working on demo dashboard for DFC
