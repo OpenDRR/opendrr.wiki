@@ -1,4 +1,4 @@
-### Due by June 23, 2022 (Review on June 23)
+### Due by June 23, 2022 (Review on June 27)
 
 # Sprint Goals:
 
@@ -18,7 +18,7 @@
 * Review remaining translations (Drew, Joost, Phil)
 
 * Fully automate riskprofiler static website generation in Docker WordPress instance (Anthony)
-  * [ ] Document deployment process
+  * [ ] Document deployment process > Sprint 61
 
 
 ## ElasticSearch - Kibana - PostGIS
@@ -30,9 +30,9 @@
 * Test AWS CLI script to build opendrr-api docker-compose build and dump db to S3 bucket (Anthony/Drew)
 * Contract for pygeoapi versioning (Drew/Joost) > Sprint 60
 
-* Break up add_data.sh
+* Break up add_data.sh ([#214](https://github.com/OpenDRR/opendrr-api/issues/214))
    * break up into PSRA-DSRA dependencies and actual PSRA/DSRA processing
-   * postgis dump for pre-PSRA/DSRA database build (versioned) 
+   * postgis dump for pre-PSRA/DSRA database build (versioned)
    * add config parameters for processing PSRA(true/false) and DSRA(named scenarios)
 
 
@@ -98,53 +98,64 @@
 ## Scrum Notes:
 
 ### Tuesday June 14 ###
-Will - repairing hexgrids, starting on 1km 
-     - ex PSRA/DSRA build
-     - postgres conference
 
-Damon - starting P/T tiling
-      - out of office on Thursday
+Will
+- repairing hexgrids, starting on 1km 
+- ex PSRA/DSRA build
+- postgres conference
 
-Anthony - Cleaning AWS EC2 
-        - experimenting with Go disk usage utils
-        - Experimenting with R5A
-        - Starting on add_data.sh 
+Damon
+- starting P/T tiling
+- out of office on Thursday
 
-Drew - Tweaking AWS cli script for stack build
-     - AWS password expired
-     - Meeting with EMS team 
-     - Still waiting on Finance Canada
-     - Building v1.4.2 locally
+Anthony
+- Cleaning AWS EC2 
+- experimenting with gdu (Go disk usage) utils as a speedy alternative to ncdu
+- Experimenting with R5A
+
+Drew
+- Tweaking AWS cli script for stack build
+- AWS password expired
+- Meeting with EMS team 
+- Still waiting on Finance Canada
+- Building v1.4.2 locally
 
 
 ### Thursday June 16 ###
 
-Anthony - Helping Tiegan access "Maisy" EC2 instance
-        - Misc debian work
+Anthony
+- Gaining access to Tiegan’s "Maisy" EC2 instance
+- Misc Debian work
 
-Will    - Working on new 900913 projections, 1km finished
-        - working on clipped version
-        - increasing the use of 7z compression
-        - working on ex PSRA/DSRA database backup
+Will
+- Working on new 900913 projections, 1km finished
+- working on clipped version
+- increasing the use of 7z compression
+- working on ex PSRA/DSRA database backup
 
-Drew    - built v1.4.2 database working through populating ES environment
-        - Scheduling DFC workshop for Thursday
-        - H7 Progress meeting - inquiring about WCAG compliance
+Drew
+- built v1.4.2 database working through populating ES environment
+- Scheduling DFC workshop for Thursday
+- H7 Progress meeting - inquiring about WCAG compliance
 
 
 ### Tuesday June 21 ###
 
-Damon    - Problems with Geoserver not transferring 4326 tiles
-         - Should be finished by tomorrow
+Damon
+- Problems with GeoServer not transferring 4326 tiles
+- Should be finished by tomorrow
          
-Anthony  - Started on EQ new scenario document 
-         - EC2 work with Tiegan/Jeremy
+Anthony
+- Started on EQ new scenario document 
+- EC2 work with Tiegan/Jeremy
 
-Will     - Hazus work
-         - Working on 900913 grids * complete
-         - New repo on boundaries for 900913 gpkgs
-         - 
+Will
+- Hazus work
+- Working on 900913 grids * complete
+- New repo on boundaries for 900913 gpkgs
+- 
 
-Drew     - Small PR psra_postgres2es.py - missing version
-         - Loaded v1.4.2 into s3/prod
-         - working on demo dashboard for DFC
+Drew
+- Small PR ([#213](https://github.com/OpenDRR/opendrr-api/pull/213)) psra_postgres2es.py - missing version
+- Loaded v1.4.2 into s3/prod
+- working on demo dashboard for DFC
