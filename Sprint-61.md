@@ -1,39 +1,46 @@
-### Due by June 23, 2022 (Review on June 27)
+### Due by Jul 7, 2022 (Review on Jul 7)
 
 # Sprint Goals:
 
 ## RiskProfiler
 
 * RiskProfiler QA/QC script (Drew)
-   - [x] Inquire about internal quality controllers  - Carol
-   - [ ] Integrate Lighthouse check                  - Drew  > Sprint 61
-   - [ ] Investigate WCAG Compliance                 - Drew  > Sprint 61
+   - [ ] Integrate Lighthouse check                          - Drew
+   - [ ] Investigate WCAG Compliance                         - Drew
        *  NRCan has an internal resource - Joost
        *  Waiting on French pages
        *  Run on English Pages
-   - [ ] Link-checker in gh-actions                  - Drew  > Sprint 61
+   - [ ] Link-checker in gh-actions - riskprofiler repo      - Drew/Damon
+   - [ ] Deploy H7 Static Site v2022/06/27                   - Anthony
+   - [ ] Deploy H7 Static Site Final User Engagement version - Anthony 
 
-* Add RiskProfiler Version number to website footer - (Anthony/Phil E.) > **Done** 
+* Phil/Phil/Julie PSRA Meeting on MVP RiskProfiler Visualizations for user engagement
 
 * Move riskprofiler-cms code, issues, content etc. to riskprofiler (Anthony) > backlog Hard deadline before October release
 
-* Review remaining translations (Drew, Joost, Phil) > Sprint 61 
+* Review remaining translations (Drew, Joost, Phil)
 
 * Fully automate riskprofiler static website generation in Docker WordPress instance (Anthony)
-  * [ ] Document deployment process > Sprint 61
+  * [ ] Document deployment process 
+  * [ ] Share with CCMEO 
 
 
 ## ElasticSearch - Kibana - PostGIS
 
-* v1.4.2 - restore from S3 database and es-dump indices  **Done** 
 * v1.4.3 updates (Will) 
-    * Add empty CSDs > Sprint 61
-    * Updates to Seismic Risk index calculations > Sprint 61
+    * Add empty CSDs
+    * Updates to Seismic Risk index calculations
     * 900913 hexgrids (possibly a nice to have - consider push to v1.4.4) 
-* Test AWS CLI script to build opendrr-api docker-compose build and dump db to S3 bucket (Anthony/Drew) > Sprint 61
-* Contract for pygeoapi versioning (Drew/Joost) > Sprint 61
+* Document Required data sets for version/subversion release
+    * ES indices
+    * pygeoapi config
+    * vector tiles
+    * https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
 
-* Break up add_data.sh ([#214](https://github.com/OpenDRR/opendrr-api/issues/214)) > Sprint 61
+* Test AWS CLI script to build opendrr-api docker-compose build and dump db to S3 bucket (Anthony/Drew) > Sprint 62
+* Contract for pygeoapi versioning (Drew/Joost) > Sprint 62
+
+* Break up add_data.sh ([#214](https://github.com/OpenDRR/opendrr-api/issues/214))
    * Determine persistent storage of pre-PSRA/DSRA db dump
    * break up into PSRA-DSRA dependencies and actual PSRA/DSRA processing
    * postgis dump for pre-PSRA/DSRA database build (versioned)
@@ -41,9 +48,7 @@
 
 
 * DSRA Dashboards in Kibana (Drew, Damon)
-  * [ ] load v1.4.2 into prod + create aliases + use index templates **Done**
-  * [ ] Build demo PSRA dashboard (Drew) **Done**
-  * [ ] <abbr title="Department of Finance Canada">DFC</abbr> Kibana Dashboard Workshop, week of June 20 (Investigate training contract with Elastic) (Drew) > Sprint 61
+  * [ ] DFC Kibana Dashboard Workshop, June 30 (Investigate training contract with Elastic) (Drew)
 
 ## Data Dissemination
 
@@ -70,96 +75,52 @@
   * might be able to unblock with changes to add_data.sh
 
 * Generate layer tiles (Joost, Damon, Anthony) - Done with SAUID, all but one CSD done, will work on hex grid layers next.
-  * [x] add PSRA P/T aggregation levels             (Damon, Anthony, Will) *Done*
-        * Create Vector/Image Tile of aggregated contents/structural/non-structural for 500yr loss for each P/T
+  * List of v1.4.2 vector tiles:
+    - expected_loss 
+  * List of v1.4.3 vector tiles:
+    - PSRA aggregations Sauid/CSD hexgrid (at all resolutions) 
+    - 900913 priority (4326 if time remaining)
 
-  * [ ] Automate vector tiles for DSRA scenarios (Possible for 3857, Investigating if possible for 900913 & 4326 (Damon, Anthony)
+  * [ ] Automate vector tiles for DSRA scenarios (Possible for 3857, Investigating if possible for 900913 & 4326 (Damon, Anthony) > Sprint 62
          * document and report bug to [GDAL](https://github.com/OSGeo/gdal)
-  * [ ] Automate vector tile backup on GitHub and serve the vector tiles on GitHub Pages (10GB limit)   (Anthony) > Sprint 61
+  * [ ] Automate vector tile backup on GitHub and serve the vector tiles on GitHub Pages (10GB limit)   (Anthony) > Sprint 62
 
-  * [ ] Create 900913 Hexgrid geometries                                        (Will) *Done*
-  * [ ] Create 3857   Hexgrid geometries                                        (Will) > Sprint 61
+  * [ ] Create 3857   Hexgrid geometries                                        (Will)  > Sprint 62
 
 
 ## OpenDRR Administrative
 
-* Security Documentation (Joost) > Sprint 61 - Nearly Complete
+* Security Documentation (Joost)
     * FGP CSV document
-* Use of ~XZ-compressed repos~ XZ- or Zstd-compressed release assets to reduce Git LFS data storage and bandwidth usage (Anthony) > sprint 62
+* Use of compressed release assets to reduce Git LFS data storage and bandwidth usage (Anthony) > sprint 62
 
-* Document Process for adding new DSRA scenario in earthquake-scenarios Wiki             (Damon, Drew, Will, Anthony) > sprint 61         
+* Document Process for adding new DSRA scenario in earthquake-scenarios Wiki             (Damon, Drew, Will, Anthony) > sprint 62
     * Very early draft started at [earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios](https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios)
 
 ## Demos:
 
-* Changes to add_data.sh                            - Drew  > Sprint 61
-* PSRA Revisions for FGP Layers                     - Will
-* Github storage of large vector tiles              - Anthony
-* Lighthouse check and WCAG Compliance: RiskProfler - Drew  > Sprint 61
+* Changes to add_data.sh                            - Drew
+* New Eq risk index calcs in SQL                    - Will
+* Lighthouse check and WCAG Compliance: RiskProfler - Drew
+* Linkchecker gh actions                            - Damon 
 
 ***
 
 ## Scrum Notes:
 
-### Tuesday June 14 ###
+### Tuesday June 28 ###
+### Tuesday June 28 ###
+Damon - PR in for link-checked action
+      - Starting DSRA documentation 
 
-Will
-- repairing hexgrids, starting on 1km 
-- ex PSRA/DSRA build
-- postgres conference
+Will  - working on v1.4.3 - added missing csds, working on PSRA seis risk index
 
-Damon
-- starting P/T tiling
-- out of office on Thursday
+Anthony - working on static site export, new PSRA page needs fixing
 
-Anthony
-- Cleaning AWS EC2 
-- experimenting with gdu (Go disk usage) utils as a speedy alternative to ncdu
-- Experimenting with R5A
+Drew - HR stuff 
+     - PSRA loss curves query 
 
-Drew
-- Tweaking AWS cli script for stack build
-- AWS password expired
-- Meeting with EMS team 
-- Still waiting on Finance Canada
-- Building v1.4.2 locally
+### Thursday June 30 ###
 
+### Tuesday July 5 ###
 
-### Thursday June 16 ###
-
-Anthony
-- Gaining access to Tiegan’s "Maisy" EC2 instance
-- Misc Debian work
-
-Will
-- Working on new 900913 projections, 1km finished
-- working on clipped version
-- increasing the use of 7z compression
-- working on ex PSRA/DSRA database backup
-
-Drew
-- built v1.4.2 database working through populating ES environment
-- Scheduling DFC workshop for Thursday
-- H7 Progress meeting - inquiring about WCAG compliance
-
-
-### Tuesday June 21 ###
-
-Damon
-- Problems with GeoServer not transferring 4326 tiles
-- Should be finished by tomorrow
-         
-Anthony
-- Started on EQ new scenario document 
-- EC2 work with Tiegan/Jeremy
-
-Will
-- Hazus work
-- Working on 900913 grids * complete
-- New repo on boundaries for 900913 gpkgs
-- 
-
-Drew
-- Small PR ([#213](https://github.com/OpenDRR/opendrr-api/pull/213)) psra_postgres2es.py - missing version
-- Loaded v1.4.2 into s3/prod
-- working on demo dashboard for DFC
