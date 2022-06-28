@@ -109,7 +109,6 @@
 ## Scrum Notes:
 
 ### Tuesday June 28 ###
-### Tuesday June 28 ###
 Damon - PR in for link-checked action
       - Starting DSRA documentation 
 
