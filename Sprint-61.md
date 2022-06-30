@@ -120,6 +120,21 @@ Drew - HR stuff
      - PSRA loss curves query 
 
 ### Thursday June 30 ###
+Damon - Github action - linkchecker ton of dead links
+
+Anthony - finished static site build 
+        - Still waiting on AWS access 
+        - looking into adding static build version number
+
+Will - Working on v1.4.3 started build yesterday
+     - waiting for Phil to get back on specific thresholds 
+     - reviewing TH Canada-srm paper
+
+Drew - Loss curve query
+     - Need to add FSA polygon index
+     - Kibana Workshop with DFC
+     - link checker PRs
+
 
 ### Tuesday July 5 ###
 
