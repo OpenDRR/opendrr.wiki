@@ -138,3 +138,26 @@ Drew - Loss curve query
 
 ### Tuesday July 5 ###
 
+Damon - Vector tile generation action
+
+Anthony - Clean up local files
+
+Will - Revised agg levels for seis risk index
+     - creating v1.4.3 gpkg 
+     - v1.4.3 PR update coming soon
+     - PSRA translations
+
+Joost - security documentation
+
+Drew - review sec doc
+     - FSAs 
+     - reviewing TH paper
+     - HR Misc tasks
+     - Starting QC process with Carol
+     
+
+
+
+
+
+
