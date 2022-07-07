@@ -5,42 +5,42 @@
 ## RiskProfiler
 
 * RiskProfiler QA/QC script (Drew)
-   - [ ] Integrate Lighthouse check                          - Drew
-   - [ ] Investigate WCAG Compliance                         - Drew
+   - [ ] Integrate Lighthouse check                          - Drew   > Sprint 62
+   - [ ] Investigate WCAG Compliance                         - Drew   > Sprint 62
        *  NRCan has an internal resource - Joost
        *  Waiting on French pages
        *  Run on English Pages
-   - [ ] Link-checker in gh-actions - riskprofiler repo      - Drew/Damon
-   - [ ] Deploy H7 Static Site v2022/06/27                   - Anthony
-   - [ ] Deploy H7 Static Site Final User Engagement version - Anthony 
+   - [x] Link-checker in gh-actions - riskprofiler repo      - Drew/Damon **Done**
+   - [x] Deploy H7 Static Site v2022/06/27                   - Anthony    **Done**
+   - [ ] Deploy H7 Static Site Final User Engagement version - Anthony   > Sprint 62
 
-* Phil/Phil/Julie PSRA Meeting on MVP RiskProfiler Visualizations for user engagement
+* Phil/Phil/Julie PSRA Meeting on MVP RiskProfiler Visualizations for user engagement **Done**
 
 * Move riskprofiler-cms code, issues, content etc. to riskprofiler (Anthony) > backlog Hard deadline before October release
 
-* Review remaining translations (Drew, Joost, Phil)
+* Review remaining translations (Drew, Joost, Phil)  > Sprint 62
 
-* Fully automate riskprofiler static website generation in Docker WordPress instance (Anthony)
-  * [ ] Document deployment process 
+* Fully automate riskprofiler static website generation in Docker WordPress instance (Anthony)  > Sprint 62
+  * [ ] Document deployment process  80% complete
   * [ ] Share with CCMEO 
 
 
 ## ElasticSearch - Kibana - PostGIS
 
-* v1.4.3 updates (Will) 
-    * Add empty CSDs
-    * Updates to Seismic Risk index calculations
-    * 900913 hexgrids (possibly a nice to have - consider push to v1.4.4) 
-* Document Required data sets for version/subversion release
+* v1.4.3 updates (Will)                                                    **Done**
+    * Add empty CSDs                                                       **Done**
+    * Updates to Seismic Risk index calculations                           **Done**
+    * 900913 hexgrids (possibly a nice to have - consider push to v1.4.4)  > Sprint 62
+* Document Required data sets for version/subversion release               > Sprint 62
     * ES indices
     * pygeoapi config
     * vector tiles
     * https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
 
 * Test AWS CLI script to build opendrr-api docker-compose build and dump db to S3 bucket (Anthony/Drew) > Sprint 62
-* Contract for pygeoapi versioning (Drew/Joost) > Sprint 62
+* Contract for pygeoapi versioning (Drew/Joost)                                                         > Sprint 62
 
-* Break up add_data.sh ([#214](https://github.com/OpenDRR/opendrr-api/issues/214))
+* Break up add_data.sh ([#214](https://github.com/OpenDRR/opendrr-api/issues/214))                      > Sprint 62
    * Determine persistent storage of pre-PSRA/DSRA db dump
    * break up into PSRA-DSRA dependencies and actual PSRA/DSRA processing
    * postgis dump for pre-PSRA/DSRA database build (versioned)
@@ -48,7 +48,7 @@
 
 
 * DSRA Dashboards in Kibana (Drew, Damon)
-  * [ ] DFC Kibana Dashboard Workshop, June 30 (Investigate training contract with Elastic) (Drew)
+  * [x] DFC Kibana Dashboard Workshop, June 30 (Investigate training contract with Elastic) (Drew)      **Done**
 
 ## Data Dissemination
 
@@ -56,17 +56,17 @@
   * [ ] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure - To be released alongside social fabric
     * [x] Social Fabric     - Will sent on Feb 11
-    * [ ] PSRA              - waiting on changes to seismic risk index         > sprint 61
+    * [ ] PSRA              - waiting on changes to seismic risk index         > sprint 62
     * [x] DSRA 1KM, 5KM, 25KM
   * [ ] Review revised FGP data layers (Murray, Phil, Tiegan, Joost, Will)
     * [x] Physical Exposure
     * [x] Social Fabric - Waiting on release of supporting publication
-    * [ ] PSRA  - waiting on changes to seismic risk index                     > sprint 61
+    * [ ] PSRA  - waiting on changes to seismic risk index                     > sprint 62
     * [x] DSRA
   * [ ] Prep legend files (MXD's) for FGP data [See issue](https://github.com/OpenDRR/data/issues/24)
     * [x] Physical Exposure
     * [x] Social Fabric
-    * [ ] PSRA - French language legends in progress                           > sprint 61
+    * [ ] PSRA - French language legends in progress                           > sprint 62
     * [x] DSRA (Carol)
   * Update API endpoints to prod in FGP metadata - To be released in October - Joost
 
@@ -76,12 +76,12 @@
 
 * Generate layer tiles (Joost, Damon, Anthony) - Done with SAUID, all but one CSD done, will work on hex grid layers next.
   * List of v1.4.2 vector tiles:
-    - expected_loss 
-  * List of v1.4.3 vector tiles:
+    - expected_loss **Done**
+  * List of v1.4.3 vector tiles:                                              > sprint 62
     - PSRA aggregations Sauid/CSD hexgrid (at all resolutions) 
     - 900913 priority (4326 if time remaining)
 
-  * [ ] Automate vector tiles for DSRA scenarios (Possible for 3857, Investigating if possible for 900913 & 4326 (Damon, Anthony) > Sprint 62
+  * [ ] Automate vector tiles for DSRA scenarios (Possible for 3857, Investigating if possible for 900913 & 4326 (Damon, Anthony)                                                                      > Sprint 62
          * document and report bug to [GDAL](https://github.com/OSGeo/gdal)
   * [ ] Automate vector tile backup on GitHub and serve the vector tiles on GitHub Pages (10GB limit)   (Anthony) > Sprint 62
 
@@ -90,7 +90,7 @@
 
 ## OpenDRR Administrative
 
-* Security Documentation (Joost)
+* Security Documentation (Joost)                                                   **Done**
     * FGP CSV document
 * Use of compressed release assets to reduce Git LFS data storage and bandwidth usage (Anthony) > sprint 62
 
