@@ -1,4 +1,4 @@
-### Due by August 18, 2022 (Review on August 18, 2022)
+### Started July 11, 2022; Due by August 18, 2022 (Review on August 18, 2022)
 
 # Sprint Goals:
 
