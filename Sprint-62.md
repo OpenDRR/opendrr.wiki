@@ -22,7 +22,7 @@
 * Review remaining translations (Drew, Joost, Phil)
 
 * Fully automate riskprofiler static website generation in Docker WordPress instance (Anthony)
-  * [ ] Document deployment process  80% complete
+  * [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (80% complete)
   * [ ] Tutorial with someone else running static site generation workflow
   * [ ] Share with CCMEO 
 
