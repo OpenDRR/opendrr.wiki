@@ -110,8 +110,10 @@
 ### July 19
 Damon
 * Vector tiles
+
 Anthony
 * 900913
+
 Will
 * 900913 boundaries repo
 * 900913 model factory
