@@ -118,7 +118,15 @@ Will
 * 900913 boundaries repo
 * 900913 model factory
 
+### August 2
+Damon
+* Vector tiles, investigating some issues
 
+Anthony
+* 900913, testing boundaries.backup, github actions processes
+
+Will
+* waiting on Anthony's edit for add_data.sh for boundaries, sql scripts ready to test on newest model_factory test
 
 
 
