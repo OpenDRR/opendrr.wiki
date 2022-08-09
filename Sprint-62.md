@@ -139,7 +139,8 @@ Anthony
 Will
 * tested new build opendrr-api/model-factory, 1st build failed @DSRA, 2nd build successful up to db build. Didn't test postgis to ES but no changes since 1.4.3
 * current build incorporates 900913 postgis to ES as default, and if we do want to add _4326 hexgrids, will need to add additional scripts to incorporate
-* create db backup, and pre dsra/psra backup
+* TODO: review new db, make edits if nessessary
+* TODO: create db backup, and pre dsra/psra backup
 
 
 
