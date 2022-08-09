@@ -128,6 +128,31 @@ Anthony
 Will
 * waiting on Anthony's edit for add_data.sh for boundaries, sql scripts ready to test on newest model_factory test
 
+### August 9
+Anthony
+* New OpenDRR/boundaries-db repo for the sole purpose of storing the PostgreSQL database dump (7-Zip 2000 MiB multi-volumes split into 100 MiB chunks), and
+* Updated add_data.sh etc. to import the database from OpenDRR/boundaries-db
+* New private repo OpenDRR/earthquake-scenarios-2022-jrimando-google-drive
+* TODO: Put up initializations/ files
+* TODO: Generate [beta.riskprofiler.ca](http://beta.riskprofiler.ca/) static web pages from H7's 2022-07-26 version
+
+Will
+* tested new build opendrr-api/model-factory, 1st build failed @DSRA, 2nd build successful up to db build. Didn't test postgis to ES but no changes since 1.4.3
+* current build incorporates 900913 postgis to ES as default, and if we do want to add _4326 hexgrids, will need to add additional scripts to incorporate
+* create db backup, and pre dsra/psra backup
+
+
+
+
+New
+[8:53](https://nrcanrisk.slack.com/archives/C03AN5Z1DFE/p1660060391176239)
+TODO: Put up initializations/ files
+TODO: Generate [beta.riskprofiler.ca](http://beta.riskprofiler.ca/) static web pages from H7's 2022-07-26 version
+
+Will
+* waiting on Anthony's edit for add_data.sh for boundaries, sql scripts ready to test on newest model_factory test
+
+
 
 
 
