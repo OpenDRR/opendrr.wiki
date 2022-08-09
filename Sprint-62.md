@@ -144,14 +144,6 @@ Will
 
 
 
-New
-[8:53](https://nrcanrisk.slack.com/archives/C03AN5Z1DFE/p1660060391176239)
-TODO: Put up initializations/ files
-TODO: Generate [beta.riskprofiler.ca](http://beta.riskprofiler.ca/) static web pages from H7's 2022-07-26 version
-
-Will
-* waiting on Anthony's edit for add_data.sh for boundaries, sql scripts ready to test on newest model_factory test
-
 
 
 
