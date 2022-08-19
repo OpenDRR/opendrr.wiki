@@ -1,4 +1,4 @@
-### Started July 11, 2022; Due by August 18, 2022 (Review on August 18, 2022)
+### Started July 11, 2022; Due by August 18, 2022 (Review on August 22, 2022)
 
 # Sprint Goals:
 
@@ -134,7 +134,7 @@ Anthony
 * Updated add_data.sh etc. to import the database from OpenDRR/boundaries-db
 * New private repo OpenDRR/earthquake-scenarios-2022-jrimando-google-drive
 * TODO: Put up initializations/ files
-* TODO: Generate [beta.riskprofiler.ca](http://beta.riskprofiler.ca/) static web pages from H7's 2022-07-26 version
+* TODO: Generate static web pages (in beta) for RiskProfiler from H7's 2022-07-26 version
 
 Will
 * tested new build opendrr-api/model-factory, 1st build failed @DSRA, 2nd build successful up to db build. Didn't test postgis to ES but no changes since 1.4.3
@@ -142,11 +142,15 @@ Will
 * TODO: review new db, make edits if nessessary
 * TODO: create db backup, and pre dsra/psra backup
 
+### August 11
 
+Anthony
+* Put up initializations/ files on OpenDRR/earthquake-scenarios-2022-jrimando-google-drive
+* TODO: Generate static web pages (in beta) for RiskProfiler from H7's 2022-07-26 version
 
+### August 16
 
-
-
-
-
-
+Anthony
+* Create GitHub workflows (named sync.yml) automate the pulling of updates of OpenDRR/h7-framework and OpenDRR/h7-riskprofiler repos from H7
+* TODO: Create GitHub workflow sync.yml for OpenDRR/riskprofiler-cms too ([#8](https://github.com/OpenDRR/riskprofiler-cms/issues/8))
+* TODO: Generate static web pages (in beta) for RiskProfiler from H7's 2022-07-26 version
