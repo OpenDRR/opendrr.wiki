@@ -100,9 +100,11 @@
 * Document Process for adding new DSRA scenario in earthquake-scenarios Wiki             (Damon, Drew, Will, Anthony)
     * Very early draft started at [earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios](https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios)
 
+***
+
 ## Demos:
 
-***
+* Simplified procedure to update RiskProfiler website from H7 (Anthony)
 
 ***
 
