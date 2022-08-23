@@ -156,3 +156,19 @@ Anthony
 * Create GitHub workflows (named sync.yml) automate the pulling of updates of OpenDRR/h7-framework and OpenDRR/h7-riskprofiler repos from H7
 * TODO: Create GitHub workflow sync.yml for OpenDRR/riskprofiler-cms too ([#8](https://github.com/OpenDRR/riskprofiler-cms/issues/8))
 * TODO: Generate static web pages (in beta) for RiskProfiler from H7's 2022-07-26 version
+
+### August 23
+
+Damon
+Struggling to get Docker Volumes working with GeoServer
+Still Creating Sauid Tiles
+GitHub Pages in NHSL Repo (PR from May)
+
+Anthony
+Simplifying process of updating RiskProfiler - almost all automatic
+Looking at updating python .env file
+
+Drew
+Just back from leave - catching up on emails
+Looking into inconsistencies in RiskProfiler maps and plots
+
