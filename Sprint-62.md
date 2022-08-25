@@ -172,3 +172,23 @@ Drew
 Just back from leave - catching up on emails
 Looking into inconsistencies in RiskProfiler maps and plots
 
+### August 25
+
+Anthony:
+* working on OpenDRR/python-env, see https://github.com/OpenDRR/python-env/compare/v1.2.2...master:
+add Super-Linter action; Update README.md; refresh docker-publish.yml to fix error with Docker image signing
+preparing for v1.2.3: wanting to add neovim and procps; install newer git and git-lfs packages, and maybe replace p7zip with the newer 7zip package (awaiting the latter's acceptance into bullseye-backports to which I uploaded 2 days ago: https://ftp-master.debian.org/backports-new.html)
+* to push the Debian 11 based debian-bullseye branch soon.
+Responded to Tia Wong (and Phil Evans) at https://github.com/OpenDRR/riskprofiler/issues/31:
+Gist: thanks for adding &region=CA, but you also need to add &hl=en just as 
+[@William Chow](https://nrcanrisk.slack.com/team/USFBJBXUN)
+ discovered.
+Belatedly (sorry!) shared 
+[@Joost van Ulden](https://nrcanrisk.slack.com/team/USCMD54TW)
+’s sharing of https://maps-cartes.services.geo.ca/server2_serveur2/rest/services/BaseMaps as an alternative to Google basemap, especially for its ability to "load the placename labels (e.g. municipal) on top of the data."
+
+Damon:
+Some work on NHSL - Link update
+
+Drew:
+Investigating discrepancy between ES Charts and Vector Tile values
