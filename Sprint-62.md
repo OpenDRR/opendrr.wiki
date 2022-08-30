@@ -1,4 +1,4 @@
-### Started July 11, 2022; Due by August 18, 2022 (Review on August 22, 2022)
+### Started July 11, 2022; Due by Sept 1, 2022 (Review on Sept 1, 2022)
 
 # Sprint Goals:
 
@@ -192,3 +192,28 @@ Some work on NHSL - Link update
 
 Drew:
 Investigating discrepancy between ES Charts and Vector Tile values
+
+### August 30
+
+Anthony:
+Good morning!  As I am serving at a Funeral Mass, here is my scrum note for 2022-08-30:
+Fixed h7-riskprofiler repo syncing problem: sync.yml: "set -euxo pipefail" to unhide errors so that git cherry-pick, when piped to tee, won't fail silently again https://github.com/OpenDRR/h7-riskprofiler/commit/072fcb625b61e44936c567d495cd5e4e2f4cebbb
+Created a pull request for Phil Evans: "Add French translation for Google basemap attribution" https://github.com/phil-evans/riskprofiler/pull/1/files
+Tagged [v1.0-API_v1.4.0-20220825 release](https://github.com/OpenDRR/riskprofiler-cms/releases/tag/v1.0-API_v1.4.0-20220825) for RiskProfiler for fixing basemap language.
+(Also, got distracted and worked on .deb and snap packages for Hugo v0.102.1 release  :sweat_smile:)
+
+Damon:
+More work on GH actions to generate tiles - added input
+More research on Docker Volumes - blocked on trying to get geoserver to work with it
+
+Will:
+Back from leave
+Working with Anthony to get 900913 hexgrid 
+Started building latest stack
+PostGIS loads hexgrids into 900914 projection with ogr2ogr
+
+Drew:
+Tracked down data mismatch issue. ES was converting float to int field type but still displaying values as float
+Loaded new v1.4.3 indices, updated pygeoapi template and updated pygeoapi config
+Waiting for H7 to update endpoint versions (preferably versionless)
+Addressing additional issues in RiskProfiler repo prior to launch (Translations, Disclaimer etc.)
