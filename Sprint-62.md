@@ -9,17 +9,19 @@
    - [ ] Investigate WCAG Compliance                         - Drew
        *  NRCan has an internal resource - Joost
        *  Waiting on French pages
-       *  Run on English Pages
+       *  Run on English Pages - Venessa Greebe to follow up with internal NRCan resources
    - [ ] Link-checker in gh-actions - riskprofiler repo      - Drew/Damon
        * Follow up on link-checker dead links 
-   - [ ] Deploy H7 Static Site Final User Engagement version - Anthony
-   - [ ] Create list of known issues                         - Damon
+   - [x] Deploy H7 Static Site Final User Engagement version - Anthony
+   - [x] Create list of known issues                         - Damon/Julie
+
+* Fix Sauid/Building Map/Chart Data discrepancy bug          - Drew/Will - Done
 
 * User engagement
 
 * Move riskprofiler-cms code, issues, content etc. to riskprofiler (Anthony) > backlog Hard deadline before October release
 
-* Review remaining translations (Drew, Joost, Phil)
+* Review remaining translations (Drew, Joost, Phil, Will) - in progress
 
 * Fully automate riskprofiler static website generation in Docker WordPress instance (Anthony)
   * [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (80% complete)
@@ -31,8 +33,8 @@
 ## ElasticSearch - Kibana - PostGIS
 
 * v1.4.3 updates (Will)
-    * 900913 hexgrids (possibly a nice to have - consider push to v1.4.4) 
-    * Create v1.4.3 ES indices and dump to S3 (Drew)   
+    * 900913 hexgrids (possibly a nice to have - consider push to v1.4.4) - In progress switching to EPSG:3857
+    * Create v1.4.3 ES indices and dump to S3 (Drew) - Done
                         
 * Document Required data sets for version/subversion release (Drew) 
     * ES indices
@@ -40,7 +42,7 @@
     * vector tiles (Damon/Anthony) 
     * https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
 
-* Test AWS CLI script to build opendrr-api docker-compose build and dump db to S3 bucket (Anthony/Drew)
+* Test AWS CLI script to build opendrr-api docker-compose build and dump db to S3 bucket (Anthony/Drew) - Blocked technical bugs
 * Contract for pygeoapi versioning (Drew/Joost)                                                         > Sprint 63
 
 * Break up add_data.sh ([#214](https://github.com/OpenDRR/opendrr-api/issues/214))
@@ -52,12 +54,12 @@
    * add config parameters for processing PSRA(true/false) and DSRA(named scenarios)
 
 * DSRA Dashboards in Kibana (Drew, Damon)
-  * [ ] DFC troubleshoot WebGL error in Kibana maps (Drew/Arash)
+  * [x] DFC troubleshoot WebGL error in Kibana maps (Drew/Arash)
   * [ ] DFC examples in code for direct data access via PyGeoAPI - wiki or python notebook
 
 ## Data Dissemination
 
-* Publish FGP records (Joost) - waiting on Charles
+* Publish FGP records (Joost) - waiting on Charles FGP blocking
   * [ ] Send revised data files and MXD's to FGP (Will, Phil)
     * [x] Physical Exposure - To be released alongside social fabric
     * [x] Social Fabric     - Will sent on Feb 11
@@ -105,6 +107,8 @@
 ## Demos:
 
 * Simplified procedure to update RiskProfiler website from H7 (Anthony)
+* 3857 Bugs                                                   (Will)
+
 
 ***
 
