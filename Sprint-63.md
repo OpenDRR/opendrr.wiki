@@ -125,4 +125,17 @@
 
 * Sept 8, 2022
 
+* Damon 
+- Working on getting new scenarios in
+- Plan: make a branch with 5 scenarios
+
+* Anthony
+- editing python-env dockerfile
+- working through bugs in add_data.sh refactor
+
+* Drew
+- broke up add_data.sh into 2 parts
+- pre-generate exposure and ancillary database and indicators
+- today, start working on faster leaner add_data.sh
+
 * Sept 13, 2022
