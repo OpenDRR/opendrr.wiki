@@ -139,3 +139,20 @@
 - today, start working on faster leaner add_data.sh
 
 * Sept 13, 2022
+
+* Anthony
+- update to beta.riskprofiler.ca
+- fixed bug with 'explore scenarios'
+- updated python-env container, replaced p7zip with 7zz 
+
+* Damon
+- earthquake scenarios repo github actions workflow
+
+* Will
+- working v1.4.4 
+- sorting out some bugs
+
+* Drew
+- going through open rp issues
+- pg_dump error different version
+- finishing re-write of add_data.sh, almost ready to test
