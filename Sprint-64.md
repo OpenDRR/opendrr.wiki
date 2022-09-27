@@ -119,3 +119,14 @@ Drew - Changes in DSRA processing / AWS SQS/Lamba
 Sept 22, 2022 - (Drew absent)
 
 Sept 27, 2022 
+Anthony - update python container image to support Debian upgrade
+        - Looking into model-factory changes
+        - sql fluff for SQL linting
+        - add branch support to model-factory
+
+Will    - Holding pattern while DSRA outputs get added
+        - Investigation into new census data
+        - prepping for CGM production demo
+        - v1.4.4 database updates complete
+
+Drew    - updates to model-factory and opendrr-api to handle DSRA repo branches
