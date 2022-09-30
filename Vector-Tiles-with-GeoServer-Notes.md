@@ -190,7 +190,7 @@ See [More Notes on Vector Tiles with GeoServer](https://github.com/OpenDRR/confi
 
 ## Compressing/archiving the vector tiles for distribution
 
-### To include all files, even empty (zero-byte) ones:
+* Do not do it over NFS (too slow)
 
 ### To include just non-empty files:
 
@@ -207,7 +207,7 @@ where:
 * `--transform="s/^OpenDRR_//"` and `${i#OpenDRR_}` both remove the `OpenDRR_` prefix (which is the workspace name appended to the layer by GeoServer)
 * `-T -` means reading the file list from stdin
 
-### See percentage of non-empty tiles 
+### To see percentage of non-empty tiles
 
 ```bash
 for i in OpenDRR_*/*; do
@@ -263,3 +263,19 @@ real    251m23.305s
 user    42m29.416s
 sys     24m44.965s
 ```
+
+## GeoServer on Windows (without Docker)
+
+https://docs.geoserver.org/latest/en/user/installation/win_installer.html
+
+## Tips on removing empty PBF files on Linux
+
+`btrfs` seems a good choice:
+
+1. No inode limit
+
+2. `find` returns a sorted file list:
+    ```bash
+    for i in psra_indicators_csd; do echo $i; time eatmydata find $i -type f \! -empty | tar -I 'xz -9vv -T0' -cf ~/OpenDRR/2022-09-22/new/$i.tar.xz -T -; done
+    ```
+    With the benefit that the resulting XZ archive is smaller than when the files are in random order.
