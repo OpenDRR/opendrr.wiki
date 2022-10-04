@@ -118,8 +118,21 @@ Anthony - Model Factory changes
 
 
 # Scrums:
-
 Oct 4, 2022
+Anthony
+* work on Julie's request to help with simple text edits on RP wordpress
+
+Damon
+* continue to work on vector tiles / github page links
+
+Drew
+* ES indexes available for the 6 new dsra scenarios
+* postgis db backup on s3
+
+Will
+* reviewed 6 new scenarios, generated geopackages and uploaded on onedrive
+* assist with Damon on vector tile generation on EC2 for the bigger tiles (sauid, 1km)
+* continue review data rounding on RP
 
 Oct 6, 2022 
 
