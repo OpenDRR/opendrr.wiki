@@ -135,6 +135,20 @@ Will
 * continue review data rounding on RP
 
 Oct 6, 2022 
+Damon
+* finish generating tiles
+* working on PR for earthquake scenarios
+
+Anthony
+* setup WordPress local for Julie to make edits
+* sent Damon's tiles to Arash, still need to send Will's 
+
+William
+* finish generating tiles
+* continue review on RP issues
+
+
+
 
 Oct 11, 2022 
 
