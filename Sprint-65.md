@@ -148,7 +148,21 @@ William
 * continue review on RP issues
 
 
-
-
 Oct 11, 2022 
+Damon:
+EQ Scenarios PR, remove Masset
+Creating links for wiki 
 
+Anthony:
+Setting up Wordpress on ras-pi
+Julie has access on wordpress admin site
+Remove empty vector tiles
+Phil E. updated back end of Wordpress v1 - v2 
+
+Will:
+Meeting with H7, outstanding issues with Phil/Julie
+Issue with PSRA rounding values in sidebar
+
+Drew: 
+Back from conference
+Cleaning up remaining issues
