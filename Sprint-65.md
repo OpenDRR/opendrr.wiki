@@ -118,7 +118,9 @@ Anthony - Model Factory changes
 
 
 # Scrums:
-Oct 4, 2022
+
+## Oct 4, 2022
+
 Anthony
 * work on Julie's request to help with simple text edits on RP wordpress
 
@@ -134,7 +136,8 @@ Will
 * assist with Damon on vector tile generation on EC2 for the bigger tiles (sauid, 1km)
 * continue review data rounding on RP
 
-Oct 6, 2022 
+## Oct 6, 2022
+
 Damon
 * finish generating tiles
 * working on PR for earthquake scenarios
@@ -148,21 +151,22 @@ William
 * continue review on RP issues
 
 
-Oct 11, 2022 
+## Oct 11, 2022
+
 Damon:
-EQ Scenarios PR, remove Masset
-Creating links for wiki 
+* EQ Scenarios PR, remove Masset
+* Creating links for wiki 
 
 Anthony:
-Setting up Wordpress on ras-pi
-Julie has access on wordpress admin site
-Remove empty vector tiles
-Phil E. updated back end of Wordpress v1 - v2 
+* Finished setting up WordPress on Raspberry Pi, though now temporarily retired
+* Julie has access on H7's WordPress admin site
+* Remove empty vector tiles
+* Phil E. updated their H7 WordPress framework (parent theme) from v1 to v2 
 
 Will:
-Meeting with H7, outstanding issues with Phil/Julie
-Issue with PSRA rounding values in sidebar
+* Meeting with H7, outstanding issues with Phil/Julie
+* Issue with PSRA rounding values in sidebar
 
 Drew: 
-Back from conference
-Cleaning up remaining issues
+* Back from conference
+* Cleaning up remaining issues
