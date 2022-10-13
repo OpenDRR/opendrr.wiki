@@ -14,21 +14,22 @@
 * Move riskprofiler-cms code, issues, content etc. to riskprofiler (Anthony) > Sprint 65
 
 * Review remaining translations (Julie) - in progress to be ready for H7 Sept-23 (French translations available by end of sprint)
+  - Expecting delivery on Oct 17
 
-* Updates for openDRR, streamline download pages (Julie)
-
+* [x] Updates for openDRR, streamline download pages (Julie)
+  
 * Fully automate riskprofiler static website generation in Docker WordPress instance (Anthony)
   * [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (80% complete)
   * [ ] Tutorial with someone else running static site generation workflow
   * [ ] Share with CCMEO 
 
-* Close out Critical RiskProfiler Issues/Bugs (Drew, Anthony, Phil E., Will) 
+* [x] Close out Critical RiskProfiler Issues/Bugs (Drew, Anthony, Phil E., Will) 
 
-* Add 6 additional DSRA Scenario Pages (Phil E. Drew, Anthony, Damon) 
+* Add ~6~ 4 additional DSRA Scenario Pages (Phil E. Drew, Anthony, Damon) 
   * [x] ES Indices Available (Drew) 99 % done
-  * [ ] check new scenarios, and generate geopackages (Will)
-  * [ ] Vector Tiles available (Damon, Will) 
-  * [ ] Updated RiskProfiler Codebase/Database (Phil E.) - Sprint 65
+  * [x] check new scenarios, and generate geopackages (Will)
+  * [x] Vector Tiles available (Damon, Will) 
+  * [x] Updated RiskProfiler Codebase/Database (Phil E.) - Sprint 65
   * [ ] New beta RiskProfiler Deployment (Anthony) - Sprint 65
 
 ## GitHub
@@ -58,7 +59,6 @@
 * [ ] Contract for pygeoapi versioning (Drew/Joost)                                                         > backlog
 
 * Break up add_data.sh ([#214](https://github.com/OpenDRR/opendrr-api/issues/214))
-   * Consider splitting db dump by schema 
    * [x] Get DSRA processing in add_data.sh working with generic DRSA repositories and branches [Anthony, Drew, Damon]
 
 
@@ -98,7 +98,7 @@
   * [ ] Automate vector tiles for DSRA scenarios (Possible for 3857, Investigating if possible for 900913 & 4326 (Damon, Anthony) - backlog                                                                   
          * document and report bug to [GDAL](https://github.com/OSGeo/gdal) 
   * [ ] Automate vector tile backup on GitHub and serve the vector tiles on GitHub Pages (10GB limit) (Anthony) - Sprint 65
-  * [ ] New Vector Tile suite for 6 new DSRA scenarios
+  * [x] New Vector Tile suite for ~~6~~ 4 new DSRA scenarios
 
 
 ## OpenDRR Administrative
@@ -113,7 +113,7 @@
 ***
 
 ## Demos:
-Anthony - Model Factory changes
+Damon - PSRA Downloads Page
 
 
 
@@ -170,3 +170,4 @@ Will:
 Drew: 
 * Back from conference
 * Cleaning up remaining issues
+***
