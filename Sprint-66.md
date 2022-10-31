@@ -1,21 +1,59 @@
 # Sprint Goals:
 
 ## RiskProfiler
-[ ] Link-checker in gh-actions - riskprofiler repo      - Drew/Damon
+- [ ] Link-checker in gh-actions - riskprofiler repo - Drew/Damon
        * Follow up on link-checker dead links - add issue to riskprofiler repo 
+
+- [ ] French Language Translation - Drew/Anthony
+       * Follow up with Julie
+
+- [ ] Rectify DSRA naming conventions - Anthony/Damon
+       * Schedule Meeting with Tiegan
+
+- [ ] Add additional DSRA scenarios Drew/Will/Anthony
+       * Blocked by DSRA naming convention uncertainty
+
+- [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (80% complete) - Anthony
+
+- [ ] Tutorial with someone else running static site generation workflow - Anthony
+
+- [ ] Replace RiskProfiler SVG image in top left page - Anthony
 
 ## GitHub
 
+- [ ] Run GH action to check for French READMEs (LISEZMOI) and open issue if missing - Damon/Drew
+- [ ] Write GH action to run DEEPL and create LISEZMOI files on Changes to README    - Drew
+
 ## ElasticSearch - Kibana - PostGIS
 
-## Data Dissemination
+- [ ] v1.4.4 updates (Will)
+
+* Document Required data sets for version/subversion release (Drew) 
+    * [ ] ES indices - Sprint 65
+    * [ ] pygeoapi config  - Sprint 65
+    * [ ] vector tiles (Damon/Anthony)  - Sprint 65
+    * https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
+
+* DSRA Dashboards in Kibana (Drew)
+    * [ ] Open up comms with DFC again
+
+## Data Dissemination\
+
+- [ ] Limit Tile generation to zoom level (12?) for 25km & 5km hexgrids - Will
+
+* Generate layer tiles (Will, Anthony, Drew)
+   v1.4.4 - All for EPSG-3857 - GeoServer
+          - All for EPSG-4326 - GeoServer 
 
 ## OpenDRR Administrative
 
+* - [ ] Security Documentation (Drew) - Follow up with Joost
 
 ***
 
 ## Demos:
+Drew    - DEEPL GH Action for READMEs
+Anthony - Wordpress static demo
 
 
 ## Scrums:
