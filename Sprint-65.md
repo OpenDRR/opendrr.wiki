@@ -11,7 +11,7 @@
    - [ ] Link-checker in gh-actions - riskprofiler repo      - Drew/Damon
        * Follow up on link-checker dead links - add issue to riskprofiler repo 
 
-* Move riskprofiler-cms code, issues, content etc. to riskprofiler (Anthony) > Sprint 65
+* Move riskprofiler-cms code, issues, content etc. to riskprofiler (Anthony) > Done
 
 * Review remaining translations (Julie) - in progress to be ready for H7 Sept-23 (French translations available by end of sprint)
   - Expecting delivery on Oct 17
