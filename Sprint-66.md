@@ -27,6 +27,8 @@
 ## ElasticSearch - Kibana - PostGIS
 
 - [ ] v1.4.4 updates (Will)
+    * [ ] generate new geopackages when ready
+    * [ ] generate new required vector tiles
 
 * Document Required data sets for version/subversion release (Drew) 
     * [ ] ES indices - Sprint 65
