@@ -62,6 +62,11 @@ Anthony - Wordpress static demo
 
 Tuesday November 1, 2022
 
+Damon   - No updates, working on README gh action
+Will    - V1.4.4 stack branch, breaking on master branch
+Drew    - No major updates, re-freshing knowledge github actions
+Anthony - Finished Editing RiskProfiler SVG
+
 Thursday November 3, 2022
 
 Tuesday November 8, 2022
