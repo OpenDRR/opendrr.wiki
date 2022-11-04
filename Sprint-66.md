@@ -68,6 +68,11 @@ Drew    - No major updates, re-freshing knowledge github actions
 Anthony - Finished Editing RiskProfiler SVG
 
 Thursday November 3, 2022
+Damon   - Some name change scripts
+Anthony - Looking into add_data.sh bugs
+Will    - Scenario tile generation
+        - Bug with earthquake scenario branch
+Drew    - familiarizing with gh actions
 
 Tuesday November 8, 2022
 
