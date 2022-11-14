@@ -7,11 +7,13 @@
 - [ ] French Language Translation - Drew/Anthony
        * Follow up with Julie
 
-- [ ] Rectify DSRA naming conventions - Anthony/Damon
+- [x] Rectify DSRA naming conventions - Anthony/Damon
        * Schedule Meeting with Tiegan
 
 - [ ] Add additional DSRA scenarios Drew/Will/Anthony
-       * Blocked by DSRA naming convention uncertainty
+       * wait for opendrr-api/model-factory v1.4.4 
+***
+
 
 - [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (80% complete) - Anthony
 
@@ -22,13 +24,13 @@
 ## GitHub
 
 - [ ] Run GH action to check for French READMEs (LISEZMOI) and open issue if missing - Damon/Drew
-- [ ] Write GH action to run DEEPL and create LISEZMOI files on Changes to README    - Drew
+- [ ] Write GH action to run DEEPL and create LISEZMOI files on Changes to README    - Drew (40-50% done) 
 
 ## ElasticSearch - Kibana - PostGIS
 
-- [ ] v1.4.4 updates (Will)
-    * [ ] generate new geopackages when ready
-    * [ ] generate new required vector tiles
+- [x] v1.4.4 updates (Will)
+    * [x] generate new geopackages when ready
+    * [x] generate new required vector tiles
 
 * Document Required data sets for version/subversion release (Drew) 
     * [ ] ES indices - Sprint 65
@@ -41,11 +43,12 @@
 
 ## Data Dissemination\
 
-- [ ] Limit Tile generation to zoom level (12?) for 25km & 5km hexgrids - Will
+- [ ] Limit Tile generation to zoom level (12) for 25km 
+- [ ] Limit Tile generation to zoom level (14) for 1 km & 5km hexgrids - Will
 
 * Generate layer tiles (Will, Anthony, Drew)
-   v1.4.4 - All for EPSG-3857 - GeoServer
-          - All for EPSG-4326 - GeoServer 
+   v1.4.4 - [x] All for EPSG-3857 - GeoServer
+          - [x] All for EPSG-4326 - GeoServer
 
 ## OpenDRR Administrative
 
