@@ -70,6 +70,15 @@ Anthony - Wordpress static demo
 
 ## Scrums:
 
+November 17, 2022
+Anthony - some progress on translation, probably better left to H7's hands
+
+Will - added issue for opendrr-api bug 
+
+Drew - some progress on Deepl GH action. 
+
+
+
 ## Review:
 
 Thursday December 8, 2022
