@@ -43,7 +43,7 @@
 
 * Run stack build in EC2 full scripted with AWS CLI (Drew)
 
-## Data Dissemination\
+## Data Dissemination
 
 FGP: 
 * [ ] PSRA - in progress                   (Will - follow up w/ Joost)
