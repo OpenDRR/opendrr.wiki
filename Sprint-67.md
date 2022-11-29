@@ -70,13 +70,39 @@ Anthony - Wordpress static demo
 
 ## Scrums:
 
-November 17, 2022
+### Thursday, November 17, 2022
+
 Anthony - some progress on translation, probably better left to H7's hands
 
-Will - added issue for opendrr-api bug 
+Will - added issue for opendrr-api bug ([#236](https://github.com/OpenDRR/opendrr-api/issues/236))
 
-Drew - some progress on Deepl GH action. 
+Drew - some progress on DeepL GH action.
 
+### Tuesday, November 22, 2022
+
+Will:
+* to follow up with Joost to meet up with Drew and Joost on FGP some time next week
+* started preparing the new scenarios (for SCRS?) for FGP; finished English section, but 
+* some of the layers need to be translated into French
+* also: other work, e.g. on surfacial data model, on Python
+
+Anthony:
+* found where the "infinite content loop" is happening in current RiskProfiler WordPress code; suspect to be some misconfiguration between WPML and ACF (Advanced Custom Fields) plugins; got some of the French pages to show more normally, but will stop experimenting.
+
+### Thursday, November 24, 2022
+
+Anthony:
+* repied Nicky email re: Sahar seeking help on downloading scenario data for a municipality to inform the community HRVA
+
+Will:
+* continued to work on scenarios (esp. French) for ESRI (?) for FGP
+
+Damon:
+* follow-up on Nicky's email
+
+Discussion on possibility/feasibility of Excel download for municipality
+
+### Tuesday, November 29, 2022
 
 
 ## Review:
