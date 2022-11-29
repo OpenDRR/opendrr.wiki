@@ -103,6 +103,18 @@ Damon:
 Discussion on possibility/feasibility of Excel download for municipality
 
 ### Tuesday, November 29, 2022
+Drew: 
+working on README translation
+Broken link issue PSRA Downloads - pointing to our old github downloads page
+
+Will:
+prepare mxd layers for FGP. 9 layers ready
+PR for v1.4.4 bug
+
+Anthony:
+temporary workaround redirect from old link
+permanent workaround in the next riskprofiler update
+fixing issue with security scanners
 
 
 ## Review:
