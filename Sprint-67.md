@@ -116,6 +116,17 @@ temporary workaround redirect from old link
 permanent workaround in the next riskprofiler update
 fixing issue with security scanners
 
+December 6, 2022
+Drew:
+Working on README translation
+
+
+Anthony: 
+Manually contacting website safety organizations - slowly unblocking sites 
+
+Will:
+Updating FGP records - technical issue with FGP
+Finish FGP record draft today
 
 ## Review:
 
