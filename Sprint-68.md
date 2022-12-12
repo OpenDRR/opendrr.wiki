@@ -1,0 +1,91 @@
+# Sprint Goals:
+
+## RiskProfiler
+- [ ] Link-checker in gh-actions - riskprofiler repo - Drew/Damon
+       * Follow up on link-checker dead links - add issue to riskprofiler repo 
+
+- [ ] French Language Translation - Drew/Anthony
+       * In progress waiting on procurement
+
+- [ ] Wordpress Migration - Drew/Anthony
+       * May require modified SA&A - evaluating feasibility
+   
+- [ ] Add additional DSRA scenarios Drew/Will/Anthony
+       * wait for opendrr-api/model-factory v1.4.4 - blocked by issue-236 (https://github.com/OpenDRR/opendrr-api/issues/236) - Drew
+       * request Damon walk us through the branch workflow 
+       * Discuss with H7 on Friday - Done
+
+- [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (80% complete) - Anthony
+     * defer to french language deployment
+
+- [ ] Tutorial with someone else running static site generation workflow - Anthony
+     * defer to french language deployment
+
+- [ ] Replace RiskProfiler SVG image in top left page - Anthony
+
+- [ ] Update Julie VdV contact email to 'earthquake risk' email - Anthony
+
+- [ ] Correct PSRA Download link (currently points to re-direct page) - Anthony
+
+## GitHub
+
+- [ ] Run GH action to check for French READMEs (LISEZMOI) and open issue if missing - Damon/Drew
+- [ ] Write GH action to run DEEPL and create LISEZMOI files on Changes to README    - Drew (40-50% done) 
+
+- [ ] General update and review of all README files and licenses 
+- [ ] Boundaries v1.5 PR (Anthony - bug in gh action)
+
+## ElasticSearch - Kibana - PostGIS
+
+* Wiki Document Required data sets for version/subversion release (Drew) 
+    * [ ] ES indices
+    * [ ] pygeoapi config
+    * [ ] vector tiles (Damon/Anthony)
+    * https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
+
+* DSRA Dashboards in Kibana (Drew)
+    * [ ] Open up comms with DFC again - Sprint 69 (January) 
+
+* Fix add_data.sh bug - single source for DSRA repo (Drew Anthony)
+
+* Run stack build in EC2 full scripted with AWS CLI - Sprint 69 (January) 
+
+## Data Dissemination
+
+FGP: 
+* [ ] PSRA - in progress                                                    (Will - Waiting for CIO approval?)
+* [ ] DSRA each scenerio - adding 4x new scenarios v1.4.3 - in progress     (Will)
+* [x] NHSL
+* [x] Exposure
+
+Github pages for new DSRA scenarios
+* [ ] Add new github page for each DSRA scenario (Anthony, Will)
+
+## OpenDRR Administrative
+
+* - [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will, Damon) - Sprint 69 (January) 
+
+***
+
+## Demos:
+Drew    - DEEPL GH Action for READMEs
+        - add_data.sh DSRA repo/branch bug
+
+Anthony - Wordpress static demo
+        - Findings on WP website structure, how to fix FR pages
+        - DSRA github pages - inner workings
+
+
+## Scrums:
+
+### Thursday, December 15, 2022
+
+### Tuesday, December 20, 2022
+
+### Thursday, December 22, 2022
+
+### Tuesday, January 3, 2023
+
+## Review:
+
+Thursday January 5, 2022
