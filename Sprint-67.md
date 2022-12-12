@@ -5,18 +5,20 @@
        * Follow up on link-checker dead links - add issue to riskprofiler repo 
 
 - [ ] French Language Translation - Drew/Anthony
-       * Investigate if this is feasible or if we should task H7
-
+       * Investigate if this is feasible or if we should task H7 - In progress waiting on procurement
+   
 - [ ] Add additional DSRA scenarios Drew/Will/Anthony
-       * wait for opendrr-api/model-factory v1.4.4
+       * wait for opendrr-api/model-factory v1.4.4 - blocked by issue-236 (https://github.com/OpenDRR/opendrr-api/issues/236) - Drew
        * request Damon walk us through the branch workflow 
-       * Discuss with H7 on Friday
+       * Discuss with H7 on Friday - Done
 ***
 
 
 - [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (80% complete) - Anthony
+     * defer to french language deployment
 
 - [ ] Tutorial with someone else running static site generation workflow - Anthony
+     * defer to french language deployment
 
 - [ ] Replace RiskProfiler SVG image in top left page - Anthony
 
@@ -26,7 +28,7 @@
 - [ ] Write GH action to run DEEPL and create LISEZMOI files on Changes to README    - Drew (40-50% done) 
 
 - [ ] General update and review of all README files and licenses 
-- [ ] Boundaries v1.5 PR (Will)
+- [x] Boundaries v1.5 PR (Will)
 
 ## ElasticSearch - Kibana - PostGIS
 
@@ -56,7 +58,7 @@ Github pages for new DSRA scenarios
 
 ## OpenDRR Administrative
 
-* - [ ] Security Documentation (Drew) - Follow up with Joost
+* - [x] Security Documentation (Drew) - Follow up with Joost
 
 * - [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will, Damon)
 
