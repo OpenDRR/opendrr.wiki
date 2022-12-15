@@ -87,6 +87,12 @@ Will - Working on FGP, 1.4.3 references
      - French still pending
      - Updating ER diagrams 
 
+Anthony - Getting ready for [RiskProfiler.ca](http://riskprofiler.ca/) minor updates 
+            - 1. Fix obsolete link
+            - 2. Update contact email
+            - 3. Update logo/wordmark removing the space and period.)
+        finish fixing the GitHub Actions workflow for https://github.com/OpenDRR/boundaries/pull/45
+
 ### Tuesday, December 20, 2022
 
 ### Thursday, December 22, 2022
