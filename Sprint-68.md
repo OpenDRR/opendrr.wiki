@@ -80,6 +80,13 @@ Anthony - Wordpress static demo
 
 ### Thursday, December 15, 2022
 
+Drew - Worked DSRA repo/branch bug in opendrr-api
+     - 
+
+Will - Working on FGP, 1.4.3 references
+     - French still pending
+     - Updating ER diagrams 
+
 ### Tuesday, December 20, 2022
 
 ### Thursday, December 22, 2022
