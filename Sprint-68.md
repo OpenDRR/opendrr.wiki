@@ -94,6 +94,15 @@ Anthony - Getting ready for [RiskProfiler.ca](http://riskprofiler.ca/) minor upd
         finish fixing the GitHub Actions workflow for https://github.com/OpenDRR/boundaries/pull/45
 
 ### Tuesday, December 20, 2022
+Will - Working on DB diagrams
+     - Finished French part of FGP - Waiting on Phil L. on getting translated scenario descriptions
+
+Anthony - Minor updates to RiskProfiler
+        - Fixed gh action 
+
+Drew - Meeting with DFC on Kibana dashaboard
+     - VDB 7.5 scenario 10x higher than their industry model
+     - Looking for Canada wide EP curves
 
 ### Thursday, December 22, 2022
 
