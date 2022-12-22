@@ -106,6 +106,11 @@ Drew - Meeting with DFC on Kibana dashaboard
 
 ### Thursday, December 22, 2022
 
+Drew - Following up with DFC questions 
+
+Will - FGP updates 
+     - ER Diagrams
+
 ### Tuesday, January 3, 2023
 
 ## Review:
