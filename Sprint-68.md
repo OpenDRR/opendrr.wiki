@@ -111,6 +111,13 @@ Drew - Following up with DFC questions
 Will - FGP updates 
      - ER Diagrams
 
+### Thursday, December 29, 2022
+Drew - testing bug fixes on stack (DSRA branches)
+     - ATO
+
+Will - Phil provided french translations for scenarios, will update FGP mxds
+     - worked on adding *total* values from source back to psra canada results, fix some bugs previously missed for 1.4.4 (5km, 50km hexgrid)
+
 ### Tuesday, January 3, 2023
 
 ## Review:
