@@ -120,6 +120,11 @@ Will - Phil provided french translations for scenarios, will update FGP mxds
 
 ### Tuesday, January 3, 2023
 
+Drew - Searching for ATO document 
+     - fixing opendrr-api build on master branch
+
+Will - Updated issue to include PSRA totals for Canada wide EP curves
+
 ## Review:
 
 Thursday January 5, 2022
