@@ -1,3 +1,5 @@
+Tuesday, November 15, 2022 – Thursday, December 8, 2022
+
 # Sprint Goals:
 
 ## RiskProfiler
@@ -132,4 +134,4 @@ Finish FGP record draft today
 
 ## Review:
 
-Thursday December 8, 2022
+~~Thursday, December 8, 2022~~ Monday, December 12, 2022
