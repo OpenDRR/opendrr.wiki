@@ -10,12 +10,11 @@ Monday, December 12, 2022 – Thursday, January 5, 2023
     * In progress waiting on procurement
 
 - [ ] Wordpress Migration - Drew/Anthony
-    * May require modified SA&A - evaluating feasibility
+    * Will require new SA&A 3-6 month lead time
    
 - [ ] Add additional DSRA scenarios Drew/Will/Anthony
     * wait for opendrr-api/model-factory v1.4.4 - blocked by issue-236 (https://github.com/OpenDRR/opendrr-api/issues/236) - Drew
     * request Damon walk us through the branch workflow 
-    * Discuss with H7 on Friday - Done
 
 - [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (80% complete) - Anthony
      * defer to french language deployment
@@ -46,16 +45,19 @@ Monday, December 12, 2022 – Thursday, January 5, 2023
     * https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
 
 * DSRA Dashboards in Kibana (Drew)
-    * [ ] Open up comms with DFC again - Sprint 69 (January) 
+    * [x] Open up comms with DFC again - Sprint 69 (January) 
+           - [ ] Looking National EP curves
+           - [ ] DSRA scenarios not consistent 
 
-* Fix add_data.sh bug - single source for DSRA repo (Drew Anthony)
+* Fix add_data.sh bug - single source for DSRA repo issue-236 (Drew Anthony)
+      - Mostly done - still working through 'master branch' bug
 
 * Run stack build in EC2 full scripted with AWS CLI - Sprint 69 (January) 
 
 ## Data Dissemination
 
 FGP: 
-* [ ] PSRA - in progress                                                    (Will - Waiting for CIO approval?)
+* [x] PSRA - in progress                                                    (Will - Waiting for CIO approval?)
 * [ ] DSRA each scenerio - adding 4x new scenarios v1.4.3 - in progress     (Will)
 * [x] NHSL
 * [x] Exposure
@@ -126,6 +128,12 @@ Drew - Searching for ATO document
      - fixing opendrr-api build on master branch
 
 Will - Updated issue to include PSRA totals for Canada wide EP curves
+
+Anthony - Following Will's discovery of the need to upgrade pgAdmin to the latest for PostgreSQL 15 compatibility (which our Docker image   based on postgis/postgis:latest switched to recently following PostgreSQL 15.1 release), I thought we'd better bump the PostgreSQL client tools in python-env Docker image from v14 to v15 too.  Tested locally last Friday?
+What I plan to do:
+To create two (very trivial one-liner) pull requests for postgresql-client 14 to 15 upgrade soon, one for debian-sid (2020) (to be tagged 1.2.5) and one for debian-bullseye (to be tagged 1.3.1)
+(Maybe) to start a stack build as a first step towards moving to Python 3.9 in debian-bullseye version of python-env
+Follow up on https://github.com/OpenDRR/opendrr/issues/122... 3 more security vendors to go (Trellix, MS Defender Smartscreen, VIPRE)
 
 ## Review:
 
