@@ -1,3 +1,5 @@
+December 12, 2022 – January 5, 2023
+
 # Sprint Goals:
 
 ## RiskProfiler
@@ -21,11 +23,11 @@
 - [ ] Tutorial with someone else running static site generation workflow - Anthony
      * defer to french language deployment
 
-- [x] Replace RiskProfiler SVG image in top left page - Anthony
+- [x] Replace RiskProfiler SVG image in top left page [#98](https://github.com/OpenDRR/riskprofiler/issues/98) - Anthony
 
-- [x] Update Julie VdV contact email to 'earthquake risk' email - Anthony
+- [x] Update Julie VdV contact email to 'earthquake risk' email [#99](https://github.com/OpenDRR/riskprofiler/issues/99) - Anthony
 
-- [x] Correct PSRA Download link (currently points to re-direct page) - Anthony
+- [x] Correct PSRA Download link (currently points to re-direct page) [#97](https://github.com/OpenDRR/riskprofiler/issues/97) - Anthony
 
 ## GitHub
 
@@ -35,7 +37,7 @@
 - [ ] General update and review of all README files and licenses 
 - [x] Boundaries v1.5.0 PR [#45](https://github.com/OpenDRR/boundaries/pull/45) (Anthony - bug in gh action)
 
-## ElasticSearch - Kibana - PostGIS
+## Elasticsearch - Kibana - PostGIS
 
 * Wiki Document Required data sets for version/subversion release (Drew) 
     * [ ] ES indices
