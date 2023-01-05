@@ -1,4 +1,4 @@
-December 12, 2022 – January 5, 2023
+Monday, December 12, 2022 – Thursday, January 5, 2023
 
 # Sprint Goals:
 
