@@ -87,6 +87,14 @@ Drew - Success with procurement/contract security we can move forward with the H
 
 ### Tuesday, January 17, 2022
 
+Anthony - Looking into DSRA github pages
+
+Will - New tiles completed 
+     - Waiting for FGP 
+     - starting on fixing repo documentation/Readme etc
+
+Drew - Edits to model-factory ruptures import script
+
 
 ## Review:
 
