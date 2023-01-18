@@ -78,20 +78,22 @@ Anthony - DSRA GitHub pages - inner workings
 ## Scrums:
 
 ### Thursday, January 12, 2023
-Will - Creating new tiles for the new 1.4.4 hexgrid (9 scenarios). Should be finished this task by today and upload the 7z to my onedrive.
 
-Anthony - 
+Will
+- Creating new tiles for the new 1.4.4 hexgrid (9 scenarios). Should be finished this task by today and upload the 7z to my onedrive.
 
-Drew - Success with procurement/contract security we can move forward with the H7/French contract - no need for Anthony to do the french all himself
-     - Fixed bug in updated add_data.sh script - final testing with master/main branch
+Drew
+- Success with procurement/contract security we can move forward with the H7/French contract - no need for Anthony to do the french all himself
+- Fixed bug in updated add_data.sh script - final testing with master/main branch
 
 ### Tuesday, January 17, 2022
 
-Anthony - Looking into DSRA github pages
+Anthony - Looking into DSRA GitHub pages
 
-Will - New tiles completed 
-     - Waiting for FGP 
-     - starting on fixing repo documentation/Readme etc
+Will
+- New tiles completed 
+- Waiting for FGP 
+- starting on fixing repo documentation/Readme etc.
 
 Drew - Edits to model-factory ruptures import script
 
