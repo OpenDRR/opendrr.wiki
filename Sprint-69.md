@@ -27,8 +27,8 @@ Tuesday, January 10, 2023 – Thursday, January 19, 2023
 - [ ] Run GH action to check for French READMEs (LISEZMOI) and open issue if missing - Damon/Drew
 - [ ] Write GH action to run DeepL and create LISEZMOI files on Changes to README    - Drew (40-50% done) 
 
-- [ ] General update and review of all README files and licenses
-    - model-factory, opendrr-data-store (Will)
+- [ ] General update and review of all README LISEZMOI files and licenses
+    - model-factory, [x] opendrr-data-store (Will)
     - opendrr-api, earthquake-scenarios (Drew)
     - python-env, riskprofiler (Anthony)
 
@@ -41,11 +41,10 @@ Tuesday, January 10, 2023 – Thursday, January 19, 2023
     * https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
 
 * DSRA Dashboards in Kibana (Drew)
-    - [x] Open up comms with DFC again - Sprint 69 (January) 
-    - [ ] Looking National EP curves - need to add National EP-curves to supported datasets
+    - [ ] need to add National EP-curves to supported datasets
 
 * Fix add_data.sh bug - single source for DSRA repo issue-236 (Drew, Anthony)
-    - Mostly done - still working through 'master branch' bug 40-50% complete
+    - Mostly done - still working through 'master branch' bug 40% complete
 
 * add_data.sh - check and build from local sql dump if present (Anthony)
 
