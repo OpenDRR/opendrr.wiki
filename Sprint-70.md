@@ -93,6 +93,17 @@ Anthony - DSRA Renaming
 
 ### Tuesday, January 24, 2023
 
+Will:
+- Set up Ruby and built the Jekyll site under OpenDRR/earthquake-scenarios/docs (GitHub Pages) under Windows on AWS EC2, and successfully made changes to docs/_data/dsra.yml and had the HTML updated automatically
+- To continue investigation on how to change the scenario names that are embedded in the map images
+
+Anthony (TODO):
+- To finish submitting whitelisting requests to Microsoft, Trellix and VIPRE, see [OpenDRR/opendrr#122](https://github.com/OpenDRR/opendrr/issues/122)
+- To finish submitting a GitHub issues OpenDRR/earthquake-scenarios regarding DSRA name change and addition based on Tiegan's ScenarioReview_TH_Oct2022.xlsx and valuable feedback from Drew and Will
+
+Drew:
+-
+
 ### Thursday, January 26, 2023
 
 ### Tuesday, January 31, 2023
