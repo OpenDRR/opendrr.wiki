@@ -107,6 +107,16 @@ Drew:
 
 ### Thursday, January 26, 2023
 
+Anthony:
+- Debain Packaging
+
+Drew: 
+- Still chasing stack build bug
+
+Will: 
+- FGP Got back, swamped with CCMEO work, asked us to reproject to lambert conformal
+-  
+
 ### Tuesday, January 31, 2023
 
 ## Review:
