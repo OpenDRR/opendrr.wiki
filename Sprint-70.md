@@ -118,6 +118,10 @@ Will:
 -  
 
 ### Tuesday, January 31, 2023
+Anthony - Looking into new DSRA repo for Jrimano scenarios
+Will    - Working through READMEs 
+Drew    - Still chasing stack build bug
+
 
 ## Review:
 
