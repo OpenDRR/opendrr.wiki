@@ -78,6 +78,7 @@ need to add National EP-curves to our supported datasets
 ## OpenDRR Administrative
 
 * [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will, Damon) - Sprint 70 (January) 
+    * https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
 
 * [ ] Follow up on NRCan blocking Github.io Downloads Page - Anthony
        - [ ] MS Smart Screen 
@@ -108,7 +109,7 @@ Drew:
 ### Thursday, January 26, 2023
 
 Anthony:
-- Debain Packaging
+- Debian Packaging
 
 Drew: 
 - Still chasing stack build bug
@@ -118,9 +119,9 @@ Will:
 -  
 
 ### Tuesday, January 31, 2023
-Anthony - Looking into new DSRA repo for Jrimano scenarios
-Will    - Working through READMEs 
-Drew    - Still chasing stack build bug
+- Anthony - Looking into new DSRA repo for Jrimano scenarios
+- Will    - Working through READMEs 
+- Drew    - Still chasing stack build bug
 
 
 ## Review:
