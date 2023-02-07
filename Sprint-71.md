@@ -94,6 +94,12 @@ Will    - ?? Surprise
 ## Scrums:
 
 ### Tuesday, February 7, 2023
+Drew - Procurement French, follow-up with Phil/Habitat-7 
+
+Anthony - Investigate Stack build issue, too low on Disk Space
+        - Investigating applying commit message to log to determine which 
+
+Will - bug in add_data.sh DSRA_outputs2postgres failing on no arguments (line continuation error)
 
 ### Thursday, February 9, 2023
 
