@@ -102,6 +102,12 @@ Anthony - Investigate Stack build issue, too low on Disk Space
 Will - bug in add_data.sh DSRA_outputs2postgres failing on no arguments (line continuation error)
 
 ### Thursday, February 9, 2023
+Will - latest Docker stack build
+     - ran fine on DSRA branch, broke on master branch - somewhere around ruptures
+
+Drew - chasing up broken 'Contact Us' email not accepting external messages
+     - Riskprofiler French version contract amendment
+     - Perparing Meeting with Kibana Users and Infrastructure Canada
 
 ### Tuesday, February 14, 2023
 
