@@ -111,6 +111,16 @@ Drew - chasing up broken 'Contact Us' email not accepting external messages
 
 ### Tuesday, February 14, 2023
 
+Anthony - Some progress on DSRA renaming
+        - Some small tasks in linting
+        - rupture xml parsing script bug
+
+Will - re-built v1.4.4 on DSRA_processing branch and still found bug building on master branch
+     - successful build on v1.4.4 with master branch
+     - updates to README model-factory
+
+Drew - link checker github, generation on LISEZMOI file in Github actions
+
 ## Review:
 
 Thursday February 16, 2023
