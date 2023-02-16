@@ -121,6 +121,17 @@ Will - re-built v1.4.4 on DSRA_processing branch and still found bug building on
 
 Drew - link checker github, generation on LISEZMOI file in Github actions
 
+
+Thursday February 16, 2023
+
+Drew - Review Will's PR for model-factory and opendrr-api
+     - Meetings with DFC and INF Canada
+
+Anthony - Reviewing Will's PR
+        - 
+
+Will    - Editing up READMEs model-factory and opendrr-api
+
 ## Review:
 
 Thursday February 16, 2023
