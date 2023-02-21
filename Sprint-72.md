@@ -83,55 +83,26 @@ need to add National EP-curves to our supported datasets
 
 * [ ] Follow up AWS Account transfer from FGP to GSC:
     * Follow up with Glen Newton on:
-        - [ ] 
+        - [ ] Fresh SA&A and ATO
+        - [ ] Document with screenshots all of the required security controls
+        - [ ] Define a transfer strategy for:
+                 - Application Code (on Github no transfer required)
+                 - Cloud infrastructure code (gccode) 
+                 - Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery
 
 ## Demos:
-Drew    - DFC Kibana Demo 
+Drew    - KQL DFC Query
 Anthony - DSRA Github Pages
+        - Adding New Scenarios
 Will    - ?? Surprise 
 
 
 ## Scrums:
 
-### Tuesday, February 7, 2023
-Drew - Procurement French, follow-up with Phil/Habitat-7 
+### Thursday, February 23, 2023
 
-Anthony - Investigate Stack build issue, too low on Disk Space
-        - Investigating applying commit message to log to determine which 
-
-Will - bug in add_data.sh DSRA_outputs2postgres failing on no arguments (line continuation error)
-
-### Thursday, February 9, 2023
-Will - latest Docker stack build
-     - ran fine on DSRA branch, broke on master branch - somewhere around ruptures
-
-Drew - chasing up broken 'Contact Us' email not accepting external messages
-     - Riskprofiler French version contract amendment
-     - Perparing Meeting with Kibana Users and Infrastructure Canada
-
-### Tuesday, February 14, 2023
-
-Anthony - Some progress on DSRA renaming
-        - Some small tasks in linting
-        - rupture xml parsing script bug
-
-Will - re-built v1.4.4 on DSRA_processing branch and still found bug building on master branch
-     - successful build on v1.4.4 with master branch
-     - updates to README model-factory
-
-Drew - link checker github, generation on LISEZMOI file in Github actions
-
-
-Thursday February 16, 2023
-
-Drew - Review Will's PR for model-factory and opendrr-api
-     - Meetings with DFC and INF Canada
-
-Anthony - Reviewing Will's PR
-        - 
-
-Will    - Editing up READMEs model-factory and opendrr-api
+### Tuesday, February 28, 2023
 
 ## Review:
 
-Thursday February 16, 2023
+Thursday March 2, 2023
