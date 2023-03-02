@@ -112,14 +112,14 @@ need to add National EP-curves to our supported datasets
 * Anthony
     - [Fri 2023-02-24] Get-to-know-each-other 15-minute meeting with with Federal Science DataHub Team (summary in Slack DM)
     - Completed forms for onboarding
-    - Listened Pathways (to Reconciliation) and Black History Month meetings
-    - Still behind in DSRA renaming
+    - Listened to (1) Pathways to Reconciliation and (2) Black History Month meetings
+    - Still behind in DSRA renaming (sorry!)
 
 * Will
     - [Thu 2023-02-23] Merged [OpenDRR/model-factory#150](https://github.com/OpenDRR/model-factory/pull/150) for model-factory v1.4.4 release
     - [Thu 2023-02-23] Opened [OpenDRR/opendrr-api#243](https://github.com/OpenDRR/model-factory/pull/243) for upcoming opendrr-api v1.4.4 release (in sync with model-factory), awaiting review
     - Look into creation of opendrr-exposure-ancillary.7z.00[1-4] for the above
-    - Awaiting Anthony’s DSRA renaming and addition
+    - Preparing for stack build and asset generation with the new DSRA scenarios (Awaiting Anthony to finish DSRA renaming and addition)
 
 ## Review:
 
