@@ -103,9 +103,23 @@ need to add National EP-curves to our supported datasets
 
 ### Thursday, February 23, 2023
 
-* Drew
+* Drew:
+    - Following up with the RiskProfiler-H7 meeting yesterday which went quite well; waiting to hear from Makaila on helping with French translations
+    - Talking to David L. about RiskProfiler AWS from FGP to GSC transition; expected to be a pretty complicated process:
+      will need to go through the whole cloud intake process from scratch (as if it were a new application), to develop an MOU with CIOSB and CMSS, and to do a fresh SA&A from IT Security, etc.
+    - Big meeting on March 1st with David L., Arash, Steven M. (FGP), Glen N. (GSC IT), Malaika, Muran (?), Lauren...
+        - Recommend that we all join the meeting; will forward invite
+
 * Anthony
+    - (still finishing personal backlogs with Chinese School and Debian and spent little time on NRCan work)
+    - Completing forms related to onboarding
+    - Signed up for Federal Science DataHub (proof-of-concept stage) a while back; invited to meeting on Friday morning
+    - Replying to Docker account saying that I am not personally using Docker Desktop
+
 * Will
+    - Got Docker Desktop running in Windows on an AWS `c5.metal` (bare-metal) EC2 instance, which offers an option to offload some tasks when necessary, though his computer should be able to handle most of the workloads
+    - Heard back from Malaika on FGP signatures... (probably they are restarting the process)
+    - Asking for approval to merge [OpenDRR/model-factory#150](https://github.com/OpenDRR/model-factory/pull/150) for model-factory v1.4.4 release
 
 ### Tuesday, February 28, 2023
 
