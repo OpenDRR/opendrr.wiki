@@ -91,17 +91,35 @@ need to add National EP-curves to our supported datasets
                  - Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery
 
 ## Demos:
-Drew    - KQL DFC Query
-Anthony - DSRA Github Pages
-        - Adding New Scenarios
-Will    - ?? Surprise 
-
+* Drew
+    - KQL DFC Query
+* Anthony
+    - DSRA Github Pages
+    - Adding New Scenarios
+* Will
+    - ?? Surprise 
 
 ## Scrums:
 
 ### Thursday, February 23, 2023
 
+* Drew
+* Anthony
+* Will
+
 ### Tuesday, February 28, 2023
+
+* Anthony
+    - [Fri 2023-02-24] Get-to-know-each-other 15-minute meeting with with Federal Science DataHub Team (summary in Slack DM)
+    - Completed forms for onboarding
+    - Listened Pathways (to Reconciliation) and Black History Month meetings
+    - Still behind in DSRA renaming
+
+* Will
+    - [Thu 2023-02-23] Merged [OpenDRR/model-factory#150](https://github.com/OpenDRR/model-factory/pull/150) for model-factory v1.4.4 release
+    - [Thu 2023-02-23] Opened [OpenDRR/opendrr-api#243](https://github.com/OpenDRR/model-factory/pull/243) for upcoming opendrr-api v1.4.4 release (in sync with model-factory), awaiting review
+    - Look into creation of opendrr-exposure-ancillary.7z.00[1-4] for the above
+    - Awaiting Anthony’s DSRA renaming and addition
 
 ## Review:
 
