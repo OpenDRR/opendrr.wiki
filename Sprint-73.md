@@ -54,7 +54,7 @@ GitHub pages for new DSRA scenarios
 DSRA Scenario Names:
 * Fix DSRA Scenario Names (Anthony) 
     * [ ] Rename Files in earthquake-scenarios to common names as per https://github.com/OpenDRR/earthquake-scenarios-2022-jrimando-google-drive/blob/main/ScenarioReview_TH_Oct2022.xlsx
-    * [ ] Create change log to document rename - Anthony
+    * [ ] Create change log to document rename [OpenDRR/earthquake-scenarios#78](https://github.com/OpenDRR/earthquake-scenarios/issues/78) - Anthony
     * [ ] Updates to API/GeoPackages/VectorTiles etc. - sprint 73 (Drew Will)
 
 New Datasets
@@ -68,8 +68,8 @@ need to add National EP-curves to our supported datasets
 * [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will, Damon) - Sprint 72
     * https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
 
-* [ ] Follow up on NRCan blocking Github.io Downloads Page - Anthony
-       - [ ] McAfee/Trellix
+* [ ] Follow up on NRCan blocking opendrr.github.io Downloads Page - Anthony
+       - [ ] McAfee/Trellix, see [OpenDRR/opendrr#122](https://github.com/OpenDRR/opendrr/issues/122#issuecomment-1454227130)
 
 * [ ] Follow up AWS Account transfer from FGP to GSC:
     * Follow up with Glen Newton on:
@@ -81,9 +81,9 @@ need to add National EP-curves to our supported datasets
                  - Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery
 
 ## Demos:
-Anthony - DSRA New Scenarios
-Drew    - ????
-Will    - VS30 progress
+* Anthony - DSRA New Scenarios
+* Drew    - ????
+* Will    - VS30 progress
 
 
 ## Scrums:
