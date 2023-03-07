@@ -94,8 +94,8 @@ need to add National EP-curves to our supported datasets
 * Drew
     - KQL DFC Query
 * Anthony
-    - DSRA Github Pages
-    - Adding New Scenarios
+    - DSRA GitHub Pages
+    - ~~Adding New Scenarios~~ → Sprint 73
 * Will
     - ?? Surprise 
 
