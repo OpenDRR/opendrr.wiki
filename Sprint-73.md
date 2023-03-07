@@ -88,6 +88,16 @@ need to add National EP-curves to our supported datasets
 
 ## Scrums:
 
+## Tuesday March 7, 2023
+Anthony - Fixing add_data.sh stack build bugs
+        - Got advice from Damon re:DSRA pages
+
+Will - fixing add_data.sh stack build bugs
+     - New Scenario geopackages
+     - Starting on vector tile generation in EC2
+
+Drew - Following up with RP French, back end stuff done, Content to be added next week
+
 ### Thursday, March 9, 2023
 
 ### Tuesday, March 14, 2023
