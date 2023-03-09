@@ -99,6 +99,14 @@ Will - fixing add_data.sh stack build bugs
 Drew - Following up with RP French, back end stuff done, Content to be added next week
 
 ### Thursday, March 9, 2023
+Will - Meeting with Phil and industrial re: exposure models
+
+Drew - In the field next week 
+     - Awaiting french language content and new RP deployment
+     - Next RP static site generation and site deployment should be guided by Anthony but actually run by someone else
+
+Anthony - 
+
 
 ### Tuesday, March 14, 2023
 
