@@ -44,7 +44,8 @@ Tuesday, March 6, 2023 – Thursday, March 16, 2023
 
 FGP: 
 * [x] PSRA - in progress                                                    (Will - Waiting for CIO approval)
-* [ ] DSRA each scenario - adding 4x new scenarios v1.4.3 - in progress     (Will)
+* [x] DSRA each scenario - adding 4x new scenarios v1.4.3 - in progress (Will)
+* [x] DSRA each scenario - adding all 9 scenarios v1.4.4 - in progress (Will)
 * [x] NHSL
 * [x] Exposure
 
@@ -68,8 +69,8 @@ need to add National EP-curves to our supported datasets
 * [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will, Damon) - Sprint 72
     * https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
 
-* [ ] Follow up on NRCan blocking opendrr.github.io Downloads Page - Anthony
-       - [ ] McAfee/Trellix, see [OpenDRR/opendrr#122](https://github.com/OpenDRR/opendrr/issues/122#issuecomment-1454227130)
+* [x] Follow up on NRCan blocking opendrr.github.io Downloads Page - Anthony
+       - [x] McAfee/Trellix, see [OpenDRR/opendrr#122](https://github.com/OpenDRR/opendrr/issues/122#issuecomment-1454227130)
 
 * [ ] Follow up AWS Account transfer from FGP to GSC:
     * Follow up with Glen Newton on:
