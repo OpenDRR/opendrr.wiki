@@ -96,6 +96,13 @@ need to add National EP-curves to our supported datasets
 ## Scrums:
 
 ### Tuesday March 21, 2023
+Will    - Reviewing new links from Steve from FGP
+        - Integrating PSRA revisions - PR
+Anthony - Replace re-named geopackages
+        - looking at adding new scenarios (13 to run) 
+        -  
+Drew    - Started playing AWS ec2 for add_data.sh
+
 
 ### Thursday, March 23, 2023
 
