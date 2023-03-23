@@ -105,6 +105,16 @@ Drew    - Started playing AWS ec2 for add_data.sh
 
 
 ### Thursday, March 23, 2023
+Will - 5 updated DSRA scenarios into FGP
+     - Joost returned signed FGP paperwork
+     - Working on surficial data model
+
+Anthony - Slow progress on adding DSRA scenarios
+        - Reached out to Mathieu / admin with DPS Record
+
+Drew - French language translation buttons required
+     - AWS EC2 stack build
+     - 
 
 ### Tuesday March 28, 2023
 
