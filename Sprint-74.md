@@ -118,7 +118,15 @@ Drew - French language translation buttons required
 
 ### Tuesday March 28, 2023
 
+Anthony - getting AWS credentials back
+        - Started DSRA documentation
+        - Some blockers with ES import 
+        - RP French translation 
 
+Will - Updating FGP records - more complicated than anticipated
+
+Drew - Investigating use of podman 
+     - Opendrr stack build on AWS
 
 ## Review:
 
