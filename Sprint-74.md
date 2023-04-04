@@ -3,10 +3,10 @@ Tuesday, March 20, 2023 – Thursday, March 30, 2023
 # Sprint Goals:
 
 ## RiskProfiler
-- [ ] Link-checker in gh-actions - riskprofiler repo - Drew 
+- [ ] Link-checker in gh-actions - riskprofiler repo - Drew (Sprint-75)
     * Follow up on link-checker dead links - add issue to riskprofiler repo 
 
-- [ ] French Language Translation - Drew/Anthony/Makaila
+- [ ] French Language Translation - Drew/Anthony/Makaila (Sprint-75)
     * in progress
     * French tutorial session on March 14, 2023
     * all tech staff to obtain WP backend accounts
@@ -16,14 +16,14 @@ Tuesday, March 20, 2023 – Thursday, March 30, 2023
     * request Damon walk us through the branch workflow 
 
 - [ ] Tutorial with someone else running static site generation workflow - Anthony
-     * defer to french language deployment - backlog (Sprint 74/75)
+     * defer to french language deployment - backlog (Sprint 76)
 
-- [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (80% complete) - Anthony - backlog (Sprint 74/75)
+- [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (80% complete) - Anthony - backlog (Sprint 76)
      * defer to french language deployment
 
 ## GitHub
 
-- [ ] Run GH action to check for French READMEs (LISEZMOI) and open issue if missing - Drew/Anthony
+- [ ] Run GH action to check for French READMEs (LISEZMOI) and open issue if missing - Drew/Anthony (Sprint 75)
 - [ ] Write GH action to run DeepL and create LISEZMOI files on Changes to README (Sprint 75)   - Drew/Anthony (40-50% done) 
 
 - [ ] General update and review of all README LISEZMOI files and licenses
@@ -34,7 +34,7 @@ Tuesday, March 20, 2023 – Thursday, March 30, 2023
 
 ## Elasticsearch - Kibana - PostGIS
 
-* Wiki Document Required data sets for version/subversion release (Drew) - Sprint 74
+* Wiki Document Required data sets for version/subversion release (Drew) - Sprint 75
     * [ ] ES indices
     * [ ] pygeoapi config
     * [ ] vector tiles (Damon/Anthony)
@@ -42,9 +42,9 @@ Tuesday, March 20, 2023 – Thursday, March 30, 2023
 
 * [ ] Archive riskprofiler-cms repo (Anthony)
 
-* [ ] add_data.sh - check and build from local sql dump if present - backlog sprint 75 - (Anthony)
+* [x] add_data.sh - check and build from local sql dump if present - (Anthony)
 
-* [ ] Run stack build in EC2 full scripted with AWS CLI - Sprint 74 (Drew, Anthony) 
+* [ ] Run stack build in EC2 full scripted with AWS CLI - Sprint 75 (Drew, Anthony) 
 
 
 ## Data Dissemination
@@ -61,24 +61,24 @@ GitHub pages for new DSRA scenarios
 
 DSRA Scenario Names:
 * Fix DSRA Scenario Names (Anthony) 
-    * [ ] Rename Files in earthquake-scenarios to common names as per https://github.com/OpenDRR/earthquake-scenarios-2022-jrimando-google-drive/blob/main/ScenarioReview_TH_Oct2022.xlsx
+    * [x] Rename Files in earthquake-scenarios to common names as per https://github.com/OpenDRR/earthquake-scenarios-2022-jrimando-google-drive/blob/main/ScenarioReview_TH_Oct2022.xlsx
     * [ ] Create change log to document rename [OpenDRR/earthquake-scenarios#78](https://github.com/OpenDRR/earthquake-scenarios/issues/78) - Anthony
-    * [ ] Updates to API/GeoPackages/VectorTiles etc. - sprint 73 (Drew Will)
+    * [ ] Updates to API/GeoPackages/VectorTiles etc. - sprint 75 (Drew Will)
 
 New Datasets
 need to add National EP-curves to our supported datasets 
-* [ ] Add National EP-Curve Table to ES/PyGeoAPI - Drew
-* [ ] Add to GitHub Pages download page - Will
+* [ ] Add National EP-Curve Table to ES/PyGeoAPI - Drew (Sprint 75)
+* [ ] Add to GitHub Pages download page - Will (Sprint 75)
         - [ ] Review with Tiegan
 
 ## OpenDRR Administrative
 
-* [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will, Damon) - Sprint 74
+* [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will, Damon) - Sprint 75
     * https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
 
 
 * [ ] Follow up AWS Account transfer from FGP to GSC:
-    - [ ] Gate-0 Project Gating form (Drew)
+    - [ ] Gate-0 Project Gating form (Drew) (Sprint 75)
     * Follow up with Glen Newton on:
         - [ ] Fresh SA&A and ATO
         - [ ] Document with screenshots all of the required security controls
