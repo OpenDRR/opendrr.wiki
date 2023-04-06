@@ -94,6 +94,16 @@ need to add National EP-curves to our supported datasets
 ## Scrums:
 
 Thursday April 6, 2023
+Anthony - experimenting with FSDH
+        - setting up windows with aws sso and ssm
+        - problem with stack build DSRA naming
+        
+Will - Testing 13 scenarios, bug found
+     - next, generating geopackages and vector tiles
+
+Drew - Project Gating for migrating Gate-0 cloud intake
+     - Getting AWS working on windows
+
 
 Tuesday April 11, 2023
 
