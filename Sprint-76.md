@@ -23,21 +23,19 @@ Tuesday, April 19, 2023 – Monday, May 1, 2023
 
 
 - [ ] Tutorial with someone else running static site generation workflow - Anthony
-     * defer to french language deployment - backlog (Sprint 76)
+     * defer to french language deployment
 
-- [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (80% complete) - Anthony - backlog (Sprint 76)
+- [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (80% complete) - Anthony
      * defer to french language deployment
 
 ## GitHub
 
 - [ ] Run GH action to check for French READMEs (LISEZMOI) and open issue if missing - Drew/Anthony 
-- [ ] Write GH action to run DeepL and create LISEZMOI files on Changes to README (Sprint 76)   - Drew/Anthony (40-50% done) 
+- [ ] Write GH action to run DeepL and create LISEZMOI files on Changes to README (Sprint 77)   - Drew/Anthony (40-50% done) 
 
 - [ ] General update and review of all README LISEZMOI files and licenses
     - opendrr-api [ ], earthquake-scenarios [ ] (Drew)
     - python-env [ ] , riskprofiler [ ] (Anthony)
-
-- [ ] earthquake-scenarios PR-77 - Scenario Renaming
 
 ## Elasticsearch - Kibana - PostGIS
 
@@ -47,9 +45,9 @@ Tuesday, April 19, 2023 – Monday, May 1, 2023
     * [ ] vector tiles (Damon/Anthony)
     * https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
 
-* [ ] add_data.sh - check and build from local sql dump if present - (Anthony)
+* [ ] add_data.sh - check and build from local sql dump if present (Backlog - sprint 77) - (Anthony)
 
-* [ ] Run stack build in EC2 full scripted with AWS CLI (Drew, Anthony) 
+* [ ] Run stack build in EC2 full scripted with AWS CLI (Backlog - sprint 77) (Drew, Anthony) 
         - test build in podman
 
 
@@ -59,6 +57,7 @@ FGP:
 * [ ] PSRA - in progress                                                (Will - Waiting for CIO approval)
 * [x] DSRA each scenario - adding 4x new scenarios v1.4.3 - in progress (Will)
 * [x] DSRA each scenario - adding all 9 scenarios v1.4.4 - in progress  (Will)
+* [ ] DSRA each scenario - 13 new scenarios (Will)
 * [x] NHSL
 * [x] Exposure
 
@@ -67,7 +66,7 @@ GitHub pages for new DSRA scenarios
 
 DSRA Scenario Names:
 * Fix DSRA Scenario Names (Anthony) 
-    * [ ] Create change log to document rename [OpenDRR/earthquake-scenarios#78](https://github.com/OpenDRR/earthquake-scenarios/issues/78) - Anthony
+    * [x] Create change log to document rename [OpenDRR/earthquake-scenarios#78](https://github.com/OpenDRR/earthquake-scenarios/issues/78) - Anthony
     * [ ] Updates to API/GeoPackages/VectorTiles etc. (Drew Will)
 
 New Datasets
@@ -78,7 +77,7 @@ need to add National EP-curves to our supported datasets
 
 ## OpenDRR Administrative
 
-* [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will, Damon)
+* [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will)
     * https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
 
 
@@ -93,10 +92,16 @@ need to add National EP-curves to our supported datasets
                  - Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery
 
 ## Demos:
-* Anthony - 
-* Drew    - 
-* Will    - 
+* Anthony - Github pages or AWS 
+* Drew    - Gate-0 Project Gating Form
+* Will    - ???
 
 
 ## Scrums:
 
+Tuesday April 25, 2023
+
+Thursday April 27, 2023
+
+Review:
+May 1, 2023
