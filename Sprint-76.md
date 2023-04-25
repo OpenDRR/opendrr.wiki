@@ -100,6 +100,12 @@ need to add National EP-curves to our supported datasets
 ## Scrums:
 
 Tuesday April 25, 2023
+Drew - Cloud Intake Form
+Anthony - Reached out to Phil E. yesterday - most bugs appear to be fixed "99.5% complete"
+        - Following up on FSDH
+
+Will - v1.4.4 DSRA vector tiles complete
+     - updates to FGP records - hampered by telework
 
 Thursday April 27, 2023
 
