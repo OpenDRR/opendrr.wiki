@@ -108,6 +108,14 @@ Will - v1.4.4 DSRA vector tiles complete
      - updates to FGP records - hampered by telework
 
 Thursday April 27, 2023
+Anthony - DSRA scenario descriptions collated to wiki page
+        - fsdh datahub meetings
+        - French language feedback
+
+Drew - Project Gating Form Gate-0
+
+Will - Stuck out of VPN with 
+     - Reviewing FGP records for DSRA records, Phil to Review
 
 Review:
 May 1, 2023
