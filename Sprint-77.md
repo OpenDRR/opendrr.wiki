@@ -101,7 +101,7 @@ need to add National EP-curves to our supported datasets
 
 ## Scrums:
 
-Tuesday May 2, 2023
+### Tuesday May 2, 2023
 
 Will
 * Received signed form for seismic risk model, sent off in MyNRCan Services for CIO signature
@@ -113,7 +113,7 @@ Anthony
 - RiskProfiler with French translations is to be deployed on or before May 7, 2023, in time for Emergency Preparedness Week (May 7–13).
 - Random exploration with AWS webinars on cloud and CI/CD, etc.
 
-Thursday May 4, 2023
+### Thursday May 4, 2023
 
 Will
 * First 9 scenario FGP records sent to content review before publish (Phil L, Tiegan)
@@ -123,22 +123,27 @@ Anthony
 - Finished French translations of remaining strings (found in chart legends, maps, etc.) after H7 made those strings translatable.
 - Received latest WordPress database export from H7 early this morning, will try to deploy RC1 today, and aim to deploy an official www.RiskProfiler.ca (with French) release on May 6, 2023
 
-Tuesday May 9, 2023
+### Tuesday May 9, 2023
 
 Anthony
-- 
+- Underestimated required time and effort to get the bilingual www.RiskProfiler.ca static site export to work.  Issues encountered include:
+    1. Git repo not in sync with H7 dev web server due to automatic core and plugin upgrades and quick tests.  In particular, WordPress database export contains newer version of Simply Static table with extra `site_id` column which older version in PHP code could not handle.
+    2. Need to remove regenerate MO files for string translations, or commit what is automatically generated on the H7 dev web server
+    3. New absolute-to-relative path conversion with static site export
+- Released at around 7 a.m. on Sunday, May 7, sort of in time for Emergency Preparedness Week (May 7–13); largely functional but with remaining translations issues such as English links on French pages
+- To do: fix remaining translation issues
 
 Will
 * Received CIO signoff for seismic risk model record, sent page to content review before publish (Phil L, Tiegan). Sent form to Steve Smith (FGP)
 * 13 draft scenario pages are up on FGP, now preparing next step to get data ready in arcmap for esri rest. Build model in arcgis to help with some processes (create fgdb, reproject to epsg 3978 etc)
 
-Thursday May 11, 2023
+### Thursday May 11, 2023
 
-Tuesday May 16, 2023
+### Tuesday May 16, 2023
 
-Thursday May 18, 2023
+### Thursday May 18, 2023
 
-Tuesday May 25, 2023
+### Tuesday May 25, 2023
 
-Review:
+## Review:
 May 25, 2023
