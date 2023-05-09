@@ -108,13 +108,25 @@ Will
 * Preparing new FGP records for the new 13 scenarios
 * Getting extents for the 13 scenarios (sauid, csd, 5km), used in FGP record (sauid) and later on for riskprofiler dataset wiki page (sauid, csd, 5km)
 
+Anthony
+- Worked with H7 to resolve discovered issues regarding French translations found on H7 RiskProfiler dev site
+- RiskProfiler with French translations is to be deployed on or before May 7, 2023, in time for Emergency Preparedness Week (May 7–13).
+- Random exploration with AWS webinars on cloud and CI/CD, etc.
+
 Thursday May 4, 2023
 
 Will
 * First 9 scenario FGP records sent to content review before publish (Phil L, Tiegan)
 * 13 scenario extents, the new 5km hexgrids needs to be reprojected to get lat/long extents. Build simple model in qgis to help with this process
 
+Anthony
+- Finished French translations of remaining strings (found in chart legends, maps, etc.) after H7 made those strings translatable.
+- Received latest WordPress database export from H7 early this morning, will try to deploy RC1 today, and aim to deploy an official www.RiskProfiler.ca (with French) release on May 6, 2023
+
 Tuesday May 9, 2023
+
+Anthony
+- 
 
 Will
 * Received CIO signoff for seismic risk model record, sent page to content review before publish (Phil L, Tiegan). Sent form to Steve Smith (FGP)
