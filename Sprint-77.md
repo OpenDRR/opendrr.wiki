@@ -106,10 +106,12 @@ Will
 * Received signed form for seismic risk model, sent off in MyNRCan Services for CIO signature
 * Preparing new FGP records for the new 13 scenarios
 * Getting extents for the 13 scenarios (sauid, csd, 5km), used in FGP record (sauid) and later on for riskprofiler dataset wiki page (sauid, csd, 5km)
+
 Thursday May 4, 2023
 Will
 * First 9 scenario FGP records sent to content review before publish (Phil L, Tiegan)
 * 13 scenario extents, the new 5km hexgrids needs to be reprojected to get lat/long extents. Build simple model in qgis to help with this process
+
 Tuesday May 9, 2023
 Will
 * Received CIO signoff for seismic risk model record, sent page to content review before publish (Phil L, Tiegan). Sent form to Steve Smith (FGP)
