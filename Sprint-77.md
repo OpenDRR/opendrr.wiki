@@ -141,8 +141,12 @@ Will
 
 Will
 * 13 scenarios - finished english layer prep in mxd, working to finish the french mxd version.
-* Tiegan approved PR for PSRA (added v1.4.4 3857 packages to the repo). Will merge later today.
-* Old PR from Tiegan from August 2022 needs to be reviewed, one of the folder names is renamed _beta and will break the workflow for psra build. Will add an issue, but in the mean time it is okay since I there is no new updates for PSRA thus no need to rebuild psra anytime soon?
+* Tiegan approved [PR for PSRA (added v1.4.4 3857 packages to the repo)](https://github.com/OpenDRR/seismic-risk-model/pull/101). Will merge later today.
+* [Old PR from Tiegan from August 2022](https://github.com/OpenDRR/seismic-risk-model/pull/92) needs to be reviewed, one of the folder names is renamed _beta and will break the workflow for psra build. Will add an issue, but in the mean time it is okay since I there is no new updates for PSRA thus no need to rebuild psra anytime soon?
+
+Anthony
+- Investigating RiskProfiler [Learn More carousel cards mismatch issue](https://github.com/OpenDRR/riskprofiler/issues/118). Attempts to update the card list results in "No items found.", traced to an undesired `(wp_posts.post_status = 'inherit')` condition in the resulting SQL query.
+- To fix remaining translation issues
 
 ### Tuesday May 16, 2023
 
