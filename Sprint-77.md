@@ -149,6 +149,14 @@ Anthony
 - To fix remaining translation issues
 
 ### Tuesday May 16, 2023
+Drew - starting project gating
+
+Anthony - Still fixing bugs in Static Site
+        - fixing seismic risk model repo merge conflict
+
+Will - Tiegan PR seismic risk model
+     - finished MXD and data prep for DSRA FGP records - sent to Steve Smith
+     - 
 
 ### Thursday May 18, 2023
 
