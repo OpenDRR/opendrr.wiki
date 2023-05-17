@@ -1,4 +1,4 @@
-Tuesday, May 1, 2023 – Monday, May 25, 2023
+Tuesday, May 1, 2023 – Thursday, May 25, 2023
 
 # Sprint Goals:
 
@@ -160,7 +160,7 @@ Will - Tiegan PR seismic risk model
 
 ### Thursday May 18, 2023
 
-### Tuesday May 25, 2023
+### Tuesday May 23, 2023
 
 ## Review:
-May 25, 2023
+Thursday May 25, 2023
