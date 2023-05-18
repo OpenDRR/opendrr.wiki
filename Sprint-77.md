@@ -159,6 +159,9 @@ Will - Tiegan PR seismic risk model
      - 
 
 ### Thursday May 18, 2023
+Anthony - Updating Riskprofiler deployment documentation
+
+Drew - Working through RiskProfiler SA&A Process Cloud intake 
 
 ### Tuesday May 23, 2023
 
