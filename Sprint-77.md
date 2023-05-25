@@ -171,5 +171,10 @@ Anthony
 - To fill in PSPM with Kaz on Tuesday afternoon
 - To give a 5-minute presentation on our initial experience with Federal Science DataHub Proof-of-Concept at a "Research IT Policy Project Working Group" meeting on Wednesday
 
+### Thursday May 25, 2023
+
+Will
+- Heard back from Steve (FGP), initial ESRI rest services are setup for the 13 new scenarios. Will be looking into the services, and starting to add them to the new FGP records
+
 ## Review:
 Thursday May 25, 2023
