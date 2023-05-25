@@ -159,11 +159,17 @@ Will - Tiegan PR seismic risk model
      - 
 
 ### Thursday May 18, 2023
-Anthony - Updating Riskprofiler deployment documentation
+Anthony - Updating RiskProfiler deployment documentation
 
 Drew - Working through RiskProfiler SA&A Process Cloud intake 
 
 ### Tuesday May 23, 2023
+
+Anthony
+- Continued (a little bit) with preparing RiskProfiler deployment tutorials
+- Followed instructions at https://zwbetz.com/make-a-hugo-blog-from-scratch/ to learn more about Hugo layouts template.
+- To fill in PSPM with Kaz on Tuesday afternoon
+- To give a 5-minute presentation on our initial experience with Federal Science DataHub Proof-of-Concept at a "Research IT Policy Project Working Group" meeting on Wednesday
 
 ## Review:
 Thursday May 25, 2023
