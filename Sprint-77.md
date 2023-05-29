@@ -6,12 +6,10 @@ Tuesday, May 1, 2023 – Thursday, May 25, 2023
 - [ ] Link-checker in gh-actions - riskprofiler repo
     * Follow up on link-checker dead links - add issue to riskprofiler repo  - Anthony
 
-- [ ] French Language Translation - Drew/Anthony
-    * in progress
-    * French tutorial session on March 14, 2023
-    * all tech staff to obtain WP backend accounts
-    * Prepare
-    * Latest commit was 2 weeks ago
+- [x] French Language Translation - Drew/Anthony
+    * [ ] French tutorial session on March 14, 2023
+    * [ ] all tech staff to obtain WP backend accounts
+
 
 - [ ] Add additional DSRA scenarios Drew/Will/Anthony
     * opendrr-api/model-factory v1.4.4 (PR Pending) [ ] (Drew/Will)
@@ -24,10 +22,10 @@ Tuesday, May 1, 2023 – Thursday, May 25, 2023
 
 
 - [ ] Tutorial with someone else running static site generation workflow - Anthony
-     * defer to french language deployment
 
-- [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (80% complete) - Anthony
-     * defer to french language deployment
+
+- [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (85% complete) - Anthony
+
 
 ## GitHub
 
@@ -55,10 +53,10 @@ Tuesday, May 1, 2023 – Thursday, May 25, 2023
 ## Data Dissemination
 
 FGP: 
-* [ ] PSRA - in progress                                                (Will - Waiting for CIO approval)
+* [ ] PSRA - in progress                                                (Will - Waiting for CIO approval) - sent for review Phil/Tiegan
 * [x] DSRA each scenario - adding 4x new scenarios v1.4.3 - in progress (Will)
 * [x] DSRA each scenario - adding all 9 scenarios v1.4.4 - in progress  (Will)
-* [ ] DSRA each scenario - 13 new scenarios (Will)
+* [ ] DSRA each scenario - 13 new scenarios (Will) - ESRI links available, ready to be sent for review
 * [x] NHSL
 * [x] Exposure
 
@@ -84,14 +82,14 @@ need to add National EP-curves to our supported datasets
 
 
 * [ ] Follow up AWS Account transfer from FGP to GSC:
-    - [ ] Gate-0 Project Gating form (Drew)
-    * Follow up with Glen Newton on:
-        - [ ] Fresh SA&A and ATO
-        - [ ] Document with screenshots all of the required security controls
-        - [ ] Define a transfer strategy for:
-                 - Application Code (on Github no transfer required)
-                 - Cloud infrastructure code (gccode) 
-                 - Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery
+    - [ ] Gate-0 Project Gating form (Drew) potentially no longer relevant
+    * Follow up with Glen Newton on: - ON HOLD
+        - [ ] Fresh SA&A and ATO - ON HOLD
+        - [ ] Document with screenshots all of the required security controls - ON HOLD
+        - [ ] Define a transfer strategy for: - ON HOLD
+                 - Application Code (on Github no transfer required) - ON HOLD
+                 - Cloud infrastructure code (gccode)  - ON HOLD
+                 - Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery - ON HOLD
 
 ## Demos:
 * Anthony - ???
