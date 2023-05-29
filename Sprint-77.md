@@ -176,5 +176,9 @@ Anthony
 Will
 - Heard back from Steve (FGP), initial ESRI rest services are setup for the 13 new scenarios. Will be looking into the services, and starting to add them to the new FGP records
 
+Anthony
+- Gave a 5-minute presentation on our initial experience with Federal Science DataHub Proof-of-Concept at a "Research IT Policy Project Working Group" meeting on Wednesday
+- Making last-minute preparations for RiskProfiler Tutorial #1
+
 ## Review:
-Thursday May 25, 2023
+~~Thursday May 25, 2023~~ Monday May 29, 2023
