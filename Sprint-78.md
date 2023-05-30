@@ -1,0 +1,124 @@
+Wednesday, May 31, 2023 – Thursday, June ??, 2023
+
+# Sprint Goals:
+
+## RiskProfiler
+- [ ] Link-checker in gh-actions - riskprofiler repo
+    * Follow up on link-checker dead links - add issue to riskprofiler repo  - Anthony
+
+- [x] French Language Translation - Drew/Anthony
+    * [ ] French tutorial session on March 14, 2023
+    * [ ] all tech staff to obtain WP backend accounts
+
+
+- [ ] Add additional DSRA scenarios Drew/Will/Anthony
+    * opendrr-api/model-factory v1.4.4 (PR Pending) [ ] (Drew/Will)
+    * request Damon walk us through the branch workflow 
+    * 13 new Scenarios - Vector Tiles [x]
+                       - GeoPackages [x]
+                       - ES Indices [ ]
+                       - Pygeoapi records [ ]
+                       - Add to release Assets
+
+
+- [ ] Tutorial with someone else running static site generation workflow - Anthony
+
+
+- [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (85% complete) - Anthony
+
+
+## GitHub
+
+- [ ] Run GH action to check for French READMEs (LISEZMOI) and open issue if missing (Backlog) - Drew/Anthony 
+- [ ] Write GH action to run DeepL and create LISEZMOI files on Changes to README (Backlog)   - Drew/Anthony (40-50% done) 
+
+- [ ] General update and review of all README LISEZMOI files and licenses
+    - opendrr-api [ ], earthquake-scenarios [ ] (Drew)
+    - python-env [ ] , riskprofiler [ ] (Anthony)
+
+## Elasticsearch - Kibana - PostGIS
+
+* Wiki Document Required data sets for version/subversion release (Drew)
+    * [ ] ES indices
+    * [ ] pygeoapi config
+    * [ ] vector tiles (Damon/Anthony)
+    * https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
+
+* [ ] add_data.sh - check and build from local sql dump if present (Backlog) - (Anthony)
+
+* [ ] Run stack build in EC2 full scripted with AWS CLI (Backlog) (Drew, Anthony) 
+        - test build in podman
+
+
+## Data Dissemination
+
+FGP: 
+* [ ] PSRA - in progress                                                (Will - Waiting for CIO approval) - sent for review Phil/Tiegan
+* [x] DSRA each scenario - adding 4x new scenarios v1.4.3 - in progress (Will)
+* [x] DSRA each scenario - adding all 9 scenarios v1.4.4 - in progress  (Will)
+* [ ] DSRA each scenario - 13 new scenarios (Will) - ESRI links available, ready to be sent for review
+* [x] NHSL
+* [x] Exposure
+
+OpenDRR Web Portal (GitHub Pages):
+* [ ] Revamp <https://opendrr.github.io/en/> (<https://opendrr.github.io/fr/>) to make them official-looking (especially it is often referred to in GSC slide decks)
+    * [ ] Upgrade to latest GCWeb for Jekyll
+    * [ ] Add proper links and contents
+    * [ ] Improve design
+
+GitHub pages for new DSRA scenarios
+* [ ] Add new GitHub page for each DSRA scenario (Anthony, Will)
+
+DSRA Scenario Names:
+* Fix DSRA Scenario Names (Anthony) 
+    * [x] Create change log to document rename [OpenDRR/earthquake-scenarios#78](https://github.com/OpenDRR/earthquake-scenarios/issues/78) - Anthony
+    * [ ] Updates to API/ (Drew/Anthony)
+    * [x] GeoPackages/VectorTiles etc. (Anthony/Will)
+
+New Datasets
+need to add National EP-curves to our supported datasets 
+* [ ] Add National EP-Curve Table to ES/PyGeoAPI (backlog) - Drew 
+* [ ] Add to GitHub Pages download page (backlog) - Will
+        - [ ] Review with Tiegan
+
+## OpenDRR Administrative
+
+* [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will)
+    * https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
+
+
+* [ ] Follow up AWS Account transfer from FGP to GSC:
+    - [ ] Gate-0 Project Gating form (Drew) potentially no longer relevant
+    * Follow up with Glen Newton on: - ON HOLD
+        - [ ] Fresh SA&A and ATO - ON HOLD
+        - [ ] Document with screenshots all of the required security controls - ON HOLD
+        - [ ] Define a transfer strategy for: - ON HOLD
+                 - Application Code (on Github no transfer required) - ON HOLD
+                 - Cloud infrastructure code (gccode)  - ON HOLD
+                 - Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery - ON HOLD
+
+## Demos:
+* Anthony - ???
+* Drew    - ???
+* Will    - ???
+
+
+## Scrums:
+
+### Thursday, June 1, 2023
+
+### Tuesday, June 6, 2023
+
+### Thursday, June 8, 2023
+
+### Tuesday, June 13, 2023
+
+### Thursday, June 15, 2023
+
+### Tuesday, June 20, 2023
+
+### Thursday, June 22, 2023
+
+## Review:
+
+Thursday, June ??, 2023
