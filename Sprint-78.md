@@ -109,6 +109,18 @@ need to add National EP-curves to our supported datasets
 ## Scrums:
 
 ### Thursday, June 1, 2023
+## Anthony
+- Fix github.io page, Fix portal page, catch up on latest version on GCWeb.
+- Will contact Arash.
+
+## Will
+- Continue work on FGP pages (13 scenarios).
+- Create issue for PR for earthquake scenarios to get newest geopackages into assets for use in FGP records.
+
+## Drew
+- Ran stack build on AWS, if all goes well, will dump the indexes.
+- Work on documentation.
+
 
 ### Tuesday, June 6, 2023
 
