@@ -1,4 +1,4 @@
-Wednesday, May 31, 2023 – Thursday, June ??, 2023
+Monday, June 12, 2023 – Thursday, June 22, 2023 (tentative)
 
 # Sprint Goals:
 
@@ -35,7 +35,7 @@ Wednesday, May 31, 2023 – Thursday, June ??, 2023
 - [ ] General update and review of all README LISEZMOI files and licenses
     - [ ] opendrr-api (Drew)
     - [ ] earthquake-scenarios (Drew)
-    - [x] seismic-risk-model (Anthony)
+    - [ ] seismic-risk-model (Anthony) - README/LISEZMOI done (PR pending); to figure out where to add French licence.
     - [ ] python-env (Anthony)
     - [ ] riskprofiler (Anthony)
 
@@ -89,7 +89,6 @@ need to add National EP-curves to our supported datasets
 * [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will)
     * https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
 
-
 * [ ] Follow up AWS Account transfer from FGP to GSC:
     - [ ] Gate-0 Project Gating form (Drew) potentially no longer relevant
     * Follow up with Glen Newton on: - ON HOLD
@@ -99,6 +98,11 @@ need to add National EP-curves to our supported datasets
                  - Application Code (on Github no transfer required) - ON HOLD
                  - Cloud infrastructure code (gccode)  - ON HOLD
                  - Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery - ON HOLD
+
+- [ ] Study the technical aspects of AWS Account transfer and practise
+    - [ ] Ask Arash to give us a Quick-Start Tutorial session
+    - [ ] Try our hands on AWS CloudFormation etc. with LocalStack
+    - [ ] Explore migrating from CloudFormation CDK
 
 ## Demos:
 * Anthony - ???
@@ -110,12 +114,13 @@ need to add National EP-curves to our supported datasets
 
 ### Thursday, June 1, 2023
 ## Anthony
-- Fix github.io page, Fix portal page, catch up on latest version on GCWeb.
-- Will contact Arash.
+- Made minor fixes (e.g. French punctuations) for https://opendrr.github.io/seismic-risk-model GitHub Pages
+- Studying latest version on GCWeb and gcweb-jekyll; to update all our GitHub Pages with latest GCWeb starting with our https://opendrr.github.io/ portal page
+- Will contact Arash for quick tutorial session on AWS Account migration
 
 ## Will
 - Continue work on FGP pages (13 scenarios).
-- Create issue for PR for earthquake scenarios to get newest geopackages into assets for use in FGP records.
+- Create issue for PR for earthquake-scenarios to get newest geopackages into assets for use in FGP records.
 
 ## Drew
 - Ran stack build on AWS, if all goes well, will dump the indexes.
@@ -132,8 +137,6 @@ need to add National EP-curves to our supported datasets
 
 ### Tuesday, June 20, 2023
 
-### Thursday, June 22, 2023
-
 ## Review:
 
-Thursday, June ??, 2023
+Thursday, June 22, 2023 (tentative)
