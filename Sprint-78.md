@@ -33,8 +33,11 @@ Wednesday, May 31, 2023 – Thursday, June ??, 2023
 - [ ] Write GH action to run DeepL and create LISEZMOI files on Changes to README (Backlog)   - Drew/Anthony (40-50% done) 
 
 - [ ] General update and review of all README LISEZMOI files and licenses
-    - opendrr-api [ ], earthquake-scenarios [ ] (Drew)
-    - python-env [ ] , riskprofiler [ ] (Anthony)
+    - [ ] opendrr-api (Drew)
+    - [ ] earthquake-scenarios (Drew)
+    - [x] seismic-risk-model (Anthony)
+    - [ ] python-env (Anthony)
+    - [ ] riskprofiler (Anthony)
 
 ## Elasticsearch - Kibana - PostGIS
 
