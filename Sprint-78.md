@@ -130,6 +130,13 @@ need to add National EP-curves to our supported datasets
 ### Tuesday, June 6, 2023
 
 ### Thursday, June 8, 2023
+Drew - Back from leave
+     - 
+
+Will - 13 Scenarios ready in FGP, publish request
+
+Anthony - Discussing plans to migrate RiskProfiler from FGP AWS to StatsCan Azure
+
 
 ### Tuesday, June 13, 2023
 
