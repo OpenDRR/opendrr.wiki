@@ -1,15 +1,10 @@
-Monday, June 12, 2023 – Thursday, June 22, 2023 (tentative)
+Monday, June 12, 2023 – Thursday, June 26, 2023 (tentative)
 
 # Sprint Goals:
 
 ## RiskProfiler
 - [ ] Link-checker in gh-actions - riskprofiler repo
     * Follow up on link-checker dead links - add issue to riskprofiler repo  - Anthony
-
-- [x] French Language Translation - Drew/Anthony
-    * [ ] French tutorial session on March 14, 2023
-    * [ ] all tech staff to obtain WP backend accounts
-
 
 - [ ] Add additional DSRA scenarios Drew/Will/Anthony
     * opendrr-api/model-factory v1.4.4 (PR Pending) [ ] (Drew/Will)
@@ -20,9 +15,7 @@ Monday, June 12, 2023 – Thursday, June 22, 2023 (tentative)
                        - Pygeoapi records [ ]
                        - Add to release Assets
 
-
-- [ ] Tutorial with someone else running static site generation workflow - Anthony
-
+- [ ] Tutorial with someone else running static site generation workflow: Monday June 19, 2023 - Anthony
 
 - [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (85% complete) - Anthony
 
@@ -64,23 +57,20 @@ FGP:
 * [x] Exposure
 
 OpenDRR Web Portal (GitHub Pages):
-* [ ] Revamp <https://opendrr.github.io/en/> (<https://opendrr.github.io/fr/>) to make them official-looking (especially it is often referred to in GSC slide decks)
-    * [ ] Upgrade to latest GCWeb for Jekyll
-    * [ ] Add proper links and contents
-    * [ ] Improve design
+* [ ] Revamp <https://opendrr.github.io/en/> (<https://opendrr.github.io/fr/>) to make them official-looking (especially it is often referred to in GSC slide decks) - Anthony (backlog)
+    * [ ] Upgrade to latest GCWeb for Jekyll - Anthony (backlog)
+    * [ ] Add proper links and contents - Anthony (backlog)
 
 GitHub pages for new DSRA scenarios
 * [ ] Add new GitHub page for each DSRA scenario (Anthony, Will)
 
 DSRA Scenario Names:
 * Fix DSRA Scenario Names (Anthony) 
-    * [x] Create change log to document rename [OpenDRR/earthquake-scenarios#78](https://github.com/OpenDRR/earthquake-scenarios/issues/78) - Anthony
     * [ ] Updates to API/ (Drew/Anthony)
-    * [x] GeoPackages/VectorTiles etc. (Anthony/Will)
 
 New Datasets
 need to add National EP-curves to our supported datasets 
-* [ ] Add National EP-Curve Table to ES/PyGeoAPI (backlog) - Drew 
+* [ ] Add National EP-Curve Table to ES/PyGeoAPI - Drew 
 * [ ] Add to GitHub Pages download page (backlog) - Will
         - [ ] Review with Tiegan
 
@@ -131,19 +121,18 @@ need to add National EP-curves to our supported datasets
 
 ### Thursday, June 8, 2023
 Drew - Back from leave
-     - 
 
 Will - 13 Scenarios ready in FGP, publish request
 
 Anthony - Discussing plans to migrate RiskProfiler from FGP AWS to StatsCan Azure
 
 
-### Tuesday, June 13, 2023
-
 ### Thursday, June 15, 2023
 
 ### Tuesday, June 20, 2023
 
+### Thursday, June 22, 2023
+
 ## Review:
 
-Thursday, June 22, 2023 (tentative)
+Monday, June 26, 2023
