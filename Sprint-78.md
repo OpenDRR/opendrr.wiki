@@ -1,4 +1,4 @@
-Monday, June 12, 2023 – Thursday, June 26, 2023 (tentative)
+Monday, June 12, 2023 – Monday, June 26, 2023
 
 # Sprint Goals:
 
