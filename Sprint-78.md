@@ -128,6 +128,16 @@ Anthony - Discussing plans to migrate RiskProfiler from FGP AWS to StatsCan Azur
 
 
 ### Thursday, June 15, 2023
+Anthony - Slowly working on earthquake scenarios
+        - wrote python script to take Will's extents to append entries to RiskProfiler Data page
+        - Seismic Risk Model PR merged - renaming issues "beta" 
+
+Drew - 13 Scenario ES indices dumping to json
+     - Approving Will's PR 
+
+Will - Working on documentation for Process for Adding New DSRA Scenarios
+
+
 
 ### Tuesday, June 20, 2023
 
