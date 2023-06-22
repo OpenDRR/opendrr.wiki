@@ -140,8 +140,11 @@ Will - Working on documentation for Process for Adding New DSRA Scenarios
 
 
 ### Tuesday, June 20, 2023
-
+missing
 ### Thursday, June 22, 2023
+Anthony - FSDH, meeting with other research scientists (PGC) on high performance clusters etc, follow up on DPS (for AWS), starting review on github pages for additional 13 scenarios, AWS training
+
+Will - working in sql workflow (have not started), starting liquifaction project with Phil L, SDM, 9 scenarios and seismic risk approved and released on open.canada.ca, check for french translation for 13 scenarios
 
 ## Review:
 
