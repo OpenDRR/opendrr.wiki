@@ -3,21 +3,23 @@ Monday, June 12, 2023 – Monday, June 26, 2023
 # Sprint Goals:
 
 ## RiskProfiler
-- [ ] Link-checker in gh-actions - riskprofiler repo
+- [ ] Link-checker in gh-actions - riskprofiler repo - Sprint 79 
     * Follow up on link-checker dead links - add issue to riskprofiler repo  - Anthony
 
 - [ ] Add additional DSRA scenarios Drew/Will/Anthony
-    * opendrr-api/model-factory v1.4.4 (PR Pending) [ ] (Drew/Will)
-    * request Damon walk us through the branch workflow 
-    * 13 new Scenarios - Vector Tiles [x]
-                       - GeoPackages [x]
-                       - ES Indices [ ]
-                       - Pygeoapi records [ ]
-                       - Add to release Assets
+    * [x] opendrr-api/model-factory v1.4.4 (PR Pending)  (Drew/Will)
+    * [ ] request Damon walk us through the branch workflow - no longer required
+    * 13 new Scenarios - [x] Vector Tiles     
+                       - [x] GeoPackages      
+                       - [ ] ES Indices       
+                       - [ ] Pygeoapi records 
+                       - [ ] Add to release Assets  
+                       - [ ] Scenario Descriptions in need of Translation  
+    * [ ] Request Damon walk us through GitHub pages workflow - Sprint 79
 
-- [ ] Tutorial with someone else running static site generation workflow: Monday June 19, 2023 - Anthony
+- [x] Tutorial with someone else running static site generation workflow: Tuesday June 27, 2023 - Anthony
 
-- [ ] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (85% complete) - Anthony
+- [x] Document deployment process, see [Procedure to update RiskProfiler website](https://github.com/OpenDRR/SOPs/wiki/Procedure-to-update-RiskProfiler-website#h7-riskprofiler) (85% complete) - Anthony
 
 
 ## GitHub
@@ -25,7 +27,7 @@ Monday, June 12, 2023 – Monday, June 26, 2023
 - [ ] Run GH action to check for French READMEs (LISEZMOI) and open issue if missing (Backlog) - Drew/Anthony 
 - [ ] Write GH action to run DeepL and create LISEZMOI files on Changes to README (Backlog)   - Drew/Anthony (40-50% done) 
 
-- [ ] General update and review of all README LISEZMOI files and licenses
+- [ ] General update and review of all README LISEZMOI files and licenses - Sprint 79
     - [ ] opendrr-api (Drew)
     - [ ] earthquake-scenarios (Drew)
     - [ ] seismic-risk-model (Anthony) - README/LISEZMOI done (PR pending); to figure out where to add French licence.
@@ -35,9 +37,9 @@ Monday, June 12, 2023 – Monday, June 26, 2023
 ## Elasticsearch - Kibana - PostGIS
 
 * Wiki Document Required data sets for version/subversion release (Drew)
-    * [ ] ES indices
-    * [ ] pygeoapi config
-    * [ ] vector tiles (Damon/Anthony)
+    * [ ] ES indices - Sprint 79
+    * [ ] pygeoapi config - Sprint 79
+    * [x] vector tiles (Damon/Anthony)
     * https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
 
 * [ ] add_data.sh - check and build from local sql dump if present (Backlog) - (Anthony)
@@ -49,7 +51,7 @@ Monday, June 12, 2023 – Monday, June 26, 2023
 ## Data Dissemination
 
 FGP: 
-* [ ] PSRA - in progress                                                (Will - Waiting for CIO approval) - sent for review Phil/Tiegan
+* [x] PSRA - in progress                                                (Will - Waiting for CIO approval) - sent for review Phil/Tiegan
 * [x] DSRA each scenario - adding 4x new scenarios v1.4.3 - in progress (Will)
 * [x] DSRA each scenario - adding all 9 scenarios v1.4.4 - in progress  (Will)
 * [ ] DSRA each scenario - 13 new scenarios (Will) - ESRI links available, ready to be sent for review
