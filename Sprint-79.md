@@ -107,7 +107,15 @@ need to add National EP-curves to our supported datasets
 ## Scrums:
 
 Scrum Notes:
-Will - Followed up with Phil, DSRA translations
-     - 
 
-Anthony - 
+June 27, 2023
+Will - Followed up with Phil, DSRA translations
+     - Filling out SQL documentation
+
+Anthony - Attempting WSL install on NRCan windows environment
+        - Scheduling meeting with Arash 
+        - studying terraform/cloud formation
+        - Looking into Github pages, simplifying Damon's code for DSRA too many if/else statements
+
+Drew - ElasticSearch
+     - postgresql course opportunity potential
