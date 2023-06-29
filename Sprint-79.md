@@ -15,13 +15,13 @@ Monday, June 26, 2023 – Monday, July 24, 2023
                        - [ ] Scenario Descriptions in need of Translation - Will/Phil  
     * [ ] Request Damon walk us through GitHub pages workflow - Anthony
 
-- [ ] Fix bug with French Language Carousel 'En savoir plus' - Anthony
+- [ ] Fix bug with French Language Carousel 'En savoir plus' ([OpenDRR/riskprofiler#118](https://github.com/OpenDRR/riskprofiler/issues/118)) - Anthony
 - [ ] AWS Environment Familiarization with Arash - Anthony/Drew/Will
-- [ ] OpenDRR Traffic Stats:
-      - [ ] Stats for Riskprofiler - Anthony/Drew/Arash
-      - [ ] Stats for Asset Downloads - Anthony
+- [ ] OpenDRR Traffic Stats ([OpenDRR/opendrr#140](https://github.com/OpenDRR/opendrr/issues/140)):
+    - [ ] Stats for Riskprofiler (AWS) - Anthony/Drew/Arash
+    - [ ] Stats for Asset Downloads (GitHub) - Anthony
 - [ ] RiskProfiler Cloud Bill - investigate resource usage on Dev/Staging - Anthony
-- [ ] Review Github LFS costs
+- [ ] Review GitHub LFS costs
 
 ## GitHub
 
@@ -108,14 +108,32 @@ need to add National EP-curves to our supported datasets
 
 Scrum Notes:
 
-June 27, 2023
-Will - Followed up with Phil, DSRA translations
-     - Filling out SQL documentation
+### Tuesday, June 27, 2023
 
-Anthony - Attempting WSL install on NRCan windows environment
-        - Scheduling meeting with Arash 
-        - studying terraform/cloud formation
-        - Looking into Github pages, simplifying Damon's code for DSRA too many if/else statements
+Will
+- Followed up with Phil, DSRA translations
+- Filling out SQL documentation
 
-Drew - ElasticSearch
-     - postgresql course opportunity potential
+Anthony
+- Attempting WSL2 install on NRCan Windows environment (NRCan IT support)
+- Scheduling meeting with Arash 
+- studying Terraform/CloudFormation
+- Looking into DSRA GitHub pages, finding ways to simplify too many if/else statements
+
+Drew
+- Elasticsearch
+- PostgreSQL course opportunity potential
+
+### Thursday, June 29, 2023
+
+### Tuesday, July 4, 2023
+
+### Thursday, July 6, 2023
+
+### Tuesday, July 11, 2023
+
+### Thursday, July 13, 2023
+
+### Tuesday, July 18, 2023
+
+### Thursday, July 21, 2023
