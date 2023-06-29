@@ -125,6 +125,14 @@ Drew
 - PostgreSQL course opportunity potential
 
 ### Thursday, June 29, 2023
+Anthony - Draft page for Canflood.github.io landing page
+        - Testing out localstack, trying cloudformation scripts
+        - WSL2 working 
+
+Will - Out for RP Migration meeting
+
+Drew - RP MOU With PS/Stats
+     - Playing around with ES indices /dump
 
 ### Tuesday, July 4, 2023
 
