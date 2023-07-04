@@ -135,6 +135,12 @@ Drew - RP MOU With PS/Stats
      - Playing around with ES indices /dump
 
 ### Tuesday, July 4, 2023
+Drew - RP MOU Lift & Shift requirements
+
+Will - SQL Workflow documentation
+
+Anthony - RP MOU Review
+
 
 ### Thursday, July 6, 2023
 
