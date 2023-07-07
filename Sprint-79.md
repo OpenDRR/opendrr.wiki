@@ -143,6 +143,15 @@ Anthony - RP MOU Review
 
 
 ### Thursday, July 6, 2023
+Will - SQL Workflow documentation
+     - Working with Tiegan on EQ Scenario descriptions
+
+Anthony - OQ studying
+        - reviewing consequences script
+        - Looking into dev Azure and AWS environments
+
+Drew - Putting together a lift and shift plan for Riskprofiler
+
 
 ### Tuesday, July 11, 2023
 
