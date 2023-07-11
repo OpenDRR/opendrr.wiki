@@ -154,6 +154,16 @@ Drew - Putting together a lift and shift plan for Riskprofiler
 
 
 ### Tuesday, July 11, 2023
+Drew - AWS migration plan, review from Arash and simplify for MOU
+     - Learning kubernetes
+
+Anthony - Reviewing migration plan
+        - Working through HPC workshop demo
+
+Will - ESRI Workshop
+     - Following up on consequences scripting
+     - working through script documentation
+     - DSRA french translation in progress
 
 ### Thursday, July 13, 2023
 
