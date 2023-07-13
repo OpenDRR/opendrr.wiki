@@ -166,6 +166,14 @@ Will - ESRI Workshop
      - DSRA french translation in progress
 
 ### Thursday, July 13, 2023
+Anthony - AWS learning 
+        - Automating AMI and EC2 with Boto3
+        - Meeting with HC on cloud credits
+        - following up on PS Mou and Tiegan's consequences 
+        - Ticket to Mathieu for our own cloud environment
+
+Drew - AWS learning ALB - load balancer
+     - Session tomorrow with Arash on RP infrastructure
 
 ### Tuesday, July 18, 2023
 
