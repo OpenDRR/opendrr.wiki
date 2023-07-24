@@ -12,11 +12,11 @@ Monday, June 26, 2023 – Monday, July 24, 2023
                        - [ ] ES Indices - Drew 
                        - [ ] Pygeoapi records - Drew
                        - [ ] Add to release Assets  - Anthony
-                       - [ ] Scenario Descriptions in need of Translation - Will/Phil  
+                       - [x] Scenario Descriptions in need of Translation - Will/Phil  
     * [ ] Request Damon walk us through GitHub pages workflow - Anthony
 
 - [ ] Fix bug with French Language Carousel 'En savoir plus' ([OpenDRR/riskprofiler#118](https://github.com/OpenDRR/riskprofiler/issues/118)) - Anthony
-- [ ] AWS Environment Familiarization with Arash - Anthony/Drew/Will
+- [x] AWS Environment Familiarization with Arash - Anthony/Drew/Will
 - [ ] OpenDRR Traffic Stats ([OpenDRR/opendrr#140](https://github.com/OpenDRR/opendrr/issues/140)):
     - [ ] Stats for Riskprofiler (AWS) - Anthony/Drew/Arash
     - [ ] Stats for Asset Downloads (GitHub) - Anthony
@@ -44,8 +44,8 @@ Monday, June 26, 2023 – Monday, July 24, 2023
     * https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
 
 * [ ] add_data.sh - check and build from local sql dump if present (Backlog) - (Anthony)
-* [ ] Run stack build in EC2 full scripted with AWS CLI (Drew, Anthony) 
-        - [ ] test build in podman
+* [ ] Run stack build in EC2 full scripted with AWS CLI (Backlog) - (Drew, Anthony) 
+        - [ ] test build in podman - (Backlog)
 
 * [ ] Document SQL script functionality in google docs -> model-factory - Will 
 
@@ -74,7 +74,7 @@ DSRA Scenario Names:
 
 New Datasets
 need to add National EP-curves to our supported datasets 
-* [ ] Add National EP-Curve Table to ES/PyGeoAPI - Drew 
+* [x] Add National EP-Curve Table to ES/PyGeoAPI - Drew 
 * [ ] Add to GitHub Pages download page - Will
         - [x] Review with Tiegan
 
@@ -85,21 +85,21 @@ need to add National EP-curves to our supported datasets
 
 * [ ] Follow up AWS Account transfer from FGP to GSC:
     - [ ] Gate-0 Project Gating form (Drew) potentially no longer relevant
-    * Follow up with Glen Newton on: - ON HOLD
-        - [ ] Fresh SA&A and ATO - ON HOLD
-        - [ ] Document with screenshots all of the required security controls - ON HOLD
+    * Follow up with Glen Newton on: - ON HOLD no longer relevant
+        - [ ] Fresh SA&A and ATO - ON HOLD no longer relevant
+        - [ ] Document with screenshots all of the required security controls - ON HOLD no longer relevant
         - [ ] Define a transfer strategy for: - ON HOLD
                  - Application Code (on Github no transfer required) - ON HOLD
                  - Cloud infrastructure code (gccode)  - ON HOLD
                  - Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery - ON HOLD
 
-- [ ] Study the technical aspects of AWS Account transfer and practice
-    - [ ] Ask Arash to give us a Quick-Start Tutorial session - Anthony
-    - [ ] Try our hands on AWS CloudFormation etc. with LocalStack
-    - [ ] Explore migrating from CloudFormation CDK
+- [x] Study the technical aspects of AWS Account transfer and practice
+    - [x] Ask Arash to give us a Quick-Start Tutorial session - Anthony
+    - [x] Try our hands on AWS CloudFormation etc. with LocalStack
+    - [ ] Explore migrating from CloudFormation CDK - potentially no longer required
 
 ## Demos:
-* Anthony - AWS Traffic Stats Demo
+* Anthony - AWS Traffic Stats Demo - next sprint
 * Drew    - README Updates
 * Will    - SQL Documentation Demo
 
