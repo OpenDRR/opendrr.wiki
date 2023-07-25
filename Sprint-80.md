@@ -113,7 +113,12 @@ need to add National EP-curves to our supported datasets
 ## Scrums:
 
 Scrum Notes:
-Tues July 15, 2023
+Tues July 25, 2023
+Anthony - Finishing up service request GSC Riskprofiler-dev
+        - Attending Arash AWS training session
+
+Drew - Dumping ES indices to json 
+     - Attending Arash AWS training session
 
 Thurs July 27, 2023
 
