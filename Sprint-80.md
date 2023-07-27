@@ -121,6 +121,11 @@ Drew - Dumping ES indices to json
      - Attending Arash AWS training session
 
 Thurs July 27, 2023
+Anthony - Submitted Assyt tickets for AWS environments
+        - Working on AWS certifications - 
+
+Drew - Playing around with Cloud9 
+     - Looking into strategies for s3 migration
 
 Tues Aug 1, 2023
 
