@@ -128,6 +128,8 @@ Drew - Playing around with Cloud9
      - Looking into strategies for s3 migration
 
 Tues Aug 1, 2023
+Will - sql/opendrr-db documentation
+
 
 Thurs Aug 3, 2023
 
