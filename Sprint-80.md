@@ -132,6 +132,13 @@ Will - sql/opendrr-db documentation
 
 
 Thurs Aug 3, 2023
+Will - CGM maps, maybe a demo
+
+Anthony - Participated in AWS Jam
+        - Network issue at PGC seismic team
+        - Reviewing outstanding PR
+
+Drew - Working on ES Dump
 
 Tues Aug 8, 2023
 
