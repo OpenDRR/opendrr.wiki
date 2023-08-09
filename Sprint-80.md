@@ -141,6 +141,13 @@ Anthony - Participated in AWS Jam
 Drew - Working on ES Dump
 
 Tues Aug 8, 2023
+Anthony - French Language translation
+        - Diagnosing Sidney network issues
+
+Will - SQL documentation
+
+Drew - Trying to dump ES indices new scenarios
+     - Arash and Anthony some AWS infrastructure
 
 Thurs Aug 10, 2023
 
