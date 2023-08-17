@@ -155,6 +155,14 @@ Tues Aug 15, 2023
 
 Thurs Aug 17, 2023
 
+Will    - Updating FGP records
+        - Docker desktop license issue
+
+Drew    - Locked out AWS
+
+Anthony - Visiting PGC 
+        - working on PGC network maintenance
+
 Tues Aug 22, 2023
 
 Thurs Aug 24, 2023
