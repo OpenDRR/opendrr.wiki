@@ -7,8 +7,8 @@ Monday, July 24, 2023 - Thursday August 31st, 2023
 - [ ] Run through Arash's deployments scripts - Anthony/Drew
        - in HC riskprofiler-dev account - Anthony/Drew
        - in fgp-gscriskprofiler-dev or gsc-riskprofiler-dev or n localstack - Anthony/Drew
-- [ ] Continue with Arash led tutorials - Anthony/Drew
-- [ ] Gate-0 Project Gating form (Drew) potentially no longer relevant
+- [ ] Continue with Arash led tutorials - Cancelled - Anthony/Drew
+- [ ] Gate-0 Project Gating form (Drew) - on hold
 
 - [ ] Define a transfer strategy for:
                  - Application Code (on Github no transfer required)
@@ -31,7 +31,7 @@ Monday, July 24, 2023 - Thursday August 31st, 2023
                        - [x] GeoPackages      
                        - [ ] ES Indices - Drew 
                        - [ ] Pygeoapi records - Drew
-                       - [ ] Add to release Assets  - Anthony
+                       - [x] Add to release Assets  - Will, Anthony
                        - [x] Scenario Descriptions in need of Translation - Will/Phil  
     * [ ] Request Damon walk us through GitHub pages workflow - Anthony
 
@@ -66,8 +66,8 @@ Monday, July 24, 2023 - Thursday August 31st, 2023
 * [ ] Run stack build in EC2 full scripted with AWS CLI (Backlog) - (Drew, Anthony) 
         - [ ] test build in podman - (Backlog)
 
-* [ ] Document SQL script functionality in google docs -> model-factory - Will 
-        - [ ] Migrate to readthedocs - Will 
+* [x] Document SQL script functionality in google docs -> model-factory - Will 
+        - [x] Migrate to readthedocs - Will 
 
 ## Data Dissemination
 
@@ -75,7 +75,7 @@ FGP:
 * [x] PSRA - in progress                                                (Will - Waiting for CIO approval) - sent for review Phil/Tiegan
 * [x] DSRA each scenario - adding 4x new scenarios v1.4.3 - in progress (Will)
 * [x] DSRA each scenario - adding all 9 scenarios v1.4.4 - in progress  (Will)
-* [ ] DSRA each scenario - 13 new scenarios (Will) - ESRI links available, ready to be sent for review
+* [ ] DSRA each scenario - 13 new scenarios (Will) - ESRI links available, ready to be sent for review - Pending Phil L. review
 * [x] NHSL
 * [x] Exposure
 
