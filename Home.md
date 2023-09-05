@@ -1,7 +1,8 @@
 Welcome to the OpenDRR Wiki / Bienvenue sur l'OpenDRR Wiki
 
 # Sprints
-* **[Sprint 80 - Due August 31, 2023](https://github.com/OpenDRR/opendrr/wiki/Sprint-80)** (Current)
+* **[Sprint 81 - Due Sept 14, 2023](https://github.com/OpenDRR/opendrr/wiki/Sprint-81)** (Current)
+* [Sprint 80 - Due August 31, 2023](https://github.com/OpenDRR/opendrr/wiki/Sprint-80) (Closed)
 * [Sprint 79 - Due July 24, 2023](https://github.com/OpenDRR/opendrr/wiki/Sprint-79) (Closed)
 * [Sprint 78 - Due June 26, 2023](https://github.com/OpenDRR/opendrr/wiki/Sprint-78) (Closed)
 * [Sprint 77 - Due May 25, 2023](https://github.com/OpenDRR/opendrr/wiki/Sprint-77) (Closed)
