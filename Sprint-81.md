@@ -6,20 +6,16 @@ Tuesday, Sept 5, 2023 - Thursday Sept 18th, 2023
 - [ ] Obtain an AWS dev account for gsc-riskprofiler-dev - Anthony/Drew
 - [ ] Run through Arash's deployments scripts - Anthony/Drew
        - in HC riskprofiler-dev account - Anthony/Drew
-       - in fgp-gscriskprofiler-dev or gsc-riskprofiler-dev or n localstack - Anthony/Drew
-- [ ] Continue with Arash led tutorials - Cancelled - Anthony/Drew
+       - in gsc-riskprofiler-dev - Anthony/Drew - backlog to January
 - [ ] Gate-0 Project Gating form (Drew) - on hold
 
 - [ ] Define a transfer strategy for:
                  - Application Code (on Github no transfer required)
                  - Cloud infrastructure code (gccode)
                  - Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery
+                 - Data migration between s3 buckets on different environment
 
 - [x] Study the technical aspects of AWS Account transfer and practice
-    - [x] Ask Arash to give us a Quick-Start Tutorial session - Anthony
-    - [x] Try our hands on AWS CloudFormation etc. with LocalStack
-    - [ ] Explore migrating from CloudFormation CDK - potentially no longer required
-
 
 
 ## RiskProfiler
@@ -37,7 +33,7 @@ Tuesday, Sept 5, 2023 - Thursday Sept 18th, 2023
 
 - [ ] Fix bug with French Language Carousel 'En savoir plus' ([OpenDRR/riskprofiler#118](https://github.com/OpenDRR/riskprofiler/issues/118)) - backlogged - Anthony
 - [ ] OpenDRR Traffic Stats ([OpenDRR/opendrr#140](https://github.com/OpenDRR/opendrr/issues/140)):
-    - [ ] Stats for Riskprofiler (AWS) - Anthony/Drew/Arash
+    - [ ] Stats for Riskprofiler (AWS) - Anthony/Drew
     - [ ] Stats for Asset Downloads (GitHub) - Anthony
 - [ ] RiskProfiler Cloud Bill - investigate resource usage on Dev/Staging - Anthony
 - [ ] Review GitHub LFS costs - Anthony 
@@ -66,8 +62,7 @@ Tuesday, Sept 5, 2023 - Thursday Sept 18th, 2023
 * [ ] Run stack build in EC2 full scripted with AWS CLI (Backlog) - (Drew, Anthony) 
         - [ ] test build in podman - (Backlog)
 
-* [x] Document SQL script functionality in google docs -> model-factory - Will 
-        - [x] Migrate to readthedocs - Will 
+* [ ] Fix SQL ReadTheDocs Bug - Will 
 
 ## Data Dissemination
 
@@ -85,17 +80,16 @@ OpenDRR Web Portal (GitHub Pages):
     * [ ] Add proper links and contents - Anthony (backlog)
 
 GitHub pages for new DSRA scenarios
-* [ ] Add new GitHub page for each DSRA scenario (Anthony, Will)
+* [ ] Add new GitHub page for each DSRA scenario - Sprint 82 - (Anthony, Will)
 
 DSRA Scenario Names:
 * Fix DSRA Scenario Names (Anthony) 
-    * [ ] Updates to API/ (Drew/Anthony)
+    * [ ] Updates to API Check during environment migration - Sprint 82 - (Drew/Anthony)
 
 New Datasets
 need to add National EP-curves to our supported datasets 
-* [x] Add National EP-Curve Table to ES/PyGeoAPI - Drew 
 * [ ] Add to GitHub Pages download page - Will
-        - [x] Review with Tiegan
+        - [ ] Pending Tiegan review of https://github.com/OpenDRR/seismic-risk-model/pull/102
 
 ## OpenDRR Administrative
 
@@ -104,68 +98,16 @@ need to add National EP-curves to our supported datasets
 
 
 ## Demos:
-* Anthony - AWS Traffic Stats Demo - next sprint
-          - AWS Cloudformation deployment
-* Drew    - ????
-* Will    - ????
+* Anthony - 
+* Drew    - 
+* Will    -
 
 
 ## Scrums:
 
 Scrum Notes:
-Tues July 25, 2023
-Anthony - Finishing up service request GSC Riskprofiler-dev
-        - Attending Arash AWS training session
+Thurs Sept 7, 2023
 
-Drew - Dumping ES indices to json 
-     - Attending Arash AWS training session
-
-Thurs July 27, 2023
-Anthony - Submitted Assyt tickets for AWS environments
-        - Working on AWS certifications - 
-
-Drew - Playing around with Cloud9 
-     - Looking into strategies for s3 migration
-
-Tues Aug 1, 2023
-Will - sql/opendrr-db documentation
-
-
-Thurs Aug 3, 2023
-Will - CGM maps, maybe a demo
-
-Anthony - Participated in AWS Jam
-        - Network issue at PGC seismic team
-        - Reviewing outstanding PR
-
-Drew - Working on ES Dump
-
-Tues Aug 8, 2023
-Anthony - French Language translation
-        - Diagnosing Sidney network issues
-
-Will - SQL documentation
-
-Drew - Trying to dump ES indices new scenarios
-     - Arash and Anthony some AWS infrastructure
-
-Thurs Aug 10, 2023
-
-Tues Aug 15, 2023
-
-Thurs Aug 17, 2023
-
-Will    - Updating FGP records
-        - Docker desktop license issue
-
-Drew    - Locked out AWS
-
-Anthony - Visiting PGC 
-        - working on PGC network maintenance
-
-Tues Aug 22, 2023
-
-Thurs Aug 24, 2023
-
-Tues Aug 29, 2023
+Tues Sept 12, 2023
  
+Thurs Sept 14, 2023
