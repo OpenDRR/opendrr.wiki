@@ -107,6 +107,13 @@ need to add National EP-curves to our supported datasets
 
 Scrum Notes:
 Thurs Sept 7, 2023
+Anthony - AWS Public Sector Symposium
+        - AWS opening a second canada region
+
+Will - Meeting with Phil on FGP record approval
+     - Fixing documentation bug
+
+Drew - Conference travel starting tomorrow to Sept 18th
 
 Tues Sept 12, 2023
  
