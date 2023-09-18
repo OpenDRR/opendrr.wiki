@@ -1,4 +1,4 @@
-Tuesday, Sept 5, 2023 - Thursday Sept 18th, 2023
+Tuesday Sept 5, 2023 - Monday Sept 18th, 2023
 
 # Sprint Goals:
 
@@ -103,18 +103,31 @@ need to add National EP-curves to our supported datasets
 * Will    -
 
 
-## Scrums:
+## Scrum Notes:
 
-Scrum Notes:
-Thurs Sept 7, 2023
-Anthony - AWS Public Sector Symposium
-        - AWS opening a second canada region
+### Thurs Sept 7, 2023
+
+Anthony - AWS Public Sector Symposium Ottawa 2023
+        - AWS opening a second Canada region
 
 Will - Meeting with Phil on FGP record approval
      - Fixing documentation bug
 
 Drew - Conference travel starting tomorrow to Sept 18th
 
-Tues Sept 12, 2023
+### Tues Sept 12, 2023
  
-Thurs Sept 14, 2023
+### Thurs Sept 14, 2023
+
+Anthony
+- Uploaded release assets for https://github.com/OpenDRR/seismic-risk-model v1.1.0 manually due to GitHub Actions failing (insufficient disk space) - TODO: File an issue/bug report
+- Reviewed and suggested minor (cosmetic) changes to the latest PS MOU draft
+- [non-OpenDRR] Start of meeting with Kaz et al. on upcoming PGC 139 network changes: (a) migration from old CentOS 7 servers to new RHEL servers, (b) bastion host
+- To do: [non-OpenDRR] Completing the ECR (belatedly), HRG STS Expense Report; find productivity tool(s) for tasks management, etc.
+- To do: Ryne (AWS meeting); join Coordinated Exposure Data Network on MS Teams
+
+Will
+- Created v1.1.0 release for https://github.com/OpenDRR/seismic-risk-model
+- Networked with Phil on FGP records and liquefaction ... Phil
+- Attended Coordinated Exposure Data Network (CEDN) meeting, will likely be the contact person for the group (Public Safety)
+- Data modelling, reviewing the latest Access database and write notes (e.g. VBA, deciphering some rather complicated MSSQL queries, apparently very difficult to rewrite in PostgreSQL)
