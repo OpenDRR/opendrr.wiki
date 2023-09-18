@@ -3,7 +3,7 @@ Tuesday Sept 5, 2023 - Monday Sept 18th, 2023
 # Sprint Goals:
 
 ## AWS/Azure Migration and Redeployment
-- [ ] Obtain an AWS dev account for gsc-riskprofiler-dev - Anthony/Drew
+- [ ] Obtain an AWS dev account for gsc-riskprofiler-dev - on hold - Anthony/Drew
 - [ ] Run through Arash's deployments scripts - Anthony/Drew
        - in HC riskprofiler-dev account - Anthony/Drew
        - in gsc-riskprofiler-dev - Anthony/Drew - backlog to January
@@ -15,9 +15,6 @@ Tuesday Sept 5, 2023 - Monday Sept 18th, 2023
                  - Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery
                  - Data migration between s3 buckets on different environment
 
-- [x] Study the technical aspects of AWS Account transfer and practice
-
-
 ## RiskProfiler
 - [ ] Link-checker in gh-actions - riskprofiler repo - backlogged
     * Follow up on link-checker dead links - add issue to riskprofiler repo  - Anthony
@@ -25,11 +22,11 @@ Tuesday Sept 5, 2023 - Monday Sept 18th, 2023
 - [ ] Add additional DSRA scenarios Drew/Will/Anthony
     * 13 new Scenarios - [x] Vector Tiles     
                        - [x] GeoPackages      
-                       - [ ] ES Indices - Drew 
-                       - [ ] Pygeoapi records - Drew
+                       - [ ] ES Indices - Drew/Anthony/Will
+                       - [ ] Pygeoapi records - Drew/Anthony/Will
                        - [x] Add to release Assets  - Will, Anthony
                        - [x] Scenario Descriptions in need of Translation - Will/Phil  
-    * [ ] Request Damon walk us through GitHub pages workflow - Anthony
+    * [ ] Request Damon walk us through GitHub pages workflow - backlog - Anthony
 
 - [ ] Fix bug with French Language Carousel 'En savoir plus' ([OpenDRR/riskprofiler#118](https://github.com/OpenDRR/riskprofiler/issues/118)) - backlogged - Anthony
 - [ ] OpenDRR Traffic Stats ([OpenDRR/opendrr#140](https://github.com/OpenDRR/opendrr/issues/140)):
@@ -47,7 +44,7 @@ Tuesday Sept 5, 2023 - Monday Sept 18th, 2023
 - [ ] General update and review of all README LISEZMOI files and licenses
     - [ ] opendrr-api (Drew)
     - [ ] earthquake-scenarios (Drew)
-    - [ ] seismic-risk-model (Anthony) - README/LISEZMOI done (PR pending); to figure out where to add French licence.
+    - [x] seismic-risk-model (Anthony) - README/LISEZMOI done (PR pending); to figure out where to add French licence.
     - [ ] python-env (Anthony)
     - [ ] riskprofiler (Anthony)
 
@@ -88,8 +85,9 @@ DSRA Scenario Names:
 
 New Datasets
 need to add National EP-curves to our supported datasets 
-* [ ] Add to GitHub Pages download page - Will
-        - [ ] Pending Tiegan review of https://github.com/OpenDRR/seismic-risk-model/pull/102
+* [x] Add to GitHub Pages download page - Will
+        - [x] Curves found in Expected Losses(Forward Sorting Area) and Aggregate Losses (Forward Sorting Area)
+        - [x] Pending Tiegan review of https://github.com/OpenDRR/seismic-risk-model/pull/102
 
 ## OpenDRR Administrative
 
