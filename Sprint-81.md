@@ -121,6 +121,7 @@ Drew - Conference travel starting tomorrow to Sept 18th
 
 Anthony
 - Uploaded release assets for https://github.com/OpenDRR/seismic-risk-model v1.1.0 manually due to GitHub Actions failing (insufficient disk space) - TODO: File an issue/bug report
+- Tried to troubleshoot Read The Docs `git clone` repo-not-found issue
 - Reviewed and suggested minor (cosmetic) changes to the latest PS MOU draft
 - [non-OpenDRR] Start of meeting with Kaz et al. on upcoming PGC 139 network changes: (a) migration from old CentOS 7 servers to new RHEL servers, (b) bastion host
 - To do: [non-OpenDRR] Completing the ECR (belatedly), HRG STS Expense Report; find productivity tool(s) for tasks management, etc.
