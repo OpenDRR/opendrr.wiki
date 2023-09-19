@@ -18,12 +18,13 @@ Tuesday Sept 19, 2023 - Thursday Sept 28th, 2023
 
 ## RiskProfiler
 - [ ] Add additional DSRA scenarios Drew/Will/Anthony
-    * 13 new Scenarios - [x] Vector Tiles     
-                       - [x] GeoPackages      
-                       - [ ] ES Indices - Drew/Anthony/Will
-                       - [ ] Pygeoapi records - Drew/Anthony/Will
-                       - [x] Add to release Assets  - Will, Anthony
-                       - [x] Scenario Descriptions in need of Translation - Will/Phil  
+    * 13 new Scenarios 
+        - [x] Vector Tiles     
+        - [x] GeoPackages      
+        - [ ] ES Indices - Drew/Anthony/Will
+        - [ ] Pygeoapi records - Drew/Anthony/Will
+        - [x] Add to release Assets  - Will, Anthony
+        - [x] Scenario Descriptions in need of Translation - Will/Phil  
 
 ## GitHub
 - [ ] General update and review of all README LISEZMOI files and licenses
