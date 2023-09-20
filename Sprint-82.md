@@ -5,16 +5,15 @@ Tuesday Sept 19, 2023 - Thursday Sept 28th, 2023
 ## AWS/Azure Migration and Redeployment
 - [ ] Obtain an AWS dev account for gsc-riskprofiler-dev - on hold - Anthony/Drew
 - [ ] Run through Arash's deployments scripts - Anthony/Drew
-       - in HC riskprofiler-dev account - Anthony/Drew
-       - in gsc-riskprofiler-dev - Anthony/Drew - backlog to January
+    - in HC riskprofiler-dev account - Anthony/Drew
+    - in gsc-riskprofiler-dev - Anthony/Drew - backlog to January
 - [ ] Gate-0 Project Gating form (Drew) - on hold
 
 - [ ] Define a transfer strategy for:
-                 - Application Code (on Github no transfer required)
-                 - Cloud infrastructure code (gccode)
-                 - Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery
-                 - Data migration between s3 buckets on different environment
-
+    - Application Code (on Github no transfer required)
+    - Cloud infrastructure code (gccode)
+    - Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery
+    - Data migration between s3 buckets on different environment
 
 ## RiskProfiler
 - [ ] Add additional DSRA scenarios Drew/Will/Anthony
