@@ -69,6 +69,16 @@ DSRA Scenario Names:
 
 ## Scrum Notes:
 ### Thursday October 5, 2023
+Anthony - Docker Con
+        - Reinstalling AWS CLI
+        - Reviewing VPC and Route53
+
+Will - Going over AWS costing 
+     - Working with PS on exposure data
+
+Drew - Working with Anthony, pair programming on Arash Deployment
+
+
 
 ### Tuesday October 10, 2023
 
