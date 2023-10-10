@@ -81,6 +81,8 @@ Drew - Working with Anthony, pair programming on Arash Deployment
 
 
 ### Tuesday October 10, 2023
+Will - AWS costing complete (only have prod access)
+    - followed up on stats can lead on business count data (exposure related)
 
 ### Thursday October 12, 2023
 
