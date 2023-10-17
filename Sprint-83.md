@@ -87,7 +87,14 @@ Will - AWS costing complete (only have prod access)
 ### Thursday October 12, 2023
 
 ### Tuesday October 17, 2023
+Will - FGP Records fully approved - 22 records now on FGP and open Canada
+     - CGM Maps for ABS
 
+Anthony - Experimenting with Route53 DNS
+        - Working on CHIS Volcano website
+
+Drew - NRCan/SSC Experimentation Cloud
+     - Working with Ryne/Anthony for Route53 DNS 
 
 # Deadwood Sprint Goals:
 
