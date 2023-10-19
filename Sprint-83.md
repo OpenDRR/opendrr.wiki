@@ -6,7 +6,15 @@ Tuesday October 3, 2023 - Thursday October 19th, 2023
 - [ ] Obtain an AWS dev account for gsc-riskprofiler-dev - Anthony/Drew
 - [ ] Run through Arash's deployments scripts - Anthony/Drew
     - in HC riskprofiler-dev account - Anthony/Drew
+      - [ ] VPC
+      - [x] Route53
+      - [ ] Cloudformation
+      - [ ] Manual API configuration
     - in gsc-riskprofiler-dev - Anthony/Drew
+      - [ ] VPC
+      - [ ] Route53
+      - [ ] Cloudformation
+      - [ ] Manual API configuration
 - [ ] Investigate whole environment cloning or reassignment
 - [ ] Gate-0 Project Gating form (Drew)
 
@@ -21,10 +29,11 @@ Tuesday October 3, 2023 - Thursday October 19th, 2023
     * 13 new Scenarios 
         - [x] Vector Tiles     
         - [x] GeoPackages      
-        - [ ] ES Indices - Drew/Anthony/Will
+        - [x] ES Indices - Drew/Anthony/Will
         - [ ] Pygeoapi records - Drew/Anthony/Will
         - [x] Add to release Assets  - Will, Anthony
         - [x] Scenario Descriptions in need of Translation - Will/Phil  
+        - [ ] add to riskprofiler
 
 ## GitHub
 - [ ] General update and review of all README LISEZMOI files and licenses
@@ -59,7 +68,7 @@ DSRA Scenario Names:
 ## OpenDRR Administrative
 * [ ] Document Process on how to add new DSRA scenario (Anthony, Drew)
     * https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
-- [ ] RiskProfiler Cloud Bill - investigate resource usage on Dev/Staging - Will
+- [x] RiskProfiler Cloud Bill - investigate resource usage on Dev/Staging - Will
 
 ## Demos:
 * Anthony - AWS SSO
@@ -77,7 +86,6 @@ Will - Going over AWS costing
      - Working with PS on exposure data
 
 Drew - Working with Anthony, pair programming on Arash Deployment
-
 
 
 ### Tuesday October 10, 2023
