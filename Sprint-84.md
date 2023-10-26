@@ -81,6 +81,16 @@ DSRA Scenario Names:
 ### Tuesday October 24, 2023
 
 ### Thursday October 26, 2023
+Will - no updates
+     - list of FGP records
+     - * Add extra step in DSRA processing wiki page (Add to FGP)
+
+Anthony - helping Meg get OQ running on her machine
+        - Working on Cloudformation
+        - A few rollback errors - due to existing buckets
+
+Drew - Working with Anthony on CloudFormation
+     - Cloud experimentation team meeting - pathway forward
 
 ### Tuesday October 31, 2023
 
