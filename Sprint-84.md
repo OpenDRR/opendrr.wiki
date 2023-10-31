@@ -93,6 +93,17 @@ Drew - Working with Anthony on CloudFormation
      - Cloud experimentation team meeting - pathway forward
 
 ### Tuesday October 31, 2023
+Anthony - helping Meg run OpenQuake
+        - Working through CloudFormation
+        - Working with Phil on Flow-R
+
+Will - Updated wiki pages
+     - Earthquake-scenarios
+     - Wiki for prod usage stats
+
+Drew - Meeting with SSC
+     - Assist Anthony with CloudFormation
+     
 
 # Deadwood Sprint Goals:
 
