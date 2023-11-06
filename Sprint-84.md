@@ -2,11 +2,11 @@ Tuesday October 23, 2023 - Thursday November 2nd, 2023
 
 # Sprint Goals:
 
-## AWS/Azure Migration and Redeployment
+## AWS Migration and Redeployment
 - [ ] Obtain an AWS dev account for gsc-riskprofiler-dev - Anthony/Drew
 - [ ] Run through Arash's deployments scripts - Anthony/Drew
     - in HC riskprofiler-dev account - Anthony/Drew
-      - [ ] VPC
+      - [x] VPC
       - [x] Route53
       - [ ] Cloudformation
       - [ ] Manual API configuration
@@ -18,11 +18,11 @@ Tuesday October 23, 2023 - Thursday November 2nd, 2023
 - [ ] Investigate whole environment cloning or reassignment
 - [ ] Gate-0 Project Gating form (Drew)
 
-- [ ] Define a transfer strategy for:
-    - Application Code (on Github no transfer required)
-    - Cloud infrastructure code (gccode)
-    - Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery
-    - Data migration between s3 buckets on different environment - Drew/Anthony
+- [x] Define a transfer strategy for:
+    - [x] Application Code (on Github no transfer required)
+    - [x] Cloud infrastructure code (gccode)
+    - [x] Preserve: Architecture diagrams, Deployment process, VA Scans, Disaster Recovery (gc-docs)
+    - [x] Data migration between s3 buckets on different environment - Drew/Anthony
 
 ## RiskProfiler
 - [ ] Add additional DSRA scenarios Drew/Will/Anthony
@@ -44,7 +44,7 @@ Tuesday October 23, 2023 - Thursday November 2nd, 2023
     - [ ] Review any missing LISEZMOI files and translate existing README using Deepl (Will) 
 
 ## Elasticsearch - Kibana - PostGIS
-* Wiki Document Required data sets for version/subversion release - Sprint 84/85(Drew)
+* Wiki Document Required data sets for version/subversion release - December (Drew)
     * [ ] ES indices
     * [ ] pygeoapi config
     * https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
@@ -69,7 +69,7 @@ DSRA Scenario Names:
 ## OpenDRR Administrative
 * [ ] Document Process on how to add new DSRA scenario (Anthony, Drew)
     * https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
-* [ ] Wiki cloud cost page
+* [x] Wiki cloud cost page - Will
 
 ## Demos:
 * Anthony - VPC 
