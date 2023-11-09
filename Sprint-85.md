@@ -76,7 +76,7 @@ Anthony -
     - Limit range of IP addresses like how it was done for dev, staging, and Kibana
 - Use something like [StatiCrypt](https://github.com/robinmoisson/staticrypt) or [PageCrypt](https://github.com/MaxLaumeister/PageCrypt or https://github.com/Greenheart/pagecrypt) which both use W3C’s [Web Cryptography API](https://en.wikipedia.org/wiki/Web_Cryptography_API) for client-side password encryption?
 - [https://github.blog/changelog/2021-01-21-access-control-for-github-pages/ Access control for GitHub Pages - The GitHub Blog] (only available for GitHub Enterprise Cloud customers?)
-- Does this still work? [https://kinlane.com/2013/10/15/securing-site-that-runs-on-github-pages-with-json-backend-in-private-repository/ Securing Site That Runs on Github Pages With JSON Backend In Private Repository | Kin Lane] (from 2013)
+- Does this still work? [Securing Site That Runs on Github Pages With JSON Backend In Private Repository | Kin Lane](https://kinlane.com/2013/10/15/securing-site-that-runs-on-github-pages-with-json-backend-in-private-repository/) (from 2013)
 
 Will - No updates
 
