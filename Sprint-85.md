@@ -68,7 +68,12 @@ DSRA Scenario Names:
 
 
 ## Scrum Notes:
+### November 9, 2023
+Anthony - 
 
+Will - No updates
+
+Drew 
 
 # Deadwood Sprint Goals:
 
