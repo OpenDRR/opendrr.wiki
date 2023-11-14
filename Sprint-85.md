@@ -82,6 +82,13 @@ Will - No updates
 
 Drew 
 
+### November 14, 2023
+Anthony - 
+
+Will - Started documenting FGP process.
+
+Drew 
+
 # Deadwood Sprint Goals:
 
 ## RiskProfiler
