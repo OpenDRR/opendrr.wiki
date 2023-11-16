@@ -55,10 +55,10 @@ DSRA Scenario Names:
 * Fix DSRA Scenario Names (Anthony) 
     * [ ] Updates to API Check during environment migration - (Drew/Anthony)
 
-
 ## OpenDRR Administrative
-* [ ] Document Process on how to add new DSRA scenario (Anthony, Drew)
-    * https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
+* [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will)
+        * https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
+        [ ] Document loading DSRA data into FGP - Will 50% complete
 * [ ] Document RiskProfiler traffic statistics - Anthony
 
 ## Demos:
