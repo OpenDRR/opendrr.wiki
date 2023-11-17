@@ -7,13 +7,13 @@ Wednesday November 8th, 2023 - Thursday November 16th, 2023
 - [ ] Run through Arash's deployments scripts - Anthony/Drew
     - in HC riskprofiler-dev account - Anthony/Drew
       - [x] VPC
-      - [x] Route53
-      - [ ] Cloudformation
+      - [x] Route 53
+      - [ ] CloudFormation
       - [ ] Manual API configuration
     - in gsc-riskprofiler-dev - Anthony/Drew
       - [ ] VPC
-      - [ ] Route53
-      - [ ] Cloudformation
+      - [ ] Route 53
+      - [ ] CloudFormation
       - [ ] Manual API configuration
 - [ ] Investigate whole environment cloning or reassignment
 - [ ] Gate-0 Project Gating form (Drew)
@@ -83,7 +83,7 @@ Will - No updates
 Drew 
 
 ### November 14, 2023
-Anthony - 
+Anthony - Use [PageCrypt](https://github.com/Greenheart/pagecrypt)
 
 Will - Started documenting FGP process.
 
@@ -93,8 +93,8 @@ Drew
 
 ## RiskProfiler
 - [ ] Link-checker in gh-actions - riskprofiler repo - backlogged
-    * Follow up on link-checker dead links - add issue to riskprofiler repo  - Anthony
-    * [ ] Request Damon walk us through GitHub pages workflow - backlog - Anthony
+    - Follow up on link-checker dead links - add issue to riskprofiler repo  - Anthony
+    - [ ] Request Damon walk us through GitHub pages workflow - backlog - Anthony
 
 - [ ] Fix bug with French Language Carousel 'En savoir plus' ([OpenDRR/riskprofiler#118](https://github.com/OpenDRR/riskprofiler/issues/118)) - backlogged - Anthony
 
@@ -109,12 +109,12 @@ Drew
 - [ ] Write GH action to run DeepL and create LISEZMOI files on Changes to README   - Drew/Anthony (40-50% done)  - Backlog
 
 ## Elasticsearch - Kibana - PostGIS
-* [ ] add_data.sh - check and build from local sql dump if present (Backlog) - (Anthony)
-* [ ] Run stack build in EC2 full scripted with AWS CLI (Backlog) - (Drew, Anthony) 
-        - [ ] test build in podman - (Backlog)
+- [ ] add_data.sh - check and build from local sql dump if present (Backlog) - (Anthony)
+- [ ] Run stack build in EC2 full scripted with AWS CLI (Backlog) - (Drew, Anthony) 
+    - [ ] test build in podman - (Backlog)
 
 ## Data Dissemination
 OpenDRR Web Portal (GitHub Pages):
-* [ ] Revamp <https://opendrr.github.io/en/> (<https://opendrr.github.io/fr/>) to make them official-looking (especially it is often referred to in GSC slide decks) - Anthony (backlog)
-    * [ ] Upgrade to latest GCWeb for Jekyll - Anthony (backlog)
-    * [ ] Add proper links and contents - Anthony (backlog)
+- [ ] Revamp <https://opendrr.github.io/en/> (<https://opendrr.github.io/fr/>) to make them official-looking (especially it is often referred to in GSC slide decks) - Anthony (backlog)
+    - [ ] Upgrade to latest GCWeb for Jekyll - Anthony (backlog)
+    - [ ] Add proper links and contents - Anthony (backlog)
