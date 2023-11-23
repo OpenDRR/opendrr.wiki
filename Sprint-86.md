@@ -69,6 +69,13 @@ DSRA Scenario Names:
 
 ## Scrum Notes:
 November 23, 2023
+Anthony - Fixing RiskProfiler Bug in FSA outline
+
+Drew - Waiting on Dev MOU feedback
+
+Will - Working in FGP data
+
+
 November 28, 2023
 November 30, 2023
 December 5, 2023 
