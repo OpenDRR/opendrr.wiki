@@ -77,6 +77,10 @@ Will - Working in FGP data
 
 
 November 28, 2023
+Will - Working on FGP documentation, looking into GCDocs for storing templates
+
+Anthony - Working on AWS cloud formation deployment (NRCan/SSC - Cloud)
+
 November 30, 2023
 December 5, 2023 
 
