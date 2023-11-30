@@ -68,24 +68,26 @@ DSRA Scenario Names:
 
 
 ## Scrum Notes:
-November 23, 2023
+
+### November 23, 2023
+
 Anthony - Fixing RiskProfiler Bug in FSA outline
 
 Drew - Waiting on Dev MOU feedback
 
 Will - Working in FGP data
 
-
-November 28, 2023
+### November 28, 2023
 Will - Working on FGP documentation, looking into GCDocs for storing templates
 
 Anthony - Working on AWS cloud formation deployment (NRCan/SSC - Cloud)
 
-November 30, 2023
+### November 30, 2023
 Will - Finished FGP documentation and posted on dsra processing wiki page
 
-Anthony - 
-December 5, 2023 
+Anthony - Working on AWS cloud formation deployment (NRCan/SSC - Cloud)
+
+### December 5, 2023 
 
 # Deadwood Sprint Goals:
 
