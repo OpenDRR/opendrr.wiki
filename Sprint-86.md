@@ -82,6 +82,9 @@ Will - Working on FGP documentation, looking into GCDocs for storing templates
 Anthony - Working on AWS cloud formation deployment (NRCan/SSC - Cloud)
 
 November 30, 2023
+Will - Finished FGP documentation and posted on dsra processing wiki page
+
+Anthony - 
 December 5, 2023 
 
 # Deadwood Sprint Goals:
