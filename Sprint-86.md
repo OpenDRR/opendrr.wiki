@@ -1,4 +1,4 @@
-Wednesday November 8th, 2023 - Thursday November 16th, 2023
+Thursday November 16th, 2023 - Thursday December 7, 2023
 
 # Sprint Goals:
 
@@ -29,8 +29,8 @@ Wednesday November 8th, 2023 - Thursday November 16th, 2023
         - [x] Add to release Assets  - Will, Anthony
         - [x] Scenario Descriptions in need of Translation - Will/Phil  
         - [ ] add to riskprofiler
-- [ ] Wrong line color on Probabilistic FSA Exceedance Curve
-      - [ ] Fix in static site files
+- [x] Wrong line color on Probabilistic FSA Exceedance Curve
+      - [x] Fix in static site files
       - [ ] Fix in WP
 
 ## GitHub
@@ -58,7 +58,7 @@ DSRA Scenario Names:
 ## OpenDRR Administrative
 * [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will)
         * https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
-        [ ] Document loading DSRA data into FGP - Will 50% complete
+        [x] Document loading DSRA data into FGP - Will 50% complete
 * [ ] Document RiskProfiler traffic statistics - Anthony
 
 ## Demos:
