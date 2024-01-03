@@ -29,11 +29,11 @@ Monday December 11th, 2023 - Thursday January 11, 2023
         - [x] Add to release Assets  - Will, Anthony
         - [x] Scenario Descriptions in need of Translation - Will/Phil  
         - [ ] add to riskprofiler - Anthony
-- [x] Wrong line color on Probabilistic FSA Exceedance Curve
-      - [x] Fix in static site files
-      - [ ] Fix in WP
-- [ ] RiskProfiler map glitch on Chrome on iPad
-      - [ ] ivestigate - 
+- [x] Wrong line color on Probabilistic FSA Exceedance Curve ([OpenDRR/riskprofiler#121](https://github.com/OpenDRR/riskprofiler/issues/121))
+    - [x] Fix in static site files
+    - [ ] Fix in WordPress
+- [ ] RiskProfiler map glitch on Chrome on iPad ([OpenDRR/riskprofiler#122](https://github.com/OpenDRR/riskprofiler/issues/122))
+    - [ ] investigate - 
 
 ## GitHub
 - [ ] General update and review of all README LISEZMOI files and licenses
@@ -52,7 +52,7 @@ Monday December 11th, 2023 - Thursday January 11, 2023
 ## Data Dissemination
 Github Pages Earthquake Scenarios Page:
 * [ ] Fix "en" and "fr" tags - Anthony
-"en"=>"M9.0 Cascadia Full Rupture Subduction Earthquake (BC)", "fr"=>"M9,0 rupture complète de la faille de Cascadia (C.-B.)"
+    > "en"=>"M9.0 Cascadia Full Rupture Subduction Earthquake (BC)", "fr"=>"M9,0 rupture complète de la faille de Cascadia (C.-B.)"
 
 GitHub pages for new DSRA scenarios
 * [ ] Add new GitHub page for each DSRA scenario - (Anthony, Will)
@@ -83,11 +83,23 @@ DSRA Scenario Names:
 
 ### December 28, 2023
 
-### December 28, 2023
+Anthony - Followed up with VRRC landing page:
+- incorporated some page updates/fixes from Melanie and Yannick
+- Started https://github.com/Volcano-Risk-Reduction-in-Canada/chis-website-preview which uses HTTrack (website copier) to change PHP output to static website with some fixup so that website preview can be hosted on GitHub Pages, e.g. <https://volcano-risk-reduction-in-canada.github.io/chis-website-preview/volcano-volcan/risk-reduction-des-risques-en.html>.  Still need to fix README.md etc.
 
 ### January 2, 2024
 
+Anthony - Submitted more pull requests to CHIS website (at Charles Blais’s private repo):
+- Replace ${var} (deprecated in PHP 8.2) with {$var}, compatible with PHP 5 ([branch](https://github.com/Volcano-Risk-Reduction-in-Canada/chis-website/tree/fix-deprecation-warnings-in-php8.2-and-up))
+- Remove empty line(s) before `<!DOCTYPE html>` ([branch](https://github.com/Volcano-Risk-Reduction-in-Canada/chis-website/tree/remove-empty-lines-before-DOCTYPE-html))
+- Update URLs to NRCan-RNCan website ([branch](https://github.com/Volcano-Risk-Reduction-in-Canada/chis-website/tree/update-urls-to-nrcan-rncan-website))
+- (Attempt to) fix WCAG compliance issues with the SVG figures by including all the text in `<img alt="...">` attribute ([commit a4d0077](https://github.com/Volcano-Risk-Reduction-in-Canada/chis-website/commit/a4d007777a14d63b88e6bda19f493c45d075b351)) and tested with screen readers. Thanks to Charles for catching WCAG compliancy issues!
+- [Replace U+F0A7 (PUA) with U+25AA in Fig-1-VRR-{en,fr}.svg](https://github.com/Volcano-Risk-Reduction-in-Canada/chis-website/commit/b7c3708d7b589d2786ba5e5f2c917a1ce64d38fc) (black square bullets were not displayed correctly on devices without Wingdings font installed)
+
 ### January 4, 2024
+
+Anthony
+- Started connecting with <abbr title="Business Relationship Management">BRM</abbr> for guidance on SA&A and ATO renewal for OpenDRR RiskProfiler.
 
 ### January 9, 2024
 
