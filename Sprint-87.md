@@ -100,6 +100,15 @@ Anthony - Submitted more pull requests to CHIS website (at Charles Blais’s pri
 
 Anthony
 - Started connecting with <abbr title="Business Relationship Management">BRM</abbr> for guidance on SA&A and ATO renewal for OpenDRR RiskProfiler.
+- Evaluating Cloud Costs
+
+Will
+- No major updates
+- Updating documentation, French Translation on Github
+
+Drew
+- Supporting Ellen with needed SA&A info
+- Looking into TBIPS resources for AWS redeployment if needed
 
 ### January 9, 2024
 
