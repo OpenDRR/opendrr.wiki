@@ -111,7 +111,17 @@ Drew
 - Looking into TBIPS resources for AWS redeployment if needed
 
 ### January 9, 2024
+Will
+- Working on other projects
+- Meeting with Anthony to walk through Github Pages
 
+Drew
+- Reached out AWS Dev environment 
+- Following up Ellen CIOB Project Management Office
+
+Anthony
+- Opening dialogues with Ellen Dickson/BRM PMO intake
+- 
 
 # Deadwood Sprint Goals:
 
