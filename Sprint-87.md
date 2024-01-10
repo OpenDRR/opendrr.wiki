@@ -1,4 +1,4 @@
-Monday December 11th, 2023 - Thursday January 11, 2023
+Monday, December 11, 2023 - Thursday, January 18, 2024
 
 # Sprint Goals:
 
