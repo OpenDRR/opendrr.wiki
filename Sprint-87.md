@@ -3,7 +3,7 @@ Monday, December 11, 2023 - Thursday, January 18, 2024
 # Sprint Goals:
 
 ## AWS Migration and Redeployment
-- [ ] Obtain an AWS dev account for gsc-riskprofiler-dev - Anthony/Drew
+- [x] Obtain an AWS dev account for gsc-riskprofiler-dev - Anthony/Drew
 - [ ] Run through Arash's deployments scripts - Anthony/Drew
     - in HC riskprofiler-dev account - Anthony/Drew
       - [x] VPC
@@ -15,8 +15,8 @@ Monday, December 11, 2023 - Thursday, January 18, 2024
       - [ ] Route 53
       - [ ] CloudFormation
       - [ ] Manual API configuration
-- [ ] Investigate whole environment cloning or reassignment
-- [ ] Gate-0 Project Gating form (Drew)
+- [ ] Investigate whole environment cloning or reassignment?
+- [ ] Project Intake form (Drew, Anthony)
 
 
 ## RiskProfiler
@@ -68,9 +68,9 @@ DSRA Scenario Names:
 * [ ] Document RiskProfiler traffic statistics - Anthony
 
 ## Demos:
-* Anthony - 
+* Anthony - CloudFormation stack deletion
 * Drew    - 
-* Will    - 
+* Will    - CGM Surficial and ArcPy automation
 
 
 ## Scrum Notes:
