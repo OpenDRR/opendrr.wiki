@@ -52,7 +52,7 @@ Monday, January 22, 2024 - Thursday, February 2, 2024
 
 ## Data Dissemination
 Github Pages Earthquake Scenarios Page:
-* [ ] Fix "en" and "fr" tags - Anthony
+* [ ] Fix "en" and "fr" tags - Anthony ([OpenDRR/earthquake-scenarios#84](https://github.com/OpenDRR/earthquake-scenarios/issues/84))
     > "en"=>"M9.0 Cascadia Full Rupture Subduction Earthquake (BC)", "fr"=>"M9,0 rupture complète de la faille de Cascadia (C.-B.)"
 
 GitHub pages for new DSRA scenarios
