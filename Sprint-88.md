@@ -69,12 +69,20 @@ DSRA Scenario Names:
 * [ ] Document RiskProfiler traffic statistics - Anthony
 
 ## Demos:
-* Anthony - 
-* Drew    - 
+* Anthony - Wordpress on EC2
+* Drew    - Pygeoapi config for new earthquake scenarios
 * Will    - 
 
 
 ## Scrum Notes:
+
+January 23, 2023
+
+January 25, 2024
+
+January 30, 2024
+
+
 
 
 
