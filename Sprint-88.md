@@ -56,7 +56,7 @@ Github Pages Earthquake Scenarios Page:
     > "en"=>"M9.0 Cascadia Full Rupture Subduction Earthquake (BC)", "fr"=>"M9,0 rupture complète de la faille de Cascadia (C.-B.)"
 
 GitHub pages for new DSRA scenarios
-* [ ] Add new GitHub page for each DSRA scenario - (Anthony, Will)
+* [ ] ~~Add new GitHub page for each DSRA scenario~~ Enter epicentre and extents for each of the new DSRA scenarios (JavaScript) - (Anthony, Will)
 
 DSRA Scenario Names:
 * Fix DSRA Scenario Names (Anthony) 
@@ -66,7 +66,7 @@ DSRA Scenario Names:
 * [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will)  
     https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
     - [x] Document loading DSRA data into FGP - Will 50% complete
-* [ ] Document RiskProfiler traffic statistics - Anthony
+* [x] Document RiskProfiler traffic statistics - Anthony
 
 ## Demos:
 * Anthony - Wordpress on EC2
@@ -76,11 +76,17 @@ DSRA Scenario Names:
 
 ## Scrum Notes:
 
-January 23, 2023
+### Tuesday, January 23, 2023
+Anthony:
+- Updated RiskProfiler traffic stats up to January 22, 2024, and expanded README.md to include instructions on how to view and update the web analysis reports
+- OpenDRR/earthquake-scenarios [PR #89: gh-pages: Fix scenario titles by using scenario.title[page.lang]](https://github.com/OpenDRR/earthquake-scenarios/pull/89); fixes [#84](https://github.com/OpenDRR/earthquake-scenarios/issues/84)
+- Trying to migrate from local copy of GCWeb theme to `remote_theme: wet-boew/gcweb-jekyll`; using https://github.com/CanFlood/canflood.github.io as guide. Special thanks to @auxonic Eric Goodwin’s NRCan GCWeb Jekyll site template at <https://github.com/NRCan/gcweb-jekyll-demo>
+- To start exploring a concise way of inputting the epicentres and extents for each DSRA scenarios on GitHub Pages
+- To resume exploring storing vector map tiles on GitHub (<https://github.com/riskprofiler-ca>)
 
-January 25, 2024
+### Thursday, January 25, 2024
 
-January 30, 2024
+### Tuesday, January 30, 2024
 
 
 
