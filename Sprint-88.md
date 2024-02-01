@@ -4,7 +4,7 @@ Monday, January 22, 2024 - Thursday, February 2, 2024
 
 ## AWS Migration and Redeployment
 - [x] Obtain an AWS dev account for gsc-riskprofiler-dev - Anthony/Drew
-- [ ] Obtain an AWS staging account for gsc-riskprofiler-dev - Anthony/Drew
+- [ ] Obtain an AWS staging account for gsc-riskprofiler-staging - Anthony/Drew
 - [ ] Run through Arash's deployments scripts - Anthony/Drew
     - in fgp-riskprofiler-dev - Anthony/Drew
       - [ ] VPC
@@ -12,12 +12,12 @@ Monday, January 22, 2024 - Thursday, February 2, 2024
       - [ ] CloudFormation
       - [ ] Manual API configuration
     - in gsc-riskprofiler-dev - Anthony/Drew
-      - [ ] VPC
+      - [ ] VPC - blocked by permissions, reach out to Mathieu/Darold
       - [ ] Route 53
       - [ ] CloudFormation
       - [ ] Manual API configuration
 - [ ] Investigate whole environment cloning or reassignment?
-- [ ] Project Intake form (Drew, Anthony)
+- [x] Project Intake form (Drew, Anthony)
 - [ ] Follow up with NRCan IM/IT intake (Drew, Anthony)
 
 ## RiskProfiler
@@ -52,7 +52,7 @@ Monday, January 22, 2024 - Thursday, February 2, 2024
 
 ## Data Dissemination
 Github Pages Earthquake Scenarios Page:
-* [ ] Fix "en" and "fr" tags - Anthony ([OpenDRR/earthquake-scenarios#84](https://github.com/OpenDRR/earthquake-scenarios/issues/84))
+* [x] Fix "en" and "fr" tags - Anthony ([OpenDRR/earthquake-scenarios#84](https://github.com/OpenDRR/earthquake-scenarios/issues/84))
     > "en"=>"M9.0 Cascadia Full Rupture Subduction Earthquake (BC)", "fr"=>"M9,0 rupture complète de la faille de Cascadia (C.-B.)"
 
 GitHub pages for new DSRA scenarios
@@ -65,7 +65,6 @@ DSRA Scenario Names:
 ## OpenDRR Administrative
 * [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will)  
     https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
-    - [x] Document loading DSRA data into FGP - Will 50% complete
 * [x] Document RiskProfiler traffic statistics - Anthony
 
 ## Demos:
