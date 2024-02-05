@@ -24,7 +24,7 @@ Monday, February 5, 2024 - Thursday, February 15, 2024
         - [x] Add to release Assets  - Will, Anthony
         - [x] Scenario Descriptions in need of Translation - Will/Phil  
         - [ ] add to riskprofiler - Anthony
-            - [ ] Setup wordpress in EC2 for website editing - Anthony
+            - [ ] Setup wordpress in EC2 for website editing CDK-Python - Anthony
 - [ ] Wrong line color on Probabilistic FSA Exceedance Curve ([OpenDRR/riskprofiler#121](https://github.com/OpenDRR/riskprofiler/issues/121))
     - [ ] Fix in WordPress
 
@@ -37,16 +37,14 @@ Monday, February 5, 2024 - Thursday, February 15, 2024
     - [ ] riskprofiler (Anthony)
     - [ ] Review any missing LISEZMOI files and translate existing README using Deepl (Will) 
 
-## Elasticsearch - Kibana - PostGIS
+## Elasticsearch - Kibana - PostGIS - Vector Tiles
 * Wiki Document Required data sets for version/subversion release - December (Drew)
     * [ ] ES indices
     * [ ] pygeoapi config
     * https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
+- [ ] Generate Vector Tiles using ogr2ogr, Tippecanoe - Will
 
 ## Data Dissemination
-Github Pages Earthquake Scenarios Page:
-* [x] Fix "en" and "fr" tags - Anthony ([OpenDRR/earthquake-scenarios#84](https://github.com/OpenDRR/earthquake-scenarios/issues/84))
-    > "en"=>"M9.0 Cascadia Full Rupture Subduction Earthquake (BC)", "fr"=>"M9,0 rupture complète de la faille de Cascadia (C.-B.)"
 
 GitHub pages for new DSRA scenarios
 * [ ] ~~Add new GitHub page for each DSRA scenario~~ Enter epicentre and extents for each of the new DSRA scenarios (JavaScript) - (Anthony, Will)
@@ -58,27 +56,21 @@ DSRA Scenario Names:
 ## OpenDRR Administrative
 * [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will)  
     https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
-* [x] Document RiskProfiler traffic statistics - Anthony
+    Update Stats for February (Will/Drew)
 
 ## Demos:
 * Anthony - Wordpress on EC2
 * Drew    - Pygeoapi config for new earthquake scenarios
-* Will    - 
+* Will    - ????
 
 
 ## Scrum Notes:
 
-### Tuesday, January 23, 2023
-Anthony:
-- Updated RiskProfiler traffic stats up to January 22, 2024, and expanded README.md to include instructions on how to view and update the web analysis reports
-- OpenDRR/earthquake-scenarios [PR #89: gh-pages: Fix scenario titles by using scenario.title[page.lang]](https://github.com/OpenDRR/earthquake-scenarios/pull/89); fixes [#84](https://github.com/OpenDRR/earthquake-scenarios/issues/84)
-- Trying to migrate from local copy of GCWeb theme to `remote_theme: wet-boew/gcweb-jekyll`; using https://github.com/CanFlood/canflood.github.io as guide. Special thanks to @auxonic Eric Goodwin’s NRCan GCWeb Jekyll site template at <https://github.com/NRCan/gcweb-jekyll-demo>
-- To start exploring a concise way of inputting the epicentres and extents for each DSRA scenarios on GitHub Pages
-- To resume exploring storing vector map tiles on GitHub (<https://github.com/riskprofiler-ca>)
+February 6, 2024
 
-### Thursday, January 25, 2024
+February 8, 2024 
 
-### Tuesday, January 30, 2024
+February 13. 2024
 
 
 
