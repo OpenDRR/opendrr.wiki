@@ -67,6 +67,13 @@ DSRA Scenario Names:
 ## Scrum Notes:
 
 February 6, 2024
+Will - Working through geopackage loading into GeoServer
+
+Drew - Docker opendrr-api stack again locally to regenerate pygeoapi
+
+Anthony - Working through SCR
+        - Testing Tippecanoe 
+
 
 February 8, 2024 
 
