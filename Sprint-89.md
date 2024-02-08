@@ -76,6 +76,10 @@ Anthony - Working through SCR
 
 
 February 8, 2024 
+Anthony - PGC bastion host testing
+        - Working through SCR
+Will - Continue verifying vector tile counts, finished original 9 scenarios, now going through the 13 new scenarios (~30% complete)
+
 
 February 13. 2024
 
