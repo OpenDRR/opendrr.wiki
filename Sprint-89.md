@@ -61,7 +61,7 @@ DSRA Scenario Names:
 ## Demos:
 * Anthony - Wordpress on EC2
 * Drew    - Pygeoapi config for new earthquake scenarios
-* Will    - ????
+* Will    - geoserver, loading datastores
 
 
 ## Scrum Notes:
