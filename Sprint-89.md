@@ -12,12 +12,12 @@ Monday, February 5, 2024 - Thursday, February 15, 2024
       - [ ] Manual API configuration
 - [ ] Investigate whole environment cloning or reassignment for prod?
 - [ ] Follow up with NRCan IM/IT intake (Drew, Anthony)
-    - [ ] Complete SCR (Drew, Anthony)
+    - [ ] Complete SCR (Drew, Anthony) 90% done, debating on ULL vs UML
 
 ## RiskProfiler
 - [ ] Add additional DSRA scenarios Drew/Will/Anthony
     * 13 new Scenarios 
-        - [ ] Vector Tiles - 9.0 Cascadia error bug, missing tiles (Will)     
+        - [x] Vector Tiles - 9.0 Cascadia error bug, missing tiles (Will)     
         - [x] GeoPackages      
         - [x] ES Indices - Drew/Anthony/Will
         - [ ] Pygeoapi records - Drew/Anthony/Will
@@ -60,7 +60,7 @@ DSRA Scenario Names:
 
 ## Demos:
 * Anthony - Wordpress on EC2
-* Drew    - Pygeoapi config for new earthquake scenarios
+* Drew    - 
 * Will    - geoserver, loading datastores
 
 
