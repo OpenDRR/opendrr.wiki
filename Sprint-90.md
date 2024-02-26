@@ -80,6 +80,8 @@ February 27, 2024
 # Deadwood Sprint Goals:
 
 ## RiskProfiler
+- [ ] Investigate generating vector tiles (esp. EPSG:4326) using ogr2ogr, Tippecanoe - Anthony
+
 - [ ] Link-checker in gh-actions - riskprofiler repo - backlogged
     - Follow up on link-checker dead links - add issue to riskprofiler repo  - Anthony
     - [ ] Request Damon walk us through GitHub pages workflow - backlog - Anthony
