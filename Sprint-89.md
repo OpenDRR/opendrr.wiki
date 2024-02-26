@@ -42,7 +42,7 @@ Monday, February 5, 2024 - Thursday, February 15, 2024
     * [ ] ES indices
     * [ ] pygeoapi config
     * https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
-- [ ] Generate Vector Tiles using ogr2ogr, Tippecanoe - Will
+- [ ] Verify and generate missing tiles semi-automatically with GeoServer REST API (Python) - Will
 
 ## Data Dissemination
 
@@ -90,6 +90,8 @@ February 13. 2024
 # Deadwood Sprint Goals:
 
 ## RiskProfiler
+- [ ] Investigate generating vector tiles (esp. EPSG:4326) using ogr2ogr, Tippecanoe - Anthony
+
 - [ ] Link-checker in gh-actions - riskprofiler repo - backlogged
     - Follow up on link-checker dead links - add issue to riskprofiler repo  - Anthony
     - [ ] Request Damon walk us through GitHub pages workflow - backlog - Anthony
