@@ -57,7 +57,6 @@ DSRA Scenario Names:
 ## OpenDRR Administrative
 * [ ] Document Process on how to add new DSRA scenario (Anthony, Drew, Will)  
     https://github.com/OpenDRR/earthquake-scenarios/wiki/Process-for-adding-new-DSRA-scenarios
-    Update Stats for February (Will/Drew)
 
 ## Demos:
 * Anthony - AWS Dev Deployment 
