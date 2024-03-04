@@ -6,7 +6,7 @@ Tuesday, February 20, 2024 - Thursday, February 29, 2024
 - [ ] Obtain an AWS staging account for gsc-riskprofiler-staging - Anthony/Drew
 - [ ] Run through Arash's deployments scripts - Anthony/Drew
     - in gsc-riskprofiler-dev - Anthony/Drew
-      - [ ] VPC - blocked by permissions, reach out to Mathieu/Darold
+      - [x] VPC - blocked by permissions, reach out to Mathieu/Darold
       - [ ] Route 53
       - [ ] CloudFormation
       - [ ] Manual API configuration
@@ -42,13 +42,13 @@ Tuesday, February 20, 2024 - Thursday, February 29, 2024
     * [ ] ES indices
     * [ ] pygeoapi config
     * [ ] https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
-* Kibana Accounts for StatsCan - Will
+* [x] Kibana Accounts for StatsCan - Will
 
 ## Data Dissemination
 
 GitHub pages for new DSRA scenarios
-* [ ] Populate missing vector tiles - Anthony/Will
-* [ ] Revert to older leaflet version - Anthony
+* [x] Populate missing vector tiles - Anthony/Will
+* [x] Revert to older leaflet version - Anthony
 
 
 DSRA Scenario Names:
