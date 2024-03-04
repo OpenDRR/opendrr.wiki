@@ -12,7 +12,6 @@ Tuesday, March 4, 2024 - Thursday, March 14, 2024
       - [ ] Manual API configuration
 - [ ] Investigate whole environment cloning or reassignment for prod?
 - [ ] Follow up with NRCan IM/IT intake (Drew, Anthony)
-    - [x] Complete SCR (Drew, Anthony) 90% done, debating on ULL vs UML
 
 ## RiskProfiler
 - [ ] Add additional DSRA scenarios Drew/Will/Anthony
@@ -20,7 +19,7 @@ Tuesday, March 4, 2024 - Thursday, March 14, 2024
         - [x] Vector Tiles - 9.0 Cascadia error bug, missing tiles (Will)     
         - [x] GeoPackages      
         - [x] ES Indices - Drew/Anthony/Will
-        - [ ] Pygeoapi records - Drew/Anthony/Will - blocked by certificate issue
+        - [ ] Pygeoapi records - Drew/Anthony/Will
         - [x] Add to release Assets  - Will, Anthony
         - [x] Scenario Descriptions in need of Translation - Will/Phil  
         - [ ] add to riskprofiler - Anthony
@@ -36,19 +35,19 @@ Tuesday, March 4, 2024 - Thursday, March 14, 2024
     - [ ] python-env (Anthony)
     - [ ] riskprofiler (Anthony)
     - [ ] Review any missing LISEZMOI files and translate existing README using Deepl (Will) 
+- [ ] Give OpenDRR repo access to StatsCan
 
 ## Elasticsearch - Kibana - PostGIS - Vector Tiles
 * Wiki Document Required data sets for version/subversion release - December (Drew)
     * [ ] ES indices
     * [ ] pygeoapi config
     * [ ] https://github.com/OpenDRR/riskprofiler/wiki/RiskProfiler-Datasets/
-* Kibana Accounts for StatsCan - Will
+- Cloudfront hosting of vector tiles on Github - Anthony 
 
 ## Data Dissemination
 
 GitHub pages for new DSRA scenarios
-* [ ] Populate missing vector tiles - Anthony/Will
-* [ ] Revert to older leaflet version - Anthony
+Add units to the Properties of Selected Feature table - Unassigned
 
 
 DSRA Scenario Names:
@@ -61,17 +60,16 @@ DSRA Scenario Names:
     Update Stats for February (Will/Drew)
 
 ## Demos:
-* Anthony -
-* Drew    - 
-* Will    - 
+* Anthony - AWS Dev Deployment 
+* Drew    - pygeoapi config 
+* Will    - ????
 
 
 ## Scrum Notes:
 
-February 22, 2024
+March 7, 2024
 
-
-February 27, 2024 
+March 12, 2024 
 
 
 
