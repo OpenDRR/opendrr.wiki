@@ -7,7 +7,7 @@ Tuesday, March 4, 2024 - Thursday, March 14, 2024
 - [ ] Run through Arash's deployments scripts - Anthony/Drew
     - in gsc-riskprofiler-dev - Anthony/Drew
       - [ ] VPC 
-      - [ ] Route 53
+      - [ ] Route 53 - blocked by permissions issues
       - [ ] CloudFormation
       - [ ] Manual API configuration
 - [ ] Investigate whole environment cloning or reassignment for prod?
@@ -18,12 +18,12 @@ Tuesday, March 4, 2024 - Thursday, March 14, 2024
     * 13 new Scenarios 
         - [x] Vector Tiles - 9.0 Cascadia error bug, missing tiles (Will)     
         - [x] GeoPackages      
-        - [x] ES Indices - Drew/Anthony/Will
+        - [ ] ES Indices - Drew/Anthony/Will
         - [ ] Pygeoapi records - Drew/Anthony/Will
         - [x] Add to release Assets  - Will, Anthony
         - [x] Scenario Descriptions in need of Translation - Will/Phil  
         - [ ] add to riskprofiler - Anthony
-            - [ ] Setup wordpress in EC2 for website editing CDK-Python - Anthony
+            - [x] Setup wordpress in EC2 for website editing - Anthony
 - [ ] Wrong line color on Probabilistic FSA Exceedance Curve ([OpenDRR/riskprofiler#121](https://github.com/OpenDRR/riskprofiler/issues/121))
     - [ ] Fix in WordPress
 
