@@ -70,6 +70,12 @@ March 7, 2024
 
 March 12, 2024 
 
+March 26, 2024
+Will - busy with surficial data model
+Anthony - Explore discover, made will add new scenario in wordpress
+        - Working on local stack build
+        - Working through static site deployment issues
+      
 
 
 
