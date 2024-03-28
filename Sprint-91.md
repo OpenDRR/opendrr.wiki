@@ -76,9 +76,10 @@ Anthony - Explore discover, made will add new scenario in wordpress
         - Working on local stack build
         - Working through static site deployment issues
       
+March 28, 2024
+Drew - Rebuilding docker stack build
 
-
-
+Anthony - PSRA vector tiles, running out of inode error again
 
 # Deadwood Sprint Goals:
 
